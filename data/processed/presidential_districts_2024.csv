@@ -1,0 +1,6 @@
+unit,state,dem_votes,rep_votes,source
+ME-01,ME,258863,165214,https://www.archives.gov/files/electoral-college/2024/ascertainment-maine.pdf
+ME-02,ME,176789,212763,https://www.archives.gov/files/electoral-college/2024/ascertainment-maine.pdf
+NE-01,NE,136153,177666,https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
+NE-02,NE,163541,148905,https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
+NE-03,NE,70301,238245,https://sos.nebraska.gov/sites/default/files/doc/elections/2024/2024%20General%20Canvass%20Book.pdf
