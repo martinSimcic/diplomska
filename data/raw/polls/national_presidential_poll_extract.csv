@@ -1,0 +1,116 @@
+year,pollster,field_start,field_end,published_on,dem_pct,rep_pct,sample_size,source_url
+2000,ABC News,2000-11-03,2000-11-05,,45.9,49,1801,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,Gallup/CNN/USA Today,2000-11-04,2000-11-05,,46.4,48.5,2386,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,Marist,2000-11-01,2000-11-02,,45.8,51,623,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,NBC News/WSJ,2000-11-03,2000-11-05,,45.8,49,1026,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,Newsweek,2000-10-31,2000-11-02,,46.2,48.4,808,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,CBS News,2000-11-02,2000-11-05,,44.7,48.9,1273,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,CBS News,2000-11-01,2000-11-04,,44.2,49.5,1158,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,FOX News,2000-11-01,2000-11-02,,47.8,47.8,1000,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,Harris,2000-11-03,2000-11-05,,47,47,1348,https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424#page=15
+2000,Pew Research,2000-11-02,2000-11-05,2000-11-06,43,45,1301,https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-pdf/25.pdf#page=1
+2004,Marist,2004-11-01,2004-11-01,,50,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,GW/Battleground,2004-10-31,2004-11-01,,46,50,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,IBD/TIPP,2004-10-30,2004-11-01,,48,50.1,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,CBS News,2004-10-29,2004-11-01,,47,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,Harris,2004-10-29,2004-11-01,,48,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,FOX News,2004-10-30,2004-10-31,,48,46,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,Reuters/Zogby,2004-10-29,2004-10-31,,47,48,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,Gallup/CNN/USA Today,2004-10-29,2004-10-31,,49,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,NBC News/WSJ,2004-10-29,2004-10-31,,47,48,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,ABC News/Wash Post,2004-10-28,2004-10-31,,48,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,ARG,2004-10-28,2004-10-30,,48,48,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,CBS News,2004-10-28,2004-10-30,,46,49,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2004,Pew Research,2004-10-27,2004-10-30,2004-10-31,45,48,1925,https://www.pewresearch.org/dataset/election-weekend-2004/
+2004,Newsweek,2004-10-27,2004-10-29,,44,50,,https://livenews.realclearpolitics.com/epolls/2004/president/us/general_election_bush_vs_kerry-939.html
+2012,Pew Research,2012-10-31,2012-11-03,2012-11-04,48,45,2709,https://www.pewresearch.org/politics/2012/11/04/obama-gains-edge-in-campaigns-final-days/
+2008,Marist,2008-11-03,2008-11-03,,52,43,804,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Rasmussen Reports,2008-11-01,2008-11-03,,52,46,3000,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Reuters/C-SPAN/Zogby,2008-11-01,2008-11-03,,54,43,1201,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,IBD/TIPP,2008-11-01,2008-11-03,,52,44,981,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,FOX News,2008-11-01,2008-11-02,,50,43,971,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,NBC News/WSJ,2008-11-01,2008-11-02,,51,43,1011,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Gallup,2008-10-31,2008-11-02,,55,44,2472,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Diageo/Hotline,2008-10-31,2008-11-02,,50,45,887,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,CBS News,2008-10-31,2008-11-02,,51,42,714,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,ABC News/Wash Post,2008-10-30,2008-11-02,,53,44,2470,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Ipsos/McClatchy,2008-10-30,2008-11-02,,53,46,760,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,CNN/Opinion Research,2008-10-30,2008-11-01,,53,46,714,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2008,Pew Research,2008-10-29,2008-11-01,,52,46,2587,https://www.realclearpolitics.com/epolls/2008/president/national.html
+2012,Gallup,2012-11-01,2012-11-04,,49,50,2700,https://www.realclearpolitics.com/epolls/2012/president/president_obama_vs_republican_candidates.html
+2012,ABC News/Wash Post,2012-11-01,2012-11-04,,50,47,2345,https://www.realclearpolitics.com/epolls/2012/president/president_obama_vs_republican_candidates.html
+2012,Monmouth/SurveyUSA/Braun,2012-11-01,2012-11-04,,48,48,1417,https://www.realclearpolitics.com/epolls/2012/president/president_obama_vs_republican_candidates.html
+2012,NBC News/WSJ,2012-11-01,2012-11-03,,48,47,1475,https://www.realclearpolitics.com/epolls/2012/president/president_obama_vs_republican_candidates.html
+2012,CNN/Opinion Research,2012-11-02,2012-11-04,2012-11-04,49,49,693,https://i2.cdn.turner.com/cnn/2012/images/11/04/top16.pdf#page=2
+2016,LA Times/USC Tracking,2016-11-01,2016-11-07,,44,47,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,ABC News/Wash Post,2016-11-03,2016-11-06,,49,46,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,FOX News,2016-11-03,2016-11-06,,48,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Monmouth,2016-11-03,2016-11-06,,50,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,NBC News/WSJ,2016-11-03,2016-11-05,,48,43,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,CBS News,2016-11-02,2016-11-06,,47,43,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Ipsos,2016-11-02,2016-11-06,,44,39,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Bloomberg,2016-11-04,2016-11-06,,46,43,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,IBD/TIPP Tracking,2016-11-04,2016-11-07,,43,42,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Economist/YouGov,2016-11-04,2016-11-07,,49,45,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Marist,2016-11-01,2016-11-03,,46,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,FOX News,2016-11-01,2016-11-03,,46,45,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,NBC News/SM,2016-10-31,2016-11-06,,51,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Ipsos,2016-10-31,2016-11-04,,44,40,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Gravis,2016-10-31,2016-10-31,,50,50,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Ipsos,2016-10-30,2016-11-03,,44,39,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Economist/YouGov,2016-10-30,2016-11-01,,48,45,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Ipsos,2016-10-29,2016-11-02,,45,39,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,CBS News,2016-10-28,2016-11-01,,47,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,ABC News/Wash Post,2016-10-27,2016-10-30,,48,47,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,LA Times/USC Tracking,2016-10-25,2016-10-31,,43,47,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,IBD/TIPP Tracking,2016-10-25,2016-10-30,,45,43,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,NBC News/SM,2016-10-24,2016-10-30,,51,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,LA Times/USC Tracking,2016-10-22,2016-10-28,,44,46,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,ABC News/Wash Post,2016-10-23,2016-10-26,,50,45,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Economist/YouGov,2016-10-22,2016-10-26,,49,46,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,FOX News,2016-10-22,2016-10-25,,49,44,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,IBD/TIPP Tracking,2016-10-20,2016-10-25,,43,41,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,Pew Research,2016-10-20,2016-10-25,,50,43,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2016,LA Times/USC Tracking,2016-10-19,2016-10-25,,44,45,,https://www.realclearpolling.com/polls/president/general/2016/trump-vs-clinton
+2020,Economist/YouGov,2020-10-31,2020-11-02,,53,43,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,IBD/TIPP,2020-10-29,2020-11-02,,50,46,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Ipsos,2020-10-29,2020-11-02,,52,45,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,CNBC/Change Research,2020-10-29,2020-11-01,,52,42,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Rasmussen Reports,2020-10-28,2020-11-01,,48,47,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Quinnipiac,2020-10-28,2020-11-01,,50,39,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,JTN/RMG Research,2020-10-29,2020-10-31,,51,44,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,NBC News/WSJ,2020-10-29,2020-10-31,,52,42,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,SurveyUSA,2020-10-29,2020-10-31,,52,44,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,FOX News,2020-10-27,2020-10-29,,52,44,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Harvard-Harris,2020-10-27,2020-10-28,,54,46,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,The Hill/HarrisX,2020-10-25,2020-10-28,,49,45,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Emerson,2020-10-25,2020-10-26,,50,45,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Economist/YouGov,2020-10-25,2020-10-27,,54,43,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Ipsos,2020-10-23,2020-10-27,,52,42,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,USA Today/Suffolk,2020-10-23,2020-10-27,,52,44,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,CNN,2020-10-23,2020-10-26,,54,42,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,USC Dornsife,2020-10-20,2020-11-02,,54,43,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,JTN/RMG Research,2020-10-23,2020-10-24,,51,44,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,CNBC,2020-10-21,2020-10-24,,51,40,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Economist/YouGov,2020-10-18,2020-10-20,,52,43,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Ipsos,2020-10-16,2020-10-20,,51,42,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2020,Rasmussen Reports,2020-10-14,2020-10-20,,49,46,,https://www.realclearpolling.com/polls/president/general/2020/trump-vs-biden
+2024,Atlas Intel,2024-11-01,2024-11-02,,48,50,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Marist,2024-10-31,2024-11-02,,51,47,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,NBC News,2024-10-30,2024-11-02,,49,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Emerson,2024-10-30,2024-11-02,,49,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Forbes/HarrisX,2024-10-30,2024-11-02,,51,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Atlas Intel,2024-10-30,2024-10-31,,48,50,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Yahoo News,2024-10-29,2024-10-31,,49,48,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Morning Consult,2024-10-29,2024-10-31,,49,47,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Forbes/HarrisX,2024-10-27,2024-10-29,,51,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Atlas Intel,2024-10-25,2024-10-29,,48,50,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Morning Consult,2024-10-25,2024-10-27,,50,47,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Ipsos,2024-10-25,2024-10-27,,47,46,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Ipsos,2024-11-01,2024-11-03,,50,48,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,New York Post,2024-10-31,2024-11-03,,49,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Rasmussen Reports,2024-10-10,2024-10-29,,46,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,CBS News,2024-10-23,2024-10-25,,50,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Emerson,2024-10-23,2024-10-24,,49,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,NY Times/Siena,2024-10-20,2024-10-23,,48,48,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris
+2024,Wall Street Journal,2024-10-19,2024-10-22,,46,49,,https://www.realclearpolling.com/polls/president/general/2024/trump-vs-harris

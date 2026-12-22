@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "office": "house",
+  "file": "races_2026_2026-11-17.csv",
+  "url": "https://www.callthemap.com/results/data/2026/races.csv",
+  "publisher": "Call the Map, using state election offices and civicAPI",
+  "retrieved_at_utc": "2026-11-17T23:28:55.720838+00:00",
+  "sha256": "55605f0c86fca12e76bc6be938b639607470bd62119422f20ac24971cb0a7c33",
+  "bytes": 744245,
+  "license": "CC BY 4.0",
+  "status": "provisional_snapshot"
+}

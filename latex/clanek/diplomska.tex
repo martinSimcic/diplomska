@@ -1,0 +1,1331 @@
+\documentclass[a4paper,12pt,openright]{book}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\fi
+\usepackage[english,slovene]{babel}
+\usepackage{fancyhdr}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hyphens]{url}
+\usepackage[colorlinks=true,allcolors=black]{hyperref}
+
+\newcommand{\ttitle}{Napovedovanje izida predsedniških volitev v ZDA}
+\newcommand{\ttitleEn}{Predicting the outcome of US presidential elections}
+\newcommand{\tauthor}{Martin Simčič}
+\newcommand{\tmentor}{prof. dr. Branko Šter}
+\newcommand{\tsomentor}{Bruno Gašperov}
+\newcommand{\tprogram}{Računalništvo in informatika}
+\hypersetup{pdftitle={\ttitle},pdfsubject={\ttitleEn},pdfauthor={\tauthor}}
+
+\addtolength{\marginparwidth}{-20pt}
+\addtolength{\oddsidemargin}{40pt}
+\addtolength{\evensidemargin}{-40pt}
+\renewcommand{\baselinestretch}{1.3}
+\setlength{\headheight}{15pt}
+\setcounter{tocdepth}{2}
+\raggedbottom
+\emergencystretch=2em
+\let\bookcleardoublepage\cleardoublepage
+\renewcommand{\cleardoublepage}{\clearpage{\pagestyle{empty}\bookcleardoublepage}}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\fancyhf{}
+\fancyhead[LE,RO]{\textsl{\thepage}}
+\fancyhead[RE]{\textsc{\tauthor}}
+\fancyhead[LO]{\textsc{Napovedna vrednost vmesnih volitev}}
+\renewcommand{\headrulewidth}{0.5pt}
+
+\begin{document}
+\selectlanguage{slovene}
+\frontmatter
+\pagestyle{empty}
+\begin{titlepage}
+\begin{center}
+{\large\scshape Univerza v Ljubljani\\
+Fakulteta za računalništvo in informatiko\par}
+\vskip 5em
+{\Large \tauthor\par}
+\vskip 1em
+{\LARGE\bfseries \ttitle\par}
+\vskip 1em
+{\large Ugotavljanje napovedne vrednosti vmesnih volitev v ZDA\par}
+\vskip 3em
+{\scshape Diplomsko delo\\[5mm]\tprogram\par}
+\vfill
+{\large Mentor \tmentor\par}
+{\large Somentor \tsomentor\par}
+\vskip 2em
+{\large Ljubljana, 2026\par}
+\end{center}
+\end{titlepage}
+
+\chapter*{Povzetek}
+\phantomsection
+\addcontentsline{toc}{chapter}{Povzetek}
+
+V nalogi preverjamo, ali rezultati vmesnih volitev v predstavniški dom
+ZDA izboljšajo napoved sledečih predsedniških volitev. Zgodovinski preizkus 
+zajema vseh 50 zveznih držav na sedmih
+predsedniških volitvah 21. stoletja. Modeli združujejo
+nacionalne predsedniške ankete, politične dejavnike ter državne nagibe
+izpeljane predhodnih predsedniških in vmesnih volitev. Napovedi vrednotimo po
+odstopanju od dejanske dvostrankarske razlike po državah in po
+simuliranih izidih elektorskega kolegija.
+
+Z dodatkom nagiba vmesnih volitev k nacionalni kontrolni napovedi se je
+povprečna absolutna napaka zmanjšala z 21,76 na 16,96 odstotne točke.
+Ob enakih anketnih vhodih je model z nagibom predhodnih predsedniških volitev dosegel
+manjšo napako od modela z nagibom vmesnih volitev v vseh sedmih ciklih.
+Različica kombiniranega modela, izbrana glede na optimizacijo napake napovedi,
+je dosegla povprečno absolutno napako 4,07 odstotne točke. Druga
+različica je pravilno napovedala vseh sedem elektorskih zmagovalcev.
+Obe različici smo izbrali in ovrednotili na istih zgodovinskih ciklih.
+Pri napovedi za leto 2028 sta ob podatkovnem preseku 15.~decembra 2026
+obe različici dali prednost demokratom. Z analizo občutljivosti smo
+ocenili anketna praga, pri katerih simulirana verjetnost zmage
+posamezne stranke v elektorskem kolegiju preseže 50\,\%.
+
+{\renewcommand{\baselinestretch}{1.12}\selectfont
+\tableofcontents\par}
+
+\mainmatter
+\pagestyle{fancy}
+
+\chapter*{Uvod}
+\addcontentsline{toc}{chapter}{Uvod}
+
+V Združenih državah Amerike vmesne volitve v predstavniški dom potekajo
+med zaporednima predsedniškima volitvama. Njihovi rezultati omogočajo
+zgodnjo oceno podpore demokratski in republikanski stranki po zveznih
+državah. V dveh letih do naslednjih predsedniških volitev se lahko
+spremenijo kandidati, sestava volilnega telesa in politične razmere.
+Zato je treba preveriti, koliko informacij iz vmesnih volitev se
+ohrani do naslednje predsedniške tekme. Eksperiment primerja državna
+nagiba iz predhodnih predsedniških in iz vmesnih volitev. Kontrolna
+napoved uporablja predsedniške ankete in strukturne politične dejavnike.
+Razširjeni model združi vse štiri vire informacij.
+
+Naloga najprej obravnava težave pri napovedovanju ameriških volitev,
+nato predstavi raziskave o vmesnih volitvah in modele za napovedovanje
+predsedniškega izida. Na tej podlagi opredeli raziskovalno vprašanje,
+hipotezo in cilje zgodovinskega eksperimenta ter zasnovo napovedi
+za leto 2028.
+
+\chapter{Problematika napovedovanja volitev}
+
+\section{Kaj napovedujemo}
+
+Napoved predsedniških volitev v ZDA lahko opisuje nacionalni delež
+glasov, razmerje podpore po zveznih državah ali izid elektorskega
+kolegija. Nacionalni delež pove, kolikšen del glasov v celotni državi
+prejme kandidat. Elektorski izid izhaja iz tega, v katerih zveznih
+državah kandidat zmaga in koliko elektorskih glasov mu te zmage
+prinesejo. Dve različni razporeditvi glasov po državah lahko privedeta
+do enakega nacionalnega deleža in različnih zmagovalcev v elektorskem
+kolegiju. Raziskave pri napovedovanju zato posebej ocenjujejo
+nacionalno podporo in relativni položaj zveznih
+držav~\cite{lockgelman}.
+
+Pri analizi po zveznih državah lahko izid izrazimo kot razliko med
+dvostrankarskima deležema glasov za demokratskega in republikanskega
+kandidata. Pri izračunu upoštevamo glasove za obe glavni stranki.
+Če demokrat prejme 52 od vsakih 100 glasov za glavni stranki,
+republikanec pa 48, znaša demokratska prednost štiri odstotne točke.
+Tak zapis pokaže velikost prednosti, ki se pri poročanju samo o
+zmagovalcu izgubi. Napoved tesne zmage za eno odstotno točko in
+napoved zmage za deset odstotnih točk se lahko ujemata v napovedi
+zmagovalca, vendar se njuni napaki pri oceni dejanske razlike
+razlikujeta.
+
+Podobno moramo pri vmesnih volitvah razlikovati med glasovi in sedeži.
+Sedeže določijo zmage v posameznih kongresnih okrožjih. Stranka lahko
+pridobi glasove v več okrožjih, ne da bi pridobila dodaten sedež,
+če v teh okrožjih ostane na isti strani praga za zmago. Delež glasov
+po zvezni državi zato omogoča primerjavo tudi tam, kjer se razdelitev
+sedežev med strankama ne spremeni~\cite{bafumiseats}.
+
+\section{Primerljivost vmesnih in predsedniških volitev}
+
+Na predsedniških volitvah volivci izbirajo med nacionalnimi kandidati,
+na vmesnih volitvah v predstavniški dom pa med kandidati svojega
+okrožja. Na kongresni rezultat lahko vplivajo prepoznavnost
+kandidata, njegova dosedanja funkcija in sestava kandidatne ponudbe.
+V nekaterih okrožjih ena od glavnih strank nima kandidata. Seštevek
+dejansko oddanih glasov za obe stranki zato lahko odraža tudi
+odsotnost izbire v posameznih okrožjih. Pri presoji primerljivosti
+moramo razlikovati med rezultatom, ki ga opazujemo, in podporo,
+ki bi se pokazala, če bi obe stranki povsod nastopili pod enakimi
+pogoji.
+
+Dodatno razliko povzroča udeležba. Če se volitev udeležita različni
+skupini volivcev, se delež glasov lahko spremeni tudi ob nespremenjenih
+preferencah ljudi, ki glasujejo na obeh volitvah. Analiza preverjene
+udeležbe v letih 2016 in 2018 je pokazala, da so k spremembi
+kongresnega izida prispevale tako razlike v udeležbi kot spremembe
+izbire med volivci, ki so glasovali v obeh
+letih~\cite{pew2018}. Primerjava državnih agregatov pokaže, koliko
+se je izid spremenil, iz samih agregatov pa ne moremo določiti,
+kateri od teh procesov je povzročil spremembo.
+
+Rezultati vmesnih volitev lahko odražajo trajne razlike v strankarski
+usmerjenosti držav in kratkotrajen premik, skupen večjemu številu držav.
+Če se delež iste stranke poveča skoraj povsod, bodo države v grobem
+ohranile svoje relativne položaje, čeprav se bo nacionalno razmerje
+glasov spremenilo. Zato lahko podobnost državnih rezultatov med
+vmesnimi in predsedniškimi volitvami izhaja že iz dolgoletnih razlik
+med državami. Pri vrednotenju napovedi je zato pomembno preveriti,
+ali vmesni izid izboljša napoved ob podatkih, ki jih model že
+uporablja~\cite{mongrain2025}.
+
+\section{Čas napovedi in merjenje napake}
+
+Zgodnja napoved, pripravljena po vmesnih volitvah, ima na voljo
+drugačne podatke kot napoved v zadnjih tednih predsedniške kampanje.
+Med obema trenutkoma se objavijo podatki o gospodarstvu, določijo se
+kandidati in zberejo nove ankete. Uporaba teh informacij lahko
+izboljša pozno napoved, pri preizkusu zgodnje napovedi pa mora
+vsak vhod ustrezati informacijam, ki so bile znane ob izbranem
+časovnem preseku~\cite{gelman2020,abramowitz}. Enako načelo velja
+za ocenjevanje modela na zgodovinskih ciklih. Pri napovedi
+posameznega cikla se model lahko uči iz izidov prejšnjih ciklov.
+
+Za napoved razlike med deležema je povprečna absolutna napaka
+povprečje absolutnih odstopanj med napovedano in dejansko razliko.
+Izražena je v odstotnih točkah. Omogoča primerjavo tudi takrat, ko
+modela pri vseh državah napovesta istega zmagovalca. Zmaga v državi,
+verjetnost zmage in število elektorskih glasov so dodatni možni
+cilji, ki zahtevajo svoja merila. Vrednotenje FiveThirtyEight za
+leto 2020 denimo kaže, da lahko model pravilno napove večino
+državnih zmagovalcev in hkrati sistematično podcenjuje delež
+glasov enega kandidata~\cite{barnett}.
+
+Posamezne države v istem predsedniškem ciklu so izpostavljene
+skupnim političnim razmeram, zato so lahko tudi njihove napovedne
+napake povezane~\cite{heidemanns}. Veliko državnih opazovanj v
+enem ciklu tako ne zagotavlja enake količine informacij kot več
+ločenih ciklov. Skupna napaka poda oceno velikosti odstopanja,
+rezultati po ciklih pa pokažejo, ali je ugotovljena razlika med
+modeli stabilna skozi čas.
+
+\chapter{Pregled znanstvenega področja}
+
+\section{Raziskave o vmesnih volitvah}
+
+Bafumi, Erikson in Wlezien so s pomočjo nacionalnih anket o
+volilni nameri za predstavniški dom preučili, kako se podpora
+strankama spreminja med kampanjo pred vmesnimi volitvami.
+Ugotovili so, da se podpora praviloma premakne v korist stranke,
+ki nima predsednika. To razlagajo s težnjo dela volivcev po
+političnem ravnotežju med kongresom in predsednikom~\cite{bafumi2010}.
+Študija tako ponuja razlago, zakaj lahko vmesni rezultat vključuje
+premik, značilen za kongresne volitve v sredini predsedniškega
+mandata. V ločeni študiji so isti avtorji iz nacionalnih anket
+napovedali delež glasov za predstavniški dom leta 2010 in nato
+z modelom po okrožjih ocenili porazdelitev sedežev~\cite{bafumiseats}.
+
+Wallace je v študentskem raziskovalnem članku preučil, ali lahko
+sprememba števila sedežev v predstavniškem domu po vmesnih volitvah
+pomaga napovedati ponovno izvolitev aktualnega predsednika.
+V obravnavanem vzorcu ni našel dovolj dokazov, da bi bil ta
+kazalnik uporaben za takšno napoved~\cite{wallace}. Lichtman je
+kongresni izid vključil v širši model \emph{Keys to the White
+House}. Sprememba števila sedežev je pri njem eden od trinajstih
+kazalnikov, na podlagi katerih model napove, ali bo stranka na
+oblasti obdržala predsedniški položaj. Objava za leto 2020
+pojasni uporabo kazalnikov v skupni napovedi~\cite{lichtman}.
+
+Mongrain in sodelavci so neposredno povezali rezultate vmesnih
+volitev z napovedovanjem predsedniških deležev po zveznih državah.
+Njihov razširjeni model je poleg prejšnjega predsedniškega izida
+vključeval skupni kazalnik rezultatov volitev v predstavniški
+dom in senat, guvernerskih volitev ter volitev v zakonodajne organe
+zveznih držav. Koeficient tega skupnega kazalnika v razširjenem
+modelu ni bil statistično značilen. Prejšnji predsedniški delež
+je bil medtem močno povezan z naslednjim izidom~\cite{mongrain2025}.
+
+Pri zgodovinskih napovedih za obdobje 2000--2020 je povprečna
+absolutna napaka državnih deležev znašala 3,40 odstotne točke za
+razširjeni in 3,10 za poenostavljeni model. Ker se modela razlikujeta
+v več spremenljivkah, razlika med njunima napakama opisuje uspešnost
+obeh specifikacij kot celote~\cite{mongrain2025}.
+
+\section{Uveljavljeni modeli predsedniških volitev}
+
+Fair je v ekonometričnem modelu nacionalni predsedniški izid
+povezal z gospodarskimi kazalniki in političnimi okoliščinami
+stranke na oblasti~\cite{fair}. Abramowitzev model \emph{Time for
+Change} napoveduje nacionalni dvostrankarski delež stranke na
+oblasti iz rasti realnega bruto domačega proizvoda v drugem
+četrtletju volilnega leta, neto podpore predsedniku sredi leta in
+podatka o tem, ali je stranka na oblasti prvi mandat. Pri
+zgodovinskem vrednotenju je avtor posamezno napoved pripravil z
+modelom, ocenjenim na predhodnih volitvah~\cite{abramowitz}.
+
+Razvoj napovedi po zveznih državah je povezan z združevanjem
+preteklih rezultatov in anket. Lock in Gelman sta ločeno
+ocenila nacionalni delež in relativni položaj držav ter negotovost
+napovedi izpeljala iz zgodovinskih volitev, anket in modelskih
+ocen~\cite{lockgelman}. Linzer je v dinamičnem Bayesovem modelu
+uporabil pretekle predsedniške deleže za oceno običajne podpore
+po državah. Z začetno oceno je povezal ankete, katerih informacija
+se je skozi kampanjo posodabljala~\cite{linzer}. Heidemanns, Gelman
+in Morris so za \emph{The Economist} ta pristop razširili z
+združevanjem strukturne napovedi ter nacionalnih in državnih
+anket. Upoštevali so tudi odvisnost med državnimi napakami,
+ki se pri izračunu verjetnosti elektorske zmage lahko seštevajo
+v skupen premik~\cite{heidemanns}.
+
+\section{Javno dokumentirani modeli in njihovo vrednotenje}
+
+Nate Silver je model FiveThirtyEight iz leta 2020 posodobil za
+napoved v okviru \emph{Silver Bulletin} leta 2024. V opisu
+metodologije obravnava razliko med anketami registriranih in
+verjetnih volivcev ter uporabo gospodarskih podatkov in
+informacij o aktualnem predsedniku~\cite{silver}. FiveThirtyEight
+je za leto 2024 objavil ločen dinamični Bayesov model pod vodstvom
+G.~Elliotta Morrisa. Ta je ankete združil s političnimi in
+gospodarskimi kazalniki. Med podatki za zvezne države je uporabil
+tudi dvostrankarski delež s prejšnjih predsedniških
+volitev~\cite{morris538}.
+
+Barnett in Sarfati sta naknadno ocenila napovedi FiveThirtyEight
+za leto 2020 in jih primerjala tudi s preprostejšimi anketnimi
+pristopi. FiveThirtyEight je razmeroma dobro napovedal
+zmagovalce zveznih držav, pri državnih deležih pa je nekoliko
+podcenil podporo Donaldu Trumpu~\cite{barnett}. Gelman in
+sodelavci ob primerih FiveThirtyEight in \emph{The Economist}
+obravnavajo, kako izbor informacij, ocena negotovosti in cilj
+napovedi določajo način vrednotenja modela~\cite{gelman2020}.
+
+PollyVote združuje že pripravljene napovedi iz anket, ekonometričnih
+modelov in napovednih trgov. Graefe ugotavlja, da lahko večja
+raznolikost vhodnih informacij izboljša skupno napoved~\cite{graefe}.
+Pregled modelov za volitve 2024 poleg teh pristopov obravnava tudi
+napovedi na podlagi strojnega učenja~\cite{mongrainstegmaier}.
+
+\chapter{Raziskovalna vrzel in cilji eksperimenta}
+
+\section{Raziskovalna vrzel in uporabnost eksperimenta}
+
+Pregledana literatura kaže, da je prejšnji predsedniški izid
+močan napovednik državne podpore in da je mogoče izide vmesnih volitev
+vključiti v širši predsedniški model. Raziskave, ki uporabljajo
+število sedežev ali ponovno izvolitev predsednika, dajejo
+odgovore na nacionalni ravni~\cite{wallace,lichtman}. Mongrain in
+sodelavci se približajo vprašanju po zveznih državah, vendar njihov
+kazalnik združuje več vrst volitev, primerjana modela pa se
+razlikujeta v več vhodih~\cite{mongrain2025}. Iz pregledanih
+raziskav tako ni mogoče neposredno oceniti, kako se anketna
+napoved po zveznih državah spremeni, če nagib iz prejšnjih
+predsedniških volitev nadomestimo z nagibom iz vmesnih volitev.
+
+Zgodovinski napovedni eksperiment primerja oba vira nagiba na
+istih državah, pri istem časovnem preseku in z istimi anketami.
+Z dodatno primerjavo ocenimo prispevek vmesnega nagiba ob enakih
+nacionalnih utežeh. V kombiniranem modelu preverimo, kako se izbor
+uteži razlikuje glede na cilj napovedi.
+
+\section{Kontrolni model in razširitve}
+
+Izraz zgodovinske ankete označuje predsedniške predvolilne
+ankete iz posameznega testnega cikla. Vsi štirje modeli
+uporabljajo iste ankete, dostopne do izbranega napovednega
+preseka. Strankarski nagib je odmik državne dvostrankarske
+razlike D--R od nacionalne razlike na istih volitvah. Pozitiven
+nagib pomeni, da je zvezna država glasovala bolj demokratsko od
+celotnih ZDA. Nagib izračunamo po istem pravilu za prejšnje
+predsedniške volitve in za vmesne volitve v predstavniški dom.
+
+\begin{description}
+\item[M0] Kontrolni model s predsedniškimi anketami in strukturnimi
+političnimi dejavniki.
+\item[M1] Ankete in strankarski nagib iz prejšnjih predsedniških volitev.
+\item[M2] Ankete in strankarski nagib iz predhodnih vmesnih volitev.
+\item[M3] Ankete, strukturni politični dejavniki in tehtana
+kombinacija obeh državnih nagibov.
+\end{description}
+
+\section{Raziskovalno vprašanje in hipoteza}
+
+\textbf{Raziskovalno vprašanje.}
+V kolikšni meri lahko z rezultati vmesnih volitev v predstavniški
+dom ZDA izboljšamo anketno napoved izida naslednjih predsedniških
+volitev po zveznih državah? Izid izrazimo kot razliko med
+demokratskim in republikanskim dvostrankarskim deležem glasov.
+Najprej primerjamo napaki modelov M2 in M1, ki uporabljata
+različna vira nagiba. Prispevek vmesnega nagiba ob političnih
+dejavnikih preverimo tako, da napovedi M0 prištejemo samo vmesni
+nagib in ohranimo nacionalne uteži.
+
+\textbf{Hipoteza.}
+Model M2 bo na zgodovinskih testnih ciklih dosegel manjšo
+povprečno absolutno napako kot M1. Pri dopolnilnem preizkusu
+pričakujemo manjšo napako pri napovedi M0 z dodanim vmesnim
+nagibom kot pri osnovnem M0.
+
+\textbf{Ničelna hipoteza.}
+Model M2 ne doseže manjše povprečne absolutne napake kot M1.
+Pri dopolnilnem preizkusu M0 z dodanim vmesnim nagibom ne doseže
+manjše napake kot osnovni M0.
+
+\section{Cilji eksperimenta}
+
+\begin{enumerate}
+\item Oceniti napake razlik D--R po zveznih državah in ciklih ter
+primerjati napovedi elektorskih zmagovalcev in števila elektorskih glasov.
+\item Primerjati vira nagiba z modeloma M2 in M1 ter preveriti
+prispevek vmesnega nagiba z dodatkom k izhodišču M0.
+\item Izbrati dve različici M3 glede na različna cilja,
+pravilnost napovedanih zmagovalcev in najmanjšo napako po državah.
+\item Z izbranima različicama zasnovati napoved za leto 2028,
+ki jo je mogoče posodobiti ob novih anketah in političnih meritvah.
+\end{enumerate}
+
+\chapter{Zasnova eksperimenta}
+
+Eksperiment zasnujemo kot zgodovinski preizkus napovedovanja
+predsedniških volitev po zveznih državah. Modele primerjamo na istih
+volitvah in z istim anketnim virom. Različni viri in kombinacije
+državnega nagiba nam omogočajo preveriti njegovo napovedno vrednost
+na državni in elektorski ravni.
+
+\section{Obseg in časovni protokol}
+
+Zajemamo sedem predsedniških ciklov od leta 2000 do 2024. Za vsak
+cikel \(t\) uporabimo ankete iz istega cikla, predsedniške izide iz
+leta \(t-4\), izide volitev v predstavniški dom iz leta \(t-2\)
+ter politične in gospodarske podatke, razpoložljive do preseka.
+Napovedni presek je dan pred volitvami. Merila napak po državah
+temeljijo na 350 opazovanjih, po 50 držav v vsakem od sedmih
+ciklov. Washington, D.C., vključimo v elektorsko simulacijo,
+ki zajema vseh 538 elektorskih glasov.
+
+Vsak cikel je del zgodovinskega vrednotenja. Negotovost napovedi
+ocenimo iz napak, ki izhajajo iz predhodnih ciklov. Pri M3 vseh
+sedem ciklov uporabimo tudi za izbor kombinacij uteži. Ocene za
+izbrani različici M3 zato opisujejo njuno ujemanje z zgodovinskim
+vzorcem, na katerem sta bili izbrani.
+
+\section{Podatki in njihova vloga}
+
+\subsection{Nacionalne predsedniške ankete}
+
+Uporabimo lokalni arhivski izvleček nacionalnih predsedniških
+anket iz arhiva RealClearPolitics in drugih virov, med njimi
+izvlečka Walsh, Dolfin in DiNardo za leto 2000~\cite{rcp,walshpolls}.
+Zapisi vsebujejo izvajalca, obdobje merjenja, poročano podporo
+kandidatoma in datum objave, kadar je znan. Izvleček pokriva
+del objavljenih anket. Število meritev se med cikli razlikuje.
+
+Izberemo ankete, katerih merjenje se konča v 14-dnevnem oknu do
+preseka in ki so do takrat že objavljene. Kadar datum objave manjka,
+za približek uporabimo naslednji dan po koncu merjenja. Od vsakega
+izvajalca obdržimo zadnjo ustrezno meritev. Za vsako anketo izračunamo razliko med
+deležema podpore kandidatoma med anketiranci, ki izberejo D ali R.
+Enostavno povprečje teh razlik označimo z \(A_t\).
+
+\subsection{Volilni izidi in elektorski glasovi}
+
+Za vmesne in predsedniške izide uporabimo uradne zbirke Federal
+Election Commission~\cite{fec_data}. Pri napovedi leta 2000
+predsedniški nagib izhaja iz leta 1996, vmesni pa iz leta 1998.
+Za glasove \(D\) in \(R\) zapišemo razliko kot \(100(D-R)/(D+R)\).
+Nacionalno razliko na vsakih volitvah izračunamo iz seštevka
+glasov vseh 50 držav. Strankarski nagib je razlika med državno
+in nacionalno razliko. Pozitiven nagib pomeni večjo relativno
+podporo demokratski stranki~\cite{lockgelman}.
+
+Če državni seštevek vmesnih volitev ne vsebuje glasov za eno od
+glavnih strank, namesto vmesnega uporabimo predsedniški nagib.
+Isto nadomestitev uporabimo za Washington, D.C. Pri vrednotenju
+držav zato ohranimo skupni nabor 50 držav. Državne in okrožne
+predsedniške izide za Maine in Nebrasko uporabimo za določitev,
+kako se napoved okrožja razlikuje od državne napovedi. Razdelitev
+in uradno oddane elektorske glasove povzamemo iz ameriškega
+nacionalnega arhiva~\cite{nara_electoral}.
+
+\subsection{Strukturni politični dejavniki}
+
+Podpora predsedniku je povprečni delež vprašanih, ki odobravajo
+njegovo delo. Uporabimo pravočasne meritve American Presidency
+Project, zaključene v 60 dneh do preseka~\cite{app_approval}.
+Če datum objave manjka, kot približek uporabimo sedemdnevni
+zamik. Za vsak cikel zabeležimo tudi stranko predsednika in
+podatek o njegovi ponovni kandidaturi.
+
+Gospodarski sklop sestavljajo medletna rast četrtletnega realnega
+BDP, medletna inflacija indeksa cen življenjskih potrebščin in
+mesečna stopnja brezposelnosti. Iz arhiva Federal Reserve Bank
+of Philadelphia za vsak kazalnik vzamemo zadnje opazovanje
+iz izdaje, dostopne do preseka~\cite{phillyfed}.
+
+\section{Napovedni modeli}
+
+Gospodarsko oceno \(G_t\) sestavimo kot povprečje treh enako
+uteženih kazalnikov. Nevtralne vrednosti so 2\,\% pri rasti
+BDP, 2\,\% pri inflaciji in 4\,\% pri brezposelnosti. Odmike
+preslikamo na lestvico od \(-100\) do \(100\), na kateri
+dvotočkovni odmik doseže rob lestvice. Višja rast ter nižja
+inflacija in brezposelnost koristijo stranki predsednika.
+Ocena podpore \(P_t\) izhaja iz odmika od 50\,\% in doseže rob
+iste lestvice pri odmiku za 15 odstotnih točk. Ponovna
+kandidatura \(K_t\) ima vrednost \(100\) za demokratskega oziroma
+\(-100\) za republikanskega predsednika in \(0\) v odprti tekmi.
+Vse tri ocene usmerimo tako, da pozitivna vrednost pomeni
+prispevek k demokratski prednosti.
+
+Naj bosta \(L^{\mathrm{pred}}_{s,t-4}\) predsedniški in
+\(L^{\mathrm{vmes}}_{s,t-2}\) vmesni nagib države \(s\), pri
+čemer slednji vključuje opisano nadomestitev. Napovedi so
+\begin{align*}
+\widehat y_{\mathrm{M0},s,t} &=
+  0{,}50 A_t + 0{,}25 G_t + 0{,}20 P_t + 0{,}05 K_t,\\
+\widehat y_{\mathrm{M1},s,t} &= A_t + L^{\mathrm{pred}}_{s,t-4},\\
+\widehat y_{\mathrm{M2},s,t} &= A_t + L^{\mathrm{vmes}}_{s,t-2},\\
+\widehat y_{\mathrm{M3},s,t} &=
+  w_A A_t + w_G G_t + w_P P_t + w_K K_t\\
+&\quad {}+ \lambda L^{\mathrm{vmes}}_{s,t-2}
+  + (1-\lambda)L^{\mathrm{pred}}_{s,t-4}.
+\end{align*}
+Napovedane državne razlike M1, M2 in M3 omejimo na interval
+od \(-100\) do \(100\) odstotnih točk. Pri M0 ima vsaka država
+istega cikla enako nacionalno oceno. Pri M3 preostala nacionalna
+utež pripada izenačenju, vsota uteži obeh nagibov pa je ena.
+
+\subsection{Izbor različic M3}
+
+Mreža obsega 672 kombinacij. Delež vmesnega nagiba \(\lambda\)
+ima vrednosti 5, 10, 25, 50, 75, 90 in 95\,\%. Utež ankete
+se giblje od 10 do 90\,\% v korakih po deset odstotnih točk
+ter vključuje še 65, 75 in 85\,\%. Utež vsakega od treh
+političnih dejavnikov znaša 1 ali 2\,\%.
+
+Različico \emph{M3 (zmagovalci)} izberemo med kombinacijami
+s sedmimi pravilno napovedanimi elektorskimi zmagovalci.
+Prednost ima kombinacija z manjšo elektorsko napako, pri
+izenačenju pa kombinacija z manjšo napako po državah.
+Različico \emph{M3 (napaka)} izberemo po najmanjši povprečni
+absolutni napaki državnih razlik v celotni mreži.
+
+\section{Elektorska simulacija in merila vrednotenja}
+
+Pri elektorski simulaciji vsaki napovedani državni razliki
+prištejemo skupni nacionalni in neodvisni državni premik iz
+normalnih porazdelitev. Skupni premik upošteva povezanost
+napak med državami~\cite{heidemanns}. Varianco skupnega premika
+ocenimo iz razlik med povprečnimi napakami prejšnjih ciklov,
+državno varianco pa iz razlik po državah znotraj teh ciklov.
+Za prvi cikel predpostavimo standardni odklon celotne napake 20
+odstotnih točk. Pri manj kot dveh predhodnih ciklih nacionalni
+sestavini namenimo četrtino skupne variance. Če je na voljo
+en predhodni cikel, skupno varianco ocenimo iz njegovih
+kvadratov napak.
+
+Za vsak cikel uporabimo 100\,000 simulacij. V Mainu in Nebraski
+državna napoved določa po dva elektorja, napoved posameznega
+kongresnega okrožja pa enega. Okrožno razliko ocenimo iz odmika
+okrožja od državne razlike na prejšnjih predsedniških volitvah.
+Kandidat potrebuje najmanj 270 elektorskih glasov za zmago.
+Pri M1, M2 in M3 kot napovedanega zmagovalca izberemo kandidata
+z višjo simulirano verjetnostjo elektorske zmage. Pri M0
+zmagovalca napovemo po predznaku nacionalne ocene. Za oceno
+napake v številu elektorjev pri M0 dodatno simuliramo glasove
+iz iste nacionalne ocene za vse države in Washington, D.C.
+
+Glavno merilo je povprečna absolutna napaka (MAE) napovedane
+razlike D--R, izražena v odstotnih točkah. Vsaka država in
+vsak cikel imata enako težo. Dodatno izračunamo koren
+povprečne kvadratne napake (RMSE), ki večja odstopanja bolj
+poudari. Na elektorski ravni štejemo pravilno napovedane
+zmagovalce in izračunamo MAE števila elektorskih glasov.
+Točkovna napoved za demokrata je mediana simuliranega števila
+elektorjev, za republikanca pa 538 minus ta mediana. Odstopanja
+od uradno oddanih glasov povprečimo čez oba kandidata in
+vseh sedem ciklov.
+
+Primerjava M2 z M1 ob istem anketnem izhodišču pokaže razliko
+med viroma nagiba. V dopolnilni primerjavi nacionalni oceni
+M0 prištejemo samo vmesni nagib in tako preverimo njegov
+prispevek ob istih nacionalnih utežeh.
+
+\section{Zasnova napovedi za leto 2028}
+
+Za napoved predvidimo obe izbrani različici M3. Predsedniški
+nagib temelji na izidu leta 2024, vmesni pa na začasnem zajemu
+izidov predstavniškega doma leta 2026~\cite{callthemap}.
+Napoved je strankarska. Za vsak presek so upravičene meritve,
+objavljene najpozneje na dan preseka.
+
+Nacionalno anketno razliko ocenimo z eksponentno uteženim
+povprečjem. Anketa, zaključena 30 dni prej, ima polovico uteži
+novejše ankete. Za podporo predsedniku in gospodarske kazalnike
+vzamemo zadnjo dostopno meritev glede na čas merjenja ali
+opazovanega obdobja. Če za kazalnik še ni meritve, izhajamo
+iz njegove nevtralne vrednosti.
+
+Negotovost meritev in sprememb kazalnikov do volitev vključimo
+v simulacijo. Spremembe skozi čas opišemo z naključnim hodom,
+zato se varianca do volitev povečuje, pričakovana vrednost
+pa ob odsotnosti novih meritev ostaja enaka. Oceni verjetnosti
+zmage spremljata mediani elektorskih glasov in osrednji
+80-odstotni napovedni interval. Za izračun državnih in
+elektorskih izidov uporabimo razdelitev elektorjev, ki velja
+za leto 2028~\cite{nara_allocation}. Posodobitev napovedi je
+predvidena v Jupyter notebooku in spletni aplikaciji.
+
+\section{Ponovljivost}
+
+Zasnova predvideva Python v okolju JupyterLab. Za podatkovne
+tabele uporabimo \texttt{pandas}, za izračune in simulacije
+pa \texttt{NumPy}. Vhodni podatki so shranjeni skupaj z evidenco
+virov. Časovne preseke, izbor meritev in uteži določimo v
+notebooku, da je mogoče preizkus ponoviti z istimi podatki.
+
+\chapter{Izvedba eksperimenta}
+\label{ch:izvedba}
+
+Eksperiment smo izvedli v Jupyter notebooku
+\texttt{raziskovalni\_eksperiment.ipynb}. Najprej smo pripravili
+skupne vhodne podatke, nato izračunali kontrolno napoved M0 ter
+državne napovedi modelov M1, M2 in M3. V nadaljevanju je opisan
+tudi postopek, s katerim smo državne napovedi pretvorili v
+simulacije elektorskega kolegija.
+
+\section{Uvoz in priprava podatkov}
+
+\subsection{Uradni volilni izidi}
+
+Notebook je iz lokalnih kopij zbirk Federal Election Commission
+prebral izide sedmih vmesnih volitev v predstavniški dom in
+sedmih predsedniških volitev~\cite{fec_data}. Pri izvirnih
+datotekah je preveril leto, vrsto volitev, velikost datoteke in
+kontrolno vsoto SHA-256. Kongresno tabelo za leto 1998 je prebral
+iz datoteke PDF, večino drugih tabel pa iz delovnih zvezkov
+Excel. Pri predsedniških volitvah je upošteval razlike v
+razporeditvi stolpcev in zapisu kandidatov. V viru za leto 2000
+je združil glasove istega kandidata z različnih strankarskih
+vrstic na glasovnici. Vmesne seštevke je pri tem preskočil, da
+bi preprečil podvajanje glasov.
+
+Vsak zapis smo poenotili na leto, vrsto volitev in oznako države
+ter ločeno hranili glasove demokratske, republikanske in drugih
+strank oziroma kandidatov. Preverili smo enoličnost zapisov,
+pokritost držav, veljavnost števila glasov in ujemanje z
+objavljenimi seštevki. Podatke o drugih kandidatih smo ohranili
+za preverjanje izvornih vsot. Za razliko D--R smo v imenovalcu
+uporabili vsoto glasov za glavni stranki. Predsedniške izide iz
+leta 1996 smo uvozili iz lokalnega arhivskega izvlečka, preverili
+njihove seštevke in jih dodali tabeli prejšnjih predsedniških
+izidov za napoved cikla 2000.
+
+\subsection{Ankete in politični dejavniki}
+
+Vsaki predsedniški anketi smo pripisali presek njenega cikla.
+Izbrali smo ankete, katerih merjenje je bilo zaključeno v
+14-dnevnem oknu in katerih objava je bila dostopna do dneva
+pred volitvami. Če datuma objave ni bilo, smo uporabili
+naslednji dan po koncu merjenja in zapis označili. Pri vsakem
+izvajalcu smo obdržali zadnjo ustrezno meritev in uporabili
+izločitev ankete CNN/ORC iz leta 2012, opisano v zasnovi.
+Iz deležev podpore za D in R smo izračunali dvostrankarsko
+razliko vsake ankete in izračunali enako uteženo povprečje
+izbranih razlik za vsak cikel.
+
+Po enakem časovnem preseku smo iz arhiva American Presidency
+Project izbrali pravočasne meritve podpore delu predsednika,
+zaključene v zadnjih 60 dneh~\cite{app_approval}. Pri manjkajočih
+datumih objave smo uporabili sedemdnevni zamik. Podporo smo
+izračunali kot povprečje izbranih deležev odobravanja. Za
+gospodarske kazalnike smo iz ustreznih izdaj arhiva Philadelphia
+Fed vzeli zadnje opazovanje, ki je bilo na voljo do
+preseka~\cite{phillyfed}. Pripravili smo medletno rast realnega
+BDP, medletno inflacijo in mesečno stopnjo brezposelnosti. Po
+ciklih smo dodali stranko predsednika in podatek o njegovi
+ponovni kandidaturi.
+
+\subsection{Povezovanje tabel in priprava elektorskih enot}
+
+Nacionalne podatke smo združili po predsedniškem letu. Državne
+podatke smo povezali po oznaki države in pripadajočem letu
+prejšnjih predsedniških oziroma vmesnih volitev. Tako smo za
+vsak cikel pripravili vhodno tabelo za 50 držav in ločeno
+tabelo dejanskih predsedniških izidov za poznejšo primerjavo.
+Preverili smo, da obe tabeli za vsak cikel pokrivata iste
+države in da je vsaka kombinacija leta in države enolična.
+
+Iz izvlečka ameriškega nacionalnega arhiva smo dodali
+razpoložljivo število elektorjev in uradno oddane glasove za
+oba glavna kandidata po državah in ciklih~\cite{nara_electoral}.
+Preverili smo, da razdelitev skupaj z Washingtonom, D.C.,
+v vsakem ciklu zajema 538 elektorjev. Za Maine in Nebrasko
+smo pripravili še zapise za vseh pet kongresnih okrožij ter
+ločena zapisa za dva elektorja, ki ju v vsaki od teh držav
+določa državni izid. Državne seštevke iz okrožnih podatkov smo
+primerjali s seštevki FEC. Pri Mainu smo ohranili tudi razliko,
+ki jo povzročajo uradno evidentirani glasovi vojaških in
+čezmorskih volivcev brez pripisa okrožju.
+
+\section{M0 kot kontrolni model}
+
+V modelu M0 smo za vsak cikel oblikovali štiri nacionalne
+sestavine. Anketna sestavina je dvostrankarska razlika iz
+izbranih predsedniških anket. Za gospodarsko sestavino smo
+rast BDP, inflacijo in brezposelnost najprej preslikali na
+skupno omejeno lestvico, nato izračunali njihovo enako uteženo
+povprečje. Na isto lestvico smo preslikali odmik podpore
+predsedniku od 50\,\%. Politične ocene smo usmerili glede na
+stranko predsednika. Pri ponovni kandidaturi smo dodelili
+polno oceno v smeri njegove stranke, v odprti tekmi pa vrednost
+nič.
+
+Nacionalno oceno smo izračunali kot uteženo vsoto. Anketam
+smo dodelili 50\,\%, gospodarstvu 25\,\%, podpori predsedniku
+20\,\% in ponovni kandidaturi 5\,\%. Iz predznaka ocene smo
+določili napovedanega zmagovalca. Za poznejšo primerjavo razlik
+po državah smo isto nacionalno oceno pripisali vsaki državi
+tega cikla. Za primerjavo napak v številu elektorjev smo M0
+vključili še v ločeno elektorsko simulacijo z enako nacionalno
+oceno za vse države in Washington, D.C.
+
+\section{M1 z nagibom iz predsedniških volitev}
+
+Za vsako državo smo iz prejšnjih predsedniških volitev
+izračunali razliko D--R in od nje odšteli nacionalno razliko
+na istih volitvah. Nacionalno razliko smo izračunali iz
+seštevka glasov 50 držav. Tako dobljeni nagib smo prišteli
+nacionalnemu anketnemu povprečju napovedovanega cikla.
+Napovedano razliko smo omejili na interval od \(-100\) do
+\(100\) odstotnih točk. Isti postopek smo uporabili za
+Washington, D.C., za potrebe elektorske simulacije.
+
+\section{M2 z nagibom iz vmesnih volitev}
+
+Pri M2 smo ohranili isto nacionalno anketno povprečje in
+namesto predsedniškega izračunali odmik razlike D--R na
+volitvah v predstavniški dom dve leti pred napovedovanim
+ciklom. Kadar v državnem kongresnem seštevku ni bilo glasov
+za eno od glavnih strank, smo uporabili predsedniški nagib
+iz M1. Enako nadomestitev smo uporabili za Washington, D.C.
+Zastavico nadomestitve smo shranili ob napovedi, da je iz
+tabele razviden uporabljeni vir nagiba. Tudi pri M2 smo vsoto
+anketne razlike in nagiba omejili na isti interval.
+
+\section{M3 s kombiniranim nagibom in političnimi dejavniki}
+
+Pri M3 smo v vsaki kombinaciji uteži na novo izračunali
+nacionalno izhodišče iz anketne razlike in treh ocen iz M0.
+Nato smo mu prišteli tehtano povprečje vmesnega in
+predsedniškega nagiba. Pri vmesnem nagibu smo ohranili
+nadomestitve iz M2. Vsota obeh uteži nagiba je bila ena.
+Napovedano razliko smo omejili enako kot pri M1 in M2.
+
+Za vsako od 672 kombinacij v mreži smo izračunali državno
+napako. Pri iskanju kombinacij, ki pravilno napovedo vse
+zmagovalce, smo elektorski preizkus začeli z letom 2016.
+Po prvi napačni napovedi zmagovalca smo simulacije za to
+kombinacijo ustavili. Med kombinacijami, ki prestanejo
+preizkus vseh sedmih ciklov, merilo za izbiro različice
+\emph{M3 (zmagovalci)} najprej upošteva napako števila
+elektorjev, nato državno napako. Za različico
+\emph{M3 (napaka)} merilo upošteva najmanjšo povprečno
+absolutno napako državnih razlik v celotni mreži. Za obe
+izbrani različici smo nato ponovno izvedli simulacijo vseh
+sedmih ciklov. Te cikle smo uporabili tudi za izbor uteži.
+
+\section{Simulacija elektorskega kolegija}
+
+\subsection{Ocena negotovosti}
+
+Simulacija je izhajala iz točkovne napovedi razlike D--R za
+vsako državo. Negotovost smo za vsak model in cikel ocenili
+iz razlik med dejanskimi in napovedanimi izidi prejšnjih
+ciklov. Varianca skupnega nacionalnega premika je izhajala
+iz variance povprečnih napak po ciklih. Varianco neodvisnega
+državnega premika smo ocenili kot povprečje varianc državnih
+napak znotraj ciklov. Za prvi cikel smo uporabili začetni
+standardni odklon celotne napake 20 odstotnih točk. Ko je
+bil na voljo samo en prejšnji cikel, smo skupno varianco
+ocenili iz povprečja kvadratov njegovih napak. V obeh začetnih
+ciklih smo četrtino variance pripisali skupnemu nacionalnemu
+premiku.
+
+\subsection{Pretvorba državnih razlik v elektorske glasove}
+
+Za vsak cikel smo izvedli 100\,000 ponovitev. Leto cikla smo
+uporabili kot seme generatorja naključnih števil, zato so
+primerjani modeli za isti cikel uporabljali iste standardne
+naključne vrednosti. V vsakem žrebu smo napovedani državni
+razliki prišteli nacionalni premik, skupen vsem državam, in
+neodvisni premik za posamezno državo. Predznak tako dobljene
+razlike je določal, kateri kandidat v žrebu prejme elektorske
+glasove te enote.
+
+V Mainu in Nebraski je državna razlika določila po dva
+elektorja. Za vsako kongresno okrožje smo simulirani državni
+razliki prišteli odmik okrožja od države na prejšnjih
+predsedniških volitvah. Zmagovalec okrožja je dobil enega
+elektorja. Vsoto vseh glasov za republikanskega kandidata
+smo dobili kot razliko med 538 in številom glasov za
+demokratskega kandidata.
+
+Verjetnost zmage smo izračunali kot delež ponovitev, v katerih
+kandidat prejme najmanj 270 elektorjev. Izenačenje smo
+zabeležili pri razdelitvi 269 proti 269. Za točkovno napoved
+števila elektorjev smo uporabili mediano simulacij, za
+osrednji 80-odstotni interval pa 10. in 90. percentil. S
+primerjavo analitičnih državnih verjetnosti in simuliranih
+deležev zmag smo preverili skladnost simulacije z modelom
+napovedne negotovosti.
+
+\chapter{Rezultati eksperimenta}
+\label{ch:rezultati}
+
+V poglavju primerjamo kontrolni model M0, modela M1 in M2 ter
+obe izbrani različici M3 na sedmih predsedniških volitvah med
+letoma 2000 in 2024. V preglednicah po ciklih oznaka M3-Z pomeni
+različico, izbrano po pravilnosti napovedi zmagovalcev, M3-N pa
+različico, izbrano po najmanjši napaki državnih razlik.
+
+\section{Napake napovedi po zveznih državah}
+
+Preglednica~\ref{tab:rezultati-povzetek} združuje merila za
+vse modele. MAE in RMSE po državah sta izračunana na 350
+opazovanjih, po 50 držav v vsakem od sedmih ciklov. Napake
+državnih razlik D--R so v odstotnih točkah. Najnižji vrednosti
+sta pri M3 (napaka), kjer znaša MAE 4,07 in RMSE 5,67 odstotne
+točke. Pri M1 znašata 4,38 in 5,84, pri M2 pa 10,89 in
+16,28 odstotne točke.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Skupna primerjava napovednih modelov na sedmih predsedniških volitvah.}
+\label{tab:rezultati-povzetek}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & \shortstack{MAE\\(o.\ t.)} & \shortstack{RMSE\\(o.\ t.)}
+ & \shortstack{MAE\\elektorjev} & \shortstack{Pravilni\\zmagovalci}\\
+\midrule
+M0               & 21,76 & 26,81 & 104,50 & 4/7\\
+M1               &  4,38 &  5,84 &  32,07 & 6/7\\
+M2               & 10,89 & 16,28 &  34,07 & 6/7\\
+M3 (zmagovalci)  & 10,07 & 15,24 &  33,50 & \textbf{7/7}\\
+M3 (napaka)      & \textbf{4,07} & \textbf{5,67} & \textbf{25,21} & 6/7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Preglednica~\ref{tab:rezultati-drzave-cikli} prikazuje MAE po
+posameznih ciklih. M1 ima najnižjo napako v letih 2004 in
+2008, M3-N pa v preostalih petih ciklih. M1 doseže nižji MAE
+od M2 v vseh sedmih ciklih. V dodatni primerjavi z nespremenjenimi
+nacionalnimi utežmi znaša MAE osnovnega M0 21,76, ob dodatku
+vmesnega nagiba pa 16,96 odstotne točke.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Povprečna absolutna napaka razlike D--R po ciklih v odstotnih točkah.}
+\label{tab:rezultati-drzave-cikli}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Leto & M0 & M1 & M2 & M3-Z & M3-N\\
+\midrule
+2000 & 20,56 & 5,49 & 16,32 & 15,55 & \textbf{5,29}\\
+2004 & 14,33 & \textbf{3,87} & 15,23 & 14,52 & 3,98\\
+2008 & 36,75 & \textbf{5,48} & 13,87 & 13,43 & 5,53\\
+2012 & 17,71 & 3,90 & 7,54 & 7,22 & \textbf{3,57}\\
+2016 & 18,70 & 6,59 & 11,38 & 10,04 & \textbf{5,95}\\
+2020 & 26,66 & 3,34 & 6,43 & 4,73 & \textbf{2,20}\\
+2024 & 17,61 & 1,98 & 5,45 & 4,98 & \textbf{1,97}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Napake napovedi števila elektorskih glasov}
+
+Elektorska napaka je absolutno odstopanje točkovne napovedi
+od uradno oddanih glasov. V preglednici~\ref{tab:rezultati-elektorji}
+je za vsak cikel prikazano povprečje odstopanj za demokratskega
+in republikanskega kandidata. Najnižji MAE čez vseh sedem
+ciklov znaša 25,21 glasu na kandidata pri M3-N. Sledijo M1
+z 32,07, M3-Z s 33,50, M2 s 34,07 in M0 s 104,50 glasu na
+kandidata.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Povprečna absolutna napaka elektorskih glasov na kandidata po ciklih.}
+\label{tab:rezultati-elektorji}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Leto & M0 & M1 & M2 & M3-Z & M3-N\\
+\midrule
+2000 & 141,5 & 26,5 & 23,5 & \textbf{0,5} & 10,5\\
+2004 &  48,5 & 10,5 & \textbf{0,5} & \textbf{0,5} & 28,5\\
+2008 & 170,0 & \textbf{6,0} & 44,0 & 73,0 & 14,0\\
+2012 &  91,0 & 47,0 & 61,0 & 62,0 & \textbf{40,0}\\
+2016 &  52,5 & 77,5 & 56,5 & \textbf{38,5} & 62,5\\
+2020 & 163,0 & 35,0 & 16,0 & 29,0 & \textbf{4,0}\\
+2024 &  65,0 & 22,0 & 37,0 & 31,0 & \textbf{17,0}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Pravilno napovedani zmagovalci}
+
+Preglednica~\ref{tab:rezultati-zmagovalci} navaja napovedane
+in dejanske elektorske zmagovalce. D označuje demokratskega,
+R pa republikanskega kandidata. M0 je pravilno napovedal
+štiri od sedmih zmagovalcev in zgrešil leta 2000, 2012 in
+2016. M1, M2 in M3-N so v vseh ciklih izbrali iste
+zmagovalce in zgrešili leto 2016. M3-Z je pravilno napovedal
+vseh sedem zmagovalcev.
+
+Pri M3-Z je leta 2016 republikanski kandidat dobil elektorsko
+večino v 49,64\,\% simulacij, demokratska kandidatka pa v
+49,29\,\% simulacij. Po merilu višje verjetnosti elektorske
+zmage je bil napovedani zmagovalec republikanski kandidat.
+Mediani števila elektorjev sta znašali 269 za vsakega
+kandidata.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Dejanski in napovedani elektorski zmagovalci po ciklih. Odebeljene celice označujejo napačno napoved.}
+\label{tab:rezultati-zmagovalci}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Leto & Dejanski izid & M0 & M1 & M2 & M3-Z & M3-N\\
+\midrule
+2000 & R & \textbf{D} & R & R & R & R\\
+2004 & R & R & R & R & R & R\\
+2008 & D & D & D & D & D & D\\
+2012 & D & \textbf{R} & D & D & D & D\\
+2016 & R & \textbf{D} & \textbf{D} & \textbf{D} & R & \textbf{D}\\
+2020 & D & D & D & D & D & D\\
+2024 & R & R & R & R & R & R\\
+\midrule
+Pravilno & & 4/7 & 6/7 & 6/7 & 7/7 & 6/7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\chapter{Ugotovitve in omejitve eksperimenta}
+\label{ch:ugotovitve}
+
+\section{Napovedna vrednost vmesnih volitev}
+
+Raziskovalno vprašanje se nanaša na to, koliko lahko vmesni
+izidi izboljšajo anketno napoved naslednjih predsedniških
+volitev po zveznih državah. Zgodovinski preizkus kaže, da je
+njihov prispevek odvisen od izhodišča napovedi. Ko smo
+nacionalni oceni M0 dodali vmesni nagib in ohranili uteži
+anket in političnih dejavnikov, se je povprečna absolutna
+napaka zmanjšala za približno 4,80 odstotne točke, z 21,76
+na 16,96. Vmesni izidi so v tem primeru prispevali informacijo
+o razlikah med državami, saj je osnovni M0 vsem državam istega
+cikla pripisal enako nacionalno oceno.
+
+Pri neposredni primerjavi dveh virov nagiba je bil ob enakem
+anketnem izhodišču M1 natančnejši od M2 v vseh sedmih ciklih.
+Zamenjava predsedniškega nagiba z vmesnim je skupni MAE
+povečala s 4,38 na 10,89 odstotne točke. Oba modela sta
+pravilno napovedala šest elektorskih zmagovalcev. Enako število
+pravilnih zmagovalcev tako lahko spremljajo različne napake
+pri napovedi velikosti prednosti po državah
+(preglednici~\ref{tab:rezultati-drzave-cikli}
+in~\ref{tab:rezultati-zmagovalci}). Za obravnavane volitve
+so bili vmesni izidi uporabni kot državni dodatek k nacionalni
+oceni. Prejšnji predsedniški izidi so ob skupnem anketnem
+izhodišču dali natančnejšo oceno državnih razlik.
+
+\section{Presoja hipotez}
+
+Rezultati glavne primerjave ne podpirajo hipoteze, da M2
+doseže manjšo povprečno absolutno napako kot M1. V tem
+vzorcu je smer razlike skladna z ničelno hipotezo. Rezultat
+dopolnilne primerjave podpira pričakovanje, da M0 z dodanim
+vmesnim nagibom doseže manjšo napako kot osnovni M0.
+Pri tej primerjavi smo ohranili iste nacionalne sestavine in
+uteži, zato lahko razliko pripišemo dodatku nagiba po postopku
+M2. Presoja obeh hipotez temelji na opisni primerjavi napak
+v sedmih ciklih.
+
+\section{Razlaga razlik med različicama M3}
+
+Različici M3 pokažeta, kako izbira merila vpliva na izbor
+uteži. Različica, izbrana za napoved zmagovalcev, jih je
+pravilno napovedala vseh sedem. Različica z najmanjšo napako
+po državah je dosegla šest pravilnih napovedi, hkrati pa je
+imela nižjo napako v številu elektorjev, 25,21 v primerjavi
+s 33,50 glasu na kandidata. Leta 2016 je bila razlika med
+simuliranima verjetnostma zmage pri različici za zmagovalce
+samo približno 0,35 odstotne točke. Ta pravilna napoved
+odraža tesno razmerje simuliranih verjetnosti.
+
+Pri različici M3 z najmanjšo napako je imel vmesni nagib
+samo 5-odstotno utež.
+Dosegla je nižji MAE od M1, vendar se od M1 razlikuje tudi
+po uteži anket in prisotnosti političnih dejavnikov. Razliko
+v napaki med njima zato obravnavamo kot rezultat celotne
+specifikacije. Prispevek vmesnega nagiba ob nespremenjenih
+nacionalnih utežeh ocenjujemo z dopolnilno primerjavo pri M0.
+
+\section{Omejitve eksperimenta}
+
+\subsection{Velikost vzorca in izbor uteži}
+
+Eksperiment obsega 350 državnih opazovanj v sedmih volilnih
+ciklih. Države znotraj istega cikla si delijo nacionalne
+politične razmere in isto anketno izhodišče, zato njihovih
+napak ne moremo obravnavati kot neodvisnih ponovitev
+predsedniških volitev~\cite{heidemanns}. Izid enega cikla
+lahko občutno spremeni delež pravilno napovedanih zmagovalcev.
+
+Pri M3 smo kombinacije uteži izbrali in ovrednotili na istih
+sedmih ciklih. Sedem pravilnih zmagovalcev zato meri ujemanje
+z obravnavanim zgodovinskim vzorcem. Za neodvisno oceno
+napovedne uspešnosti bi potrebovali cikle, ki pri izboru uteži
+niso sodelovali. Najmanjša dosežena napaka velja za pregledano
+mrežo. Ker je bila pri izbrani različici utež vmesnega nagiba
+na spodnji meji mreže, preizkus pušča odprto vprašanje, kako
+bi se obnesle manjše uteži pri sicer primerljivih nastavitvah.
+
+\subsection{Primerljivost volitev in kakovost vhodnih podatkov}
+
+Volitve v predstavniški dom imajo drugačno kandidatno
+ponudbo in volilno udeležbo kot predsedniške volitve. V
+posameznih kongresnih okrožjih lahko manjka kandidat ene od
+glavnih strank. Državni seštevki vmesnih volitev zato poleg
+strankarske podpore odražajo tudi okoliščine kongresne
+tekme. Kadar je v državnem kongresnem seštevku manjkala ena
+od glavnih strank, smo ohranili državo v vzorcu z nadomestnim
+predsedniškim nagibom. Primerjava M1 in M2 je tako v teh
+primerih deloma temeljila na istem viru.
+
+Anketni arhiv zajema del objavljenih meritev. Za nekatere
+ankete smo morali oceniti datum objave. Skupno nacionalno
+anketno izhodišče zajame spremembe v podpori po vsej državi,
+razlike med državami pa ocenjujemo predvsem iz preteklih
+volilnih izidov. Ta zasnova omejuje, koliko lahko napoved
+sproti zajame nove premike, ki se pojavijo le v posameznih
+državah.
+
+\subsection{Elektorska negotovost in napovedni horizont}
+
+Simulacija uporablja skupni nacionalni premik in neodvisne
+državne premike. Ta predpostavka zajame del povezanosti napak,
+regionalne povezanosti pa posebej ne ocenjuje. Negotovost v
+zgodnjih ciklih temelji na majhnem številu predhodnih napak
+in na začetnih predpostavkah. Pri napovedih okrožij Maina in
+Nebraske je prenos preteklih razlik po oznaki okrožja
+približek, kadar se njegove meje spremenijo.
+
+Zgodovinsko vrednotenje uporablja ankete in politične podatke,
+razpoložljive do dneva pred predsedniškimi volitvami. Prispevek
+vmesnih izidov smo torej ocenili v napovedi ob koncu kampanje.
+Za zgodnjo napoved leta 2028 se lahko nacionalni kazalniki,
+kandidati in razmere do volitev še spremenijo. Zgodovinske
+napake zato same po sebi ne dajejo ocene natančnosti napovedi
+pri tako dolgem časovnem horizontu.
+
+\chapter{Uporaba ugotovitev eksperimenta}
+\label{ch:uporaba}
+
+Obe različici M3 smo uporabili za zgodnjo napoved ameriških
+predsedniških volitev leta 2028. Model M3 (zmagovalci) je bil
+izbran po pravilnosti napovedi elektorskih zmagovalcev,
+model M3 (napaka) pa po povprečni absolutni napaki državnih
+razlik D--R. Uteži, izbrane v zgodovinskem preizkusu, smo
+prenesli v napoved za leto 2028. Predsedniški nagib izhaja iz
+izidov leta 2024, vmesni nagib pa iz začasnega zajema izidov
+volitev v predstavniški dom leta 2026~\cite{callthemap}.
+
+\section{Napoved predsedniških volitev leta 2028}
+
+Podatkovni presek je 15.~december 2026. Nacionalno anketno
+izhodišče temelji na dveh zgodnjih anketah o izbiri med
+strankama. Z eksponentnim uteževanjem s 30-dnevno razpolovno
+dobo znaša ocenjena dvostrankarska razlika 11,93 odstotne točke
+v korist demokratov. Zadnje dostopne meritve kažejo
+33-odstotno podporo predsedniku, 2,29-odstotno medletno rast
+realnega BDP, 3,73-odstotno medletno inflacijo in
+4,00-odstotno brezposelnost. V osnovnem scenariju je
+predsednik republikanec in ne kandidira ponovno.
+
+Za vsako različico smo v 100\,000 ponovitvah simulirali
+nacionalne kazalnike in napovedne napake ter razdelili
+vseh 538 elektorskih glasov~\cite{nara_allocation}. Model
+napoveduje izid za kandidata obeh glavnih strank. Verjetnost
+zmage pomeni delež ponovitev z najmanj 270 elektorskimi
+glasovi za posameznega kandidata. Osrednji 80-odstotni
+interval za število demokratskih elektorjev sega od 10. do
+90. percentila simulirane porazdelitve.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Napoved elektorskega kolegija za leto 2028 ob preseku 15.~decembra 2026.}
+\label{tab:uporaba-napoved-2028}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Različica & \shortstack{Zmaga D\\(\%)} & \shortstack{Zmaga R\\(\%)}
+ & \shortstack{Izenačenje\\(\%)} & \shortstack{Mediana\\D : R}
+ & \shortstack{80\,\% interval\\za D}\\
+\midrule
+M3 (zmagovalci) & 70,9 & 28,5 & 0,6 & 299 : 239 & 231--366\\
+M3 (napaka)     & 83,2 & 16,5 & 0,3 & 342 : 196 & 246--449\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Obe različici pri tem preseku dajeta prednost demokratom
+(preglednica~\ref{tab:uporaba-napoved-2028}). Ocena je višja pri
+M3 (napaka), ki večjo težo daje anketni razliki in
+predsedniškemu nagibu. Osrednji interval pri obeh različicah
+zajema tudi izide, pri katerih demokratski kandidat ne doseže
+elektorske večine. Široka intervala odražata negotovost
+zgodnje napovedi in možne spremembe nacionalnih kazalnikov
+do volitev.
+
+\section{Pogoji za elektorsko zmago}
+
+V analizi občutljivosti smo spreminjali ocenjeno sredino
+izbranega kazalnika. Njegov standardni odklon, zgodovinska
+nagiba, uteži modela in ostali kazalniki so bili določeni
+po osnovnem scenariju. Uporabili smo iste simulirane naključne
+premike kot pri osnovni napovedi. V vsakem žrebu smo določili
+nacionalni premik, pri katerem demokrati dosežejo 269 oziroma
+270 elektorskih glasov. Iz žrebov smo nato ocenili praga,
+pri katerih posamezna stranka osvoji elektorsko večino v
+več kot polovici ponovitev.
+
+\begin{table}[htbp]
+\centering
+\caption{Približni pragovi nacionalne anketne razlike D--R za več kot
+50\,\% možnosti elektorske zmage. Vrednosti so v odstotnih točkah.}
+\label{tab:uporaba-pragi-2028}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Različica & Demokrati & Republikanci\\
+\midrule
+M3 (zmagovalci) & nad \(+0{,}70\) & pod \(+0{,}33\)\\
+M3 (napaka) & nad \(-0{,}37\) & pod \(-0{,}52\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Pozitivna razlika D--R pomeni nacionalno anketno prednost
+demokratov. Po M3 (zmagovalci) lahko republikanci presežejo
+50-odstotno verjetnost elektorske zmage tudi ob zelo majhni
+nacionalni anketni prednosti demokratov. Po M3 (napaka) za
+takšno verjetnost potrebujejo nacionalno anketno prednost
+približno 0,52 odstotne točke. Med obema pragovoma v
+posameznem modelu nobena stranka nima več kot 50\,\%
+možnosti za večino, saj del ponovitev vodi v izenačenje
+(preglednica~\ref{tab:uporaba-pragi-2028}).
+
+\section{Vpliv drugih kazalnikov}
+
+Ob povečanju anketne razlike D--R za eno odstotno točko se
+verjetnost demokratske zmage poveča za 1,62 odstotne točke
+pri M3 (zmagovalci) in za 1,96 pri M3 (napaka). Enak
+posamezni premik gospodarskega kazalnika ali podpore
+predsedniku ima pri obeh modelih manjši učinek. Pri
+izhodiščni anketni razliki sprememba katerega koli od teh
+štirih kazalnikov znotraj preverjenega razpona sama ne
+privede do več kot 50-odstotne verjetnosti republikanske
+zmage.
+
+Praga se lahko premakneta, če hkrati spremenimo anketno
+razliko in gospodarsko oceno. Pri medletni rasti BDP
+1,29\,\% je republikanski anketni prag v M3 (zmagovalci)
+približno \(+0{,}02\), pri rasti BDP 3,29\,\% pa
+približno \(+0{,}62\) odstotne točke. V M3 (napaka)
+se isti prag premakne s približno \(-0{,}80\) na
+\(-0{,}25\) odstotne točke. Višja rast BDP v tej
+specifikaciji izboljša izhodišče stranke predsednika,
+ki je v osnovnem scenariju republikanska.
+
+V ločenem hipotetičnem preizkusu ponovne kandidature
+predsednika se verjetnost republikanske zmage poveča na
+34,18\,\% pri M3 (zmagovalci) in 23,12\,\% pri M3
+(napaka). Obe oceni ostaneta pod 50\,\%. Vsi navedeni
+pogoji veljajo za obravnavani podatkovni presek in
+predpostavke simulacije. Z novimi anketami ali političnimi
+meritvami se lahko spremenijo tako verjetnosti zmage kot
+pragovi.
+
+\chapter*{Zaključek}
+\phantomsection
+\addcontentsline{toc}{chapter}{Zaključek}
+
+Rezultati vmesnih volitev v predstavniški dom ZDA prispevajo
+informacijo o razlikah v strankarski podpori med zveznimi državami.
+V sedmih obravnavanih ciklih je dodatek vmesnega nagiba k nacionalni
+kontrolni napovedi M0 zmanjšal povprečno absolutno napako za 4,80
+odstotne točke. Pri enakem anketnem izhodišču je nagib iz prejšnjih
+predsedniških volitev v vseh sedmih ciklih omogočil natančnejšo
+napoved državnih razlik. Napovedna vrednost vmesnih izidov je
+tako odvisna od tega, katere informacije model že uporablja.
+
+V napovedi za leto 2028 obe različici M3 združujeta oba nagiba
+z nacionalnimi anketami in političnimi dejavniki. Pri preseku
+15.~decembra 2026 pripisujeta demokratom 70,9 oziroma 83,2\,\%
+možnosti za elektorsko zmago. Razlika med ocenama pokaže,
+kako različne uteži vplivajo na napoved ob istih vhodnih podatkih.
+Ker sta bili različici izbrani in ovrednoteni na istih zgodovinskih
+ciklih, napoved obravnavamo kot zgodnjo oceno. Nove ankete in
+politične meritve bodo omogočile posodobitev verjetnosti in
+pogojev za zmago obeh strank.
+
+\backmatter
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{\bibname}
+\begin{thebibliography}{99}
+\raggedright
+
+\bibitem{mongrain2025}
+P.~Mongrain, R.~Nadeau, B.~Jérôme in V.~Jérôme (2025).
+State-Level Forecasts for the 2024 US Presidential Election: Trump Back with a Vengeance?
+\emph{PS: Political Science \& Politics}, 58(2), 234--243.
+\url{https://doi.org/10.1017/S104909652400088X}.
+
+\bibitem{lockgelman}
+K.~Lock in A.~Gelman (2010).
+Bayesian Combination of State Polls and Election Forecasts.
+\emph{Political Analysis}, 18(3), 337--348.
+\url{https://doi.org/10.1093/pan/mpq002}.
+
+\bibitem{mongrainstegmaier}
+P.~Mongrain in M.~Stegmaier (2025).
+Introduction to Forecasting the 2024 US Elections.
+\emph{PS: Political Science \& Politics}, 58(2), 184--191.
+\url{https://doi.org/10.1017/S1049096524001008}.
+
+\bibitem{gelman2020}
+A.~Gelman, J.~Hullman, C.~Wlezien in G.~E. Morris (2020).
+Information, Incentives, and Goals in Election Forecasts.
+\emph{Judgment and Decision Making}, 15(5), 863--880.
+\url{https://doi.org/10.1017/S1930297500007981}.
+
+\bibitem{abramowitz}
+A.~I. Abramowitz (2016).
+Will Time for Change Mean Time for Trump?
+\emph{PS: Political Science \& Politics}, 49(4), 659--660.
+\url{https://doi.org/10.1017/S1049096516001268}.
+
+\bibitem{bafumi2010}
+J.~Bafumi, R.~S. Erikson in C.~Wlezien (2010).
+Balancing, Generic Polls and Midterm Congressional Elections.
+\emph{The Journal of Politics}, 72(3), 705--719.
+\url{https://doi.org/10.1017/S0022381610000113}.
+
+\bibitem{pew2018}
+S.~Keeter in R.~Igielnik (2020).
+\emph{Democrats Made Gains From Multiple Sources in 2018 Midterm Victories}.
+Pew Research Center.
+\url{https://www.pewresearch.org/social-trends/2020/09/08/democrats-made-gains-from-multiple-sources-in-2018-midterm-victories/}.
+
+\bibitem{bafumiseats}
+J.~Bafumi, R.~S. Erikson in C.~Wlezien (2010).
+Forecasting House Seats from Generic Congressional Polls: The 2010 Midterm Election.
+\emph{PS: Political Science \& Politics}, 43(4), 633--636.
+\url{https://doi.org/10.1017/S104909651000106X}.
+
+\bibitem{wallace}
+D.~Wallace (2012).
+Midterm Elections Used to Gauge President's Reelection Chances.
+\emph{Bridges}, 6. Študentski raziskovalni članek.
+\url{https://www.coastal.edu/media/academics/bridges/pdf/WallaceFinalonline.pdf}.
+
+\bibitem{lichtman}
+A.~J. Lichtman (2020).
+The Keys to the White House: Forecast for 2020.
+\emph{Harvard Data Science Review}, 2(4).
+\url{https://hdsr.mitpress.mit.edu/pub/xhgpcyoa/release/3}.
+
+\bibitem{fair}
+R.~C. Fair (1996).
+Econometrics and Presidential Elections.
+\emph{Journal of Economic Perspectives}, 10(3), 89--102.
+\url{https://doi.org/10.1257/jep.10.3.89}.
+
+\bibitem{linzer}
+D.~A. Linzer (2013).
+Dynamic Bayesian Forecasting of Presidential Elections in the States.
+\emph{Journal of the American Statistical Association}, 108(501), 124--134.
+\url{https://doi.org/10.1080/01621459.2012.737735}.
+
+\bibitem{heidemanns}
+M.~Heidemanns, A.~Gelman in G.~E. Morris (2020).
+An Updated Dynamic Bayesian Forecasting Model for the U.S. Presidential Election.
+\emph{Harvard Data Science Review}, 2(4).
+\url{https://hdsr.mitpress.mit.edu/pub/nw1dzd02/release/2}.
+
+\bibitem{silver}
+N.~Silver (2024).
+\emph{2024 Presidential Election Model Methodology Update}.
+Silver Bulletin.
+\url{https://www.natesilver.net/p/model-methodology-2024}.
+
+\bibitem{morris538}
+G.~E. Morris (2024).
+\emph{How 538's 2024 Presidential Election Forecast Works}.
+ABC News.
+\url{https://abcnews.com/538/538s-2024-presidential-election-forecast-works/story?id=113068753}.
+
+\bibitem{barnett}
+A.~Barnett in A.~Sarfati (2023).
+The Polls and the U.S. Presidential Election in 2020 \ldots\ and 2024.
+\emph{Statistics and Public Policy}, 10(1).
+\url{https://doi.org/10.1080/2330443X.2023.2199809}.
+
+\bibitem{graefe}
+A.~Graefe (2023).
+Embrace the Differences: Revisiting the PollyVote Method of Combining Forecasts for U.S. Presidential Elections (2004 to 2020).
+\emph{International Journal of Forecasting}, 39(1), 170--177.
+\url{https://doi.org/10.1016/j.ijforecast.2021.09.010}.
+
+\bibitem{rcp}
+RealClearPolitics. \emph{RealClearPolitics Polling Archive}.
+\url{https://www.realclearpolling.com/historical-polling-archive}.
+
+\bibitem{walshpolls}
+E.~Walsh, S.~Dolfin in J.~DiNardo (2009).
+\emph{Lies, Damn Lies, and Pre-Election Polling}. Spletne priloge.
+\url{https://www.aeaweb.org/conference/2009/retrieve.php?pdfid=424}.
+
+\bibitem{fec_data}
+Federal Election Commission. \emph{Election Results and Voting Information}.
+\url{https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/}.
+
+\bibitem{app_approval}
+The American Presidency Project. \emph{Presidential Job Approval}.
+\url{https://www.presidency.ucsb.edu/statistics/data/presidential-job-approval}.
+
+\bibitem{phillyfed}
+Federal Reserve Bank of Philadelphia.
+\emph{Real-Time Data Set for Macroeconomists}.
+\url{https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/real-time-data-set-for-macroeconomists}.
+
+\bibitem{nara_electoral}
+National Archives and Records Administration.
+Electoral College Results.
+\url{https://www.archives.gov/electoral-college/results}
+
+\bibitem{nara_allocation}
+National Archives and Records Administration.
+Distribution of Electoral Votes.
+\url{https://www.archives.gov/electoral-college/allocation}
+
+\bibitem{callthemap}
+Call the Map.
+Election results data.
+\url{https://www.callthemap.com/results/data}
+
+\end{thebibliography}
+\end{document}

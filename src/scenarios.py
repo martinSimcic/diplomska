@@ -1,111 +1,166 @@
-"""Joint electoral paths, conditional events and turnout accounting."""
-from collections import Counter
+"""Scenariji za isti model elektorskega kolegija kot v notebooku."""
+
+import json
+from pathlib import Path
+from statistics import NormalDist
+
 import numpy as np
 
-def summarize(margins,weights,threshold,held=0,other_held=0,total=None):
-    margins=np.asarray(margins); weights=np.asarray(weights,dtype=int)
-    if len(weights)!=margins.shape[1] or np.any(weights<=0):
-        raise ValueError('Positive allocation weight required for every unit')
-    wins=margins>0
-    seats=held+wins@weights
-    total=int(held+other_held+sum(weights)) if total is None else total
-    # With complementary D/R control thresholds a Senate 50/50 can be resolved
-    # by the stated VP assumption; a 269/269 College is explicitly unresolved.
-    rep_threshold=total-threshold+1 if total==100 else threshold
-    dem=seats>=threshold
-    rep=(total-seats)>=rep_threshold
-    unresolved=~(dem|rep)
-    return {'dem_win_probability':float(dem.mean()),'rep_win_probability':float(rep.mean()),
-            'unresolved_probability':float(unresolved.mean()),
-            'dem_total_interval_90':np.quantile(seats,[.05,.5,.95]).tolist(),
-            'dem_race_probabilities':wins.mean(axis=0).tolist(),
-            'margin_interval_90':np.quantile(margins,[.05,.5,.95],axis=0).T.tolist(),
-            'draws':len(margins),'mc_se_dem_win':float(np.sqrt(dem.mean()*(1-dem.mean())/len(margins)))}
 
-def uniform_threshold(margins,weights,threshold,held=0):
-    """Per-draw D-R margin shift (percentage points) to reach a majority."""
-    weights=np.asarray(weights)
-    need=threshold-held
-    if need<=0:
-        return {'always_wins':True,'threshold_interval_90':None}
-    if need>weights.sum():
-        return {'impossible':True,'threshold_interval_90':None}
-    order=np.argsort(-np.asarray(margins),axis=1)
-    sorted_margin=np.take_along_axis(margins,order,axis=1)
-    cumulative=np.cumsum(weights[order],axis=1)
-    tipping=(cumulative>=need).argmax(axis=1)
-    needed=-sorted_margin[np.arange(len(margins)),tipping]
-    return {'threshold_interval_90':np.quantile(needed,[.05,.5,.95]).tolist(),
-            'unit':'D-minus-R margin percentage points',
-            'interpretation':'Uniform additive margin scenario; not a causal campaign effect.'}
+# Referenčna vrednost, razdalja do polnega signala, predznak, delilec uteži.
+FACTORS = {
+    "approval": (50, 15, 1, 3),
+    "gdp": (2, 2, 1, 9),
+    "inflation": (2, 2, -1, 9),
+    "unemployment": (4, 2, -1, 9),
+}
+MIN_POLL_SD = 2.0
+NORMAL = NormalDist()
 
-def condition(margins,constraints,min_draws=500):
-    keep=np.ones(len(margins),dtype=bool)
-    for index,party in constraints.items():
-        if party not in {'D','R'}:
-            raise ValueError('Condition party must be D or R')
-        if not 0<=int(index)<margins.shape[1]:
-            raise ValueError('Unknown electoral unit')
-        keep&=(margins[:,int(index)]>0) if party=='D' else (margins[:,int(index)]<0)
-    n=int(keep.sum())
-    return (margins[keep] if n>=min_draws else None),{'retained_draws':n,'event_probability':float(keep.mean()),
-                                                    'sufficient':n>=min_draws,'minimum_draws':min_draws}
 
-def paths(margins,units,weights,threshold,held=0,party='D',limit=5):
-    signed=np.asarray(margins) if party=='D' else -np.asarray(margins)
-    probs=(signed>0).mean(axis=0)
-    # A limited conditional universe: outside races fixed at marginal favorites.
-    competitive=np.flatnonzero((probs>.1)&(probs<.9))
-    competitive=sorted(competitive,key=lambda i:abs(probs[i]-.5))[:12]
-    outside=[i for i in range(len(units)) if i not in competitive]
-    assumed=[i for i in outside if probs[i]>=.5]
-    base=held+sum(weights[i] for i in assumed)
-    outside_event=np.ones(len(margins),dtype=bool)
-    for i in outside:
-        outside_event&=(signed[:,i]>0) if i in assumed else (signed[:,i]<0)
-    bits=np.zeros(len(margins),dtype=int)
-    for j,i in enumerate(competitive):
-        bits|=(signed[:,i]>0).astype(int)<<j
-    frequencies=Counter(bits[outside_event].tolist())
-    combinations=[]
-    for mask in range(1<<len(competitive)):
-        selected=[competitive[j] for j in range(len(competitive)) if mask&(1<<j)]
-        score=base+sum(weights[i] for i in selected)
-        if score<threshold or any(score-weights[i]>=threshold for i in selected):
-            continue
-        combinations.append({'units':[units[i] for i in selected],'total':int(score),
-                             'joint_event_probability':frequencies[mask]/len(margins)})
-    combinations.sort(key=lambda x:x['joint_event_probability'],reverse=True)
-    return {'party':party,'assumed_wins':[units[i] for i in assumed],
-            'assumed_losses':[units[i] for i in outside if i not in assumed],
-            'competitive_universe':[units[i] for i in competitive],'base_total':int(base),
-            'paths':combinations[:limit],
-            'caveat':'Minimal coalitions within at most 12 competitive units; other outcomes fixed. Paths are not exhaustive or additive.'}
+class Forecast:
+    """Izhodišče M2 in ponovljivi skupni žrebi za primerjavo scenarijev."""
 
-def turnout_share(cells):
-    """Cells must be mutually exclusive; preferences are conditional on voting."""
-    if not cells:
-        raise ValueError('Provide voter groups with population, turnout and support')
-    denominator=0.; numerator=0.; validated=[]
-    for c in cells:
-        n=float(c['population']); t=float(c['turnout']); p=float(c['dem_support'])
-        q=float(c.get('two_party_fraction',1))
-        if not np.isfinite([n,t,p,q]).all() or n<0 or not 0<=t<=1 or not 0<=p<=1 or not 0<=q<=1:
-            raise ValueError('Population must be nonnegative; turnout and support must be in [0,1]')
-        denominator+=n*t*q; numerator+=n*t*q*p
-        validated.append((c.get('name','group'),n,t,p,q))
-    if denominator<=0:
-        raise ValueError('The scenario must include some voters')
-    thresholds=[]; lead=2*numerator-denominator
-    for name,n,t,p,q in validated:
-        other=lead-n*t*q*(2*p-1)
-        support=.5-other/(2*n*t*q) if n*t*q>0 else None
-        turnout=-other/(n*q*(2*p-1)) if n*q>0 and p!=.5 else None
-        thresholds.append({'group':name,'dem_support_tie_threshold':support,
-                           'turnout_tie_threshold':turnout,'turnout_favors':'D' if p>.5 else ('R' if p<.5 else 'neither'),
-                           'support_threshold_feasible':support is not None and 0<=support<=1,
-                           'turnout_threshold_feasible':turnout is not None and 0<=turnout<=1})
-    return {'dem_two_party_share':numerator/denominator,'margin':100*(2*numerator/denominator-1),
-            'expected_two_party_voters':denominator,
-            'group_thresholds':thresholds,
-            'caveat':'User-supplied accounting scenario. No fitted demographic or causal inference.'}
+    def __init__(self, inputs):
+        self.inputs = inputs
+        self.states = list(inputs["centers"])
+        self.center = np.array([inputs["centers"][state] for state in self.states])
+        self.state_shift = np.array([state != "DC" for state in self.states])
+        self.sigma = inputs["sigma"]
+        self.rho = inputs["rho"]
+        self.factors = inputs["factors"]
+        self.index_effect = inputs["index_effect"]
+        self.sign = inputs["incumbent_sign"]
+        turnout = np.array([inputs["national_weights"][state] for state in self.states])
+        self.national_weights = turnout / turnout.sum()
+
+        self.unit_state = np.array([
+            *range(len(self.states)),
+            *(self.states.index(district[:2]) for district in inputs["district_offsets"]),
+        ])
+        self.unit_offset = np.array([
+            *np.zeros(len(self.states)), *inputs["district_offsets"].values(),
+        ])
+        self.unit_votes = np.array([
+            *(inputs["statewide_votes"][state] for state in self.states),
+            *np.ones(len(inputs["district_offsets"]), dtype=int),
+        ])
+        if self.unit_votes.sum() != 538:
+            raise ValueError("Model mora vsebovati 538 elektorskih glasov.")
+        rng = np.random.default_rng(inputs["seed"])
+        draws = inputs["draws"]
+        common = rng.standard_normal((draws, 1))
+        local = rng.standard_normal((draws, len(self.states)))
+        self.deviations = self.sigma * (np.sqrt(self.rho) * common + np.sqrt(1 - self.rho) * local)
+        self.measurement_noise = rng.standard_normal(draws)
+
+    @classmethod
+    def load(cls, path):
+        return cls(json.loads(Path(path).read_text(encoding="utf-8")))
+
+    def _factor_score(self, name, value):
+        neutral, full_range, direction, _ = FACTORS[name]
+        return self.sign * np.clip(direction * (value - neutral) / full_range, -1, 1)
+
+    def factor_shift(self, factors):
+        """Sprememba demokratskega deleža v odstotnih točkah glede na M2."""
+        return sum(
+            self.index_effect * (self._factor_score(name, value) - self._factor_score(name, self.factors[name]))
+            / FACTORS[name][3]
+            for name, value in factors.items()
+        )
+
+    def factor_value_at_shift(self, name, target_shift):
+        neutral, full_range, direction, divisor = FACTORS[name]
+        score = self._factor_score(name, self.factors[name]) + divisor * target_shift / self.index_effect
+        if abs(score) > 1:
+            return None
+        value = neutral + full_range * score / (direction * self.sign)
+        if value < 0 and name in {"approval", "unemployment"}:
+            return None
+        return float(value)
+
+    def _prior(self, factors):
+        center = self.center + self.factor_shift(factors) * self.state_shift
+        return center, center + self.deviations
+
+    def _poll_basis(self, factors, area, sample_size):
+        if sample_size <= 0:
+            raise ValueError("Velikost vzorca mora biti pozitivna.")
+        center, draws = self._prior(factors)
+        if area == "US":
+            weights = self.national_weights
+            expected, observed = float(center @ weights), draws @ weights
+        else:
+            index = self.states.index(area)
+            weights = np.zeros(len(self.states))
+            weights[index] = 1
+            expected, observed = center[index], draws[:, index]
+
+        # Cov(X, w'X) in Var(w'X + napaka meritve), v odstotnih točkah.
+        covariance = self.sigma**2 * (self.rho + (1 - self.rho) * weights)
+        poll_sd = np.sqrt(2500 / sample_size + MIN_POLL_SD**2)
+        observation_var = float(weights @ covariance + poll_sd**2)
+        gain = covariance / observation_var
+        simulated_poll = observed + poll_sd * self.measurement_noise
+        return center, draws, expected, simulated_poll, gain, covariance
+
+    def _votes(self, draws):
+        return (draws[:, self.unit_state] + self.unit_offset > 50) @ self.unit_votes
+
+    def run(self, factors=None, poll=None):
+        """Vrne elektorsko porazdelitev in analitične verjetnosti po državah."""
+        factors = {} if factors is None else factors
+        if poll is None:
+            center, draws = self._prior(factors)
+            sd = np.full(len(self.states), self.sigma)
+        else:
+            area, sample_size, dem_share = poll
+            if not 0 <= dem_share <= 100:
+                raise ValueError("Delež ankete mora biti med 0 in 100.")
+            center, draws, expected, simulated, gain, covariance = self._poll_basis(factors, area, sample_size)
+            center = center + gain * (dem_share - expected)
+            draws = draws + (dem_share - simulated)[:, None] * gain
+            sd = np.sqrt(self.sigma**2 - gain * covariance)
+
+        electoral_votes = self._votes(draws)
+        low, median, high = np.quantile(electoral_votes, [0.1, 0.5, 0.9], method="inverted_cdf")
+        radius = NORMAL.inv_cdf(0.90) * sd
+        dem_prob = np.array([NORMAL.cdf(z) for z in (center - 50) / sd])
+        return {
+            "dem_win": float(np.mean(electoral_votes >= 270)),
+            "rep_win": float(np.mean(electoral_votes <= 268)),
+            "tie": float(np.mean(electoral_votes == 269)),
+            "dem_ev": [int(low), int(median), int(high)],
+            "histogram": np.bincount(electoral_votes, minlength=539),
+            "states": dict(zip(self.states, zip(
+                np.clip(center, 0, 100), dem_prob,
+                np.clip(center - radius, 0, 100), np.clip(center + radius, 0, 100),
+            ))),
+        }
+
+    def _thresholds(self, intercept, slope):
+        # Za vsak žreb najdemo vrednost, pri kateri se obrne 269. oziroma
+        # 270. elektorski glas. Pri nespremenljivi enoti je meja neskončna.
+        margins = 50 - intercept[:, self.unit_state] - self.unit_offset
+        unit_slope = slope[self.unit_state]
+        crossing = np.where(margins < 0, -np.inf, np.inf)
+        np.divide(margins, unit_slope, out=crossing, where=unit_slope > 0)
+        order = np.argsort(crossing, axis=1)
+        votes = np.cumsum(self.unit_votes[order], axis=1)
+        threshold = []
+        for required in (269, 270):
+            column = (votes >= required).argmax(axis=1)
+            pivot = crossing[np.arange(len(crossing)), order[np.arange(len(crossing)), column]]
+            threshold.append(float(np.median(pivot)))
+        return tuple(threshold)
+
+    def shift_thresholds(self):
+        """Meji za več kot 50 % žrebov za R (pod) in D (nad)."""
+        return self._thresholds(self.center + self.deviations, self.state_shift)
+
+    def poll_thresholds(self, area="US", sample_size=1000, factors=None):
+        _, draws, _, simulated, gain, _ = self._poll_basis(
+            {} if factors is None else factors, area, sample_size
+        )
+        return self._thresholds(draws - simulated[:, None] * gain, gain)

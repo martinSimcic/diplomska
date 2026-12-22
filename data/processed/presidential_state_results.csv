@@ -1,0 +1,358 @@
+year,office,state,dem_votes,rep_votes,other_votes,source_blank,source_file,source_table,total_votes,dem_share_two_party,rep_share_two_party,dem_margin_pp,other_share,quality_flags,vote_basis
+2000,president,AK,79004,167398,39158,False,2000presge.xls,Master (with Totals & Percents),285560,0.320630514363,0.679369485637,-35.8738971275,0.137127048606,other_share_above_10pct,candidate_totals_all_ballot_lines
+2000,president,AL,692611,941173,32488,False,2000presge.xls,Master (with Totals & Percents),1666272,0.423930580787,0.576069419213,-15.2138838427,0.0194974169883,,candidate_totals_all_ballot_lines
+2000,president,AR,422768,472940,26073,False,2000presge.xls,Master (with Totals & Percents),921781,0.471993104896,0.528006895104,-5.60137902084,0.0282854604293,,candidate_totals_all_ballot_lines
+2000,president,AZ,685341,781652,65023,False,2000presge.xls,Master (with Totals & Percents),1532016,0.467174008329,0.532825991671,-6.56519833428,0.0424427682217,,candidate_totals_all_ballot_lines
+2000,president,CA,5861203,4567429,537224,False,2000presge.xls,Master (with Totals & Percents),10965856,0.562029899991,0.437970100009,12.4059799981,0.0489906123152,,candidate_totals_all_ballot_lines
+2000,president,CO,738227,883748,119393,False,2000presge.xls,Master (with Totals & Percents),1741368,0.455140800567,0.544859199433,-8.97183988656,0.0685627621502,,candidate_totals_all_ballot_lines
+2000,president,CT,816015,561094,82416,False,2000presge.xls,Master (with Totals & Percents),1459525,0.592556580489,0.407443419511,18.5113160977,0.0564676864048,,candidate_totals_all_ballot_lines
+2000,president,DC,171923,18073,11898,False,2000presge.xls,Master (with Totals & Percents),201894,0.904876944778,0.0951230552222,80.9753889556,0.0589319147672,,candidate_totals_all_ballot_lines
+2000,president,DE,180068,137288,10266,False,2000presge.xls,Master (with Totals & Percents),327622,0.567400647853,0.432599352147,13.4801295706,0.0313348920402,,candidate_totals_all_ballot_lines
+2000,president,FL,2912253,2912790,138067,False,2000presge.xls,Master (with Totals & Percents),5963110,0.49995390592,0.50004609408,-0.00921881606711,0.0231535222392,,candidate_totals_all_ballot_lines
+2000,president,GA,1116230,1419720,60854,False,2000presge.xls,Master (with Totals & Percents),2596804,0.440162463771,0.559837536229,-11.9675072458,0.0234341906436,,candidate_totals_all_ballot_lines
+2000,president,HI,205286,137845,24820,False,2000presge.xls,Master (with Totals & Percents),367951,0.598272962804,0.401727037196,19.6545925609,0.0674546339051,,candidate_totals_all_ballot_lines
+2000,president,IA,638517,634373,42673,False,2000presge.xls,Master (with Totals & Percents),1315563,0.501627791875,0.498372208125,0.325558375036,0.0324370630673,,candidate_totals_all_ballot_lines
+2000,president,ID,138637,336937,26047,False,2000presge.xls,Master (with Totals & Percents),501621,0.291515095443,0.708484904557,-41.6969809115,0.0519256570199,,candidate_totals_all_ballot_lines
+2000,president,IL,2589026,2019421,133676,False,2000presge.xls,Master (with Totals & Percents),4742123,0.561800103158,0.438199896842,12.3600206317,0.0281890621563,,candidate_totals_all_ballot_lines
+2000,president,IN,901980,1245836,51486,False,2000presge.xls,Master (with Totals & Percents),2199302,0.419952174674,0.580047825326,-16.0095650652,0.0234101546763,,candidate_totals_all_ballot_lines
+2000,president,KS,399276,622332,50610,False,2000presge.xls,Master (with Totals & Percents),1072218,0.390830925365,0.609169074635,-21.8338149271,0.0472012221395,,candidate_totals_all_ballot_lines
+2000,president,KY,638898,872492,32797,False,2000presge.xls,Master (with Totals & Percents),1544187,0.42272212996,0.57727787004,-15.455574008,0.0212390079699,,candidate_totals_all_ballot_lines
+2000,president,LA,792344,927871,45441,False,2000presge.xls,Master (with Totals & Percents),1765656,0.460607540337,0.539392459663,-7.87849193269,0.0257360437141,,candidate_totals_all_ballot_lines
+2000,president,MA,1616487,878502,207995,False,2000presge.xls,Master (with Totals & Percents),2702984,0.647893437606,0.352106562394,29.5786875213,0.0769501410293,,candidate_totals_all_ballot_lines
+2000,president,MD,1145782,813797,65901,False,2000presge.xls,Master (with Totals & Percents),2025480,0.584708246006,0.415291753994,16.9416492012,0.0325359914687,,candidate_totals_all_ballot_lines
+2000,president,ME,319951,286616,45250,False,2000presge.xls,Master (with Totals & Percents),651817,0.52747841541,0.47252158459,5.495683082,0.0694213253106,,candidate_totals_all_ballot_lines
+2000,president,MI,2170418,1953139,108944,False,2000presge.xls,Master (with Totals & Percents),4232501,0.526346064817,0.473653935183,5.26921296347,0.0257398639717,,candidate_totals_all_ballot_lines
+2000,president,MN,1168266,1109659,160760,False,2000presge.xls,Master (with Totals & Percents),2438685,0.512864119758,0.487135880242,2.57282395162,0.0659207728755,,candidate_totals_all_ballot_lines
+2000,president,MO,1111138,1189924,58830,False,2000presge.xls,Master (with Totals & Percents),2359892,0.482880513432,0.517119486568,-3.4238973135,0.0249291069252,,candidate_totals_all_ballot_lines
+2000,president,MS,404614,572844,16726,False,2000presge.xls,Master (with Totals & Percents),994184,0.413945151608,0.586054848392,-17.2109696785,0.016823847497,,candidate_totals_all_ballot_lines
+2000,president,MT,137126,240178,33693,False,2000presge.xls,Master (with Totals & Percents),410997,0.363436380213,0.636563619787,-27.3127239573,0.0819787005745,,candidate_totals_all_ballot_lines
+2000,president,NC,1257692,1631163,22407,False,2000presge.xls,Master (with Totals & Percents),2911262,0.435360030185,0.564639969815,-12.927993963,0.00769666213484,,candidate_totals_all_ballot_lines
+2000,president,ND,95284,174852,18120,False,2000presge.xls,Master (with Totals & Percents),288256,0.352726034294,0.647273965706,-29.4547931412,0.0628607904085,,candidate_totals_all_ballot_lines
+2000,president,NE,231780,433862,31377,False,2000presge.xls,Master (with Totals & Percents),697019,0.348205191379,0.651794808621,-30.3589617242,0.0450159895211,,candidate_totals_all_ballot_lines
+2000,president,NH,266348,273559,29174,False,2000presge.xls,Master (with Totals & Percents),569081,0.493321998048,0.506678001952,-1.33560039044,0.0512651098877,,candidate_totals_all_ballot_lines
+2000,president,NJ,1788850,1284173,114203,False,2000presge.xls,Master (with Totals & Percents),3187226,0.582114094167,0.417885905833,16.4228188334,0.0358314722583,,candidate_totals_all_ballot_lines
+2000,president,NM,286783,286417,25405,False,2000presge.xls,Master (with Totals & Percents),598605,0.500319260293,0.499680739707,0.0638520586183,0.0424403404582,,candidate_totals_all_ballot_lines
+2000,president,NV,279978,301575,27417,False,2000presge.xls,Master (with Totals & Percents),608970,0.481431615003,0.518568384997,-3.71367699934,0.0450219222622,,candidate_totals_all_ballot_lines
+2000,president,NY,4107697,2403374,310928,False,2000presge.xls,Master (with Totals & Percents),6821999,0.630878852342,0.369121147658,26.1757704685,0.0455772567542,,candidate_totals_all_ballot_lines
+2000,president,OH,2186190,2351209,168058,False,2000presge.xls,Master (with Totals & Percents),4705457,0.48181568339,0.51818431661,-3.63686332192,0.0357155532396,,candidate_totals_all_ballot_lines
+2000,president,OK,474276,744337,15616,False,2000presge.xls,Master (with Totals & Percents),1234229,0.389193287779,0.610806712221,-22.1613424442,0.0126524332194,,candidate_totals_all_ballot_lines
+2000,president,OR,720342,713577,100049,False,2000presge.xls,Master (with Totals & Percents),1533968,0.502358919855,0.497641080145,0.471783971061,0.0652223514441,,candidate_totals_all_ballot_lines
+2000,president,PA,2485967,2281127,146025,False,2000presge.xls,Master (with Totals & Percents),4913119,0.521484787168,0.478515212832,4.29695743361,0.0297214457863,,candidate_totals_all_ballot_lines
+2000,president,RI,249508,130555,29049,False,2000presge.xls,Master (with Totals & Percents),409112,0.656491160676,0.343508839324,31.2982321352,0.0710050059641,,candidate_totals_all_ballot_lines
+2000,president,SC,565561,785937,31219,False,2000presge.xls,Master (with Totals & Percents),1382717,0.418469727665,0.581530272335,-16.306054467,0.0225780112633,,candidate_totals_all_ballot_lines
+2000,president,SD,118804,190700,6765,False,2000presge.xls,Master (with Totals & Percents),316269,0.383852874276,0.616147125724,-23.2294251447,0.0213900192558,,candidate_totals_all_ballot_lines
+2000,president,TN,981720,1061949,32512,False,2000presge.xls,Master (with Totals & Percents),2076181,0.480371332148,0.519628667852,-3.92573357036,0.0156595210148,,candidate_totals_all_ballot_lines
+2000,president,TX,2433746,3799639,174252,False,2000presge.xls,Master (with Totals & Percents),6407637,0.390437298514,0.609562701486,-21.9125402971,0.0271944244033,,candidate_totals_all_ballot_lines
+2000,president,UT,203053,515096,52605,False,2000presge.xls,Master (with Totals & Percents),770754,0.282744945687,0.717255054313,-43.4510108626,0.0682513486793,,candidate_totals_all_ballot_lines
+2000,president,VA,1217290,1437490,84667,False,2000presge.xls,Master (with Totals & Percents),2739447,0.458527636942,0.541472363058,-8.29447261167,0.030906602683,,candidate_totals_all_ballot_lines
+2000,president,VT,149022,119775,25511,False,2000presge.xls,Master (with Totals & Percents),294308,0.554403508968,0.445596491032,10.8807017935,0.0866812998627,,candidate_totals_all_ballot_lines
+2000,president,WA,1247652,1108864,130917,False,2000presge.xls,Master (with Totals & Percents),2487433,0.529447710094,0.470552289906,5.88954201881,0.0526313673574,,candidate_totals_all_ballot_lines
+2000,president,WI,1242987,1237279,118341,False,2000presge.xls,Master (with Totals & Percents),2598607,0.501150683032,0.498849316968,0.230136606316,0.0455401682517,,candidate_totals_all_ballot_lines
+2000,president,WV,295497,336475,16152,False,2000presge.xls,Master (with Totals & Percents),648124,0.467579259841,0.532420740159,-6.48414803187,0.0249211570625,,candidate_totals_all_ballot_lines
+2000,president,WY,60481,147947,9923,False,2000presge.xls,Master (with Totals & Percents),218351,0.290176943597,0.709823056403,-41.9646112806,0.0454451777184,,candidate_totals_all_ballot_lines
+2004,president,AK,111025,190889,10684,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,312598,0.367737170188,0.632262829812,-26.4525659625,0.0341780817536,,candidate_totals_all_ballot_lines
+2004,president,AL,693933,1176394,13122,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1883449,0.371022286477,0.628977713523,-25.7955427046,0.00696700574319,,candidate_totals_all_ballot_lines
+2004,president,AR,469953,572898,12094,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1054945,0.450642517483,0.549357482517,-9.87149650334,0.0114641047638,,candidate_totals_all_ballot_lines
+2004,president,AZ,893524,1104294,14767,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2012585,0.447249949695,0.552750050305,-10.550010061,0.00733732985191,,candidate_totals_all_ballot_lines
+2004,president,CA,6745485,5509826,166541,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,12421852,0.550413204528,0.449586795472,10.0826409056,0.0134070990381,,candidate_totals_all_ballot_lines
+2004,president,CO,1001732,1101255,27343,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2130330,0.476337704418,0.523662295582,-4.73245911649,0.0128351006652,,candidate_totals_all_ballot_lines
+2004,president,CT,857488,693826,27455,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1578769,0.552749475606,0.447250524394,10.5498951212,0.0173901311718,,candidate_totals_all_ballot_lines
+2004,president,DC,202970,21256,3360,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,227586,0.905202786474,0.0947972135256,81.0405572949,0.0147636497851,,candidate_totals_all_ballot_lines
+2004,president,DE,200152,171660,3378,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,375190,0.538315062451,0.461684937549,7.66301249018,0.00900343825795,,candidate_totals_all_ballot_lines
+2004,president,FL,3583544,3964522,61744,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,7609810,0.474763204243,0.525236795757,-5.04735915134,0.00811373739949,,candidate_totals_all_ballot_lines
+2004,president,GA,1366149,1914254,21472,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,3301875,0.416457673036,0.583542326964,-16.7084653928,0.00650297179633,,candidate_totals_all_ballot_lines
+2004,president,HI,231708,194191,3114,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,429013,0.544044480029,0.455955519971,8.80889600586,0.00725852130355,,candidate_totals_all_ballot_lines
+2004,president,IA,741898,751957,13053,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1506908,0.496633207373,0.503366792627,-0.673358525426,0.00866210810481,,candidate_totals_all_ballot_lines
+2004,president,ID,181098,409235,8114,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,598447,0.306772618166,0.693227381834,-38.6454763667,0.013558427062,,candidate_totals_all_ballot_lines
+2004,president,IL,2891550,2345946,36826,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,5274322,0.552086340496,0.447913659504,10.4172680991,0.00698212964624,,candidate_totals_all_ballot_lines
+2004,president,IN,969011,1479438,19553,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2468002,0.395765237503,0.604234762497,-20.8469524993,0.00792260298006,,candidate_totals_all_ballot_lines
+2004,president,KS,434993,736456,16307,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1187756,0.371329012189,0.628670987811,-25.7341975622,0.0137292507889,,candidate_totals_all_ballot_lines
+2004,president,KY,712733,1069439,13710,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1795882,0.399923800845,0.600076199155,-20.0152398309,0.0076341318639,,candidate_totals_all_ballot_lines
+2004,president,LA,820299,1102169,20638,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1943106,0.426690587308,0.573309412692,-14.6618825385,0.010621139557,,candidate_totals_all_ballot_lines
+2004,president,MA,1803800,1071109,37479,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2912388,0.62742855513,0.37257144487,25.485711026,0.0128688210499,,candidate_totals_all_ballot_lines
+2004,president,MD,1334493,1024703,27482,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2386678,0.565655842075,0.434344157925,13.131168415,0.0115147497903,,candidate_totals_all_ballot_lines
+2004,president,ME,396842,330201,13709,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,740752,0.545830164103,0.454169835897,9.16603282062,0.0185068686956,,candidate_totals_all_ballot_lines
+2004,president,MI,2479183,2313746,46323,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,4839252,0.51725844468,0.48274155532,3.45168893593,0.00957234713133,,candidate_totals_all_ballot_lines
+2004,president,MN,1445014,1346695,36678,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2828387,0.517609106107,0.482390893893,3.52182122134,0.0129678152247,,candidate_totals_all_ballot_lines
+2004,president,MO,1259171,1455713,16480,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2731364,0.463802873346,0.536197126654,-7.23942533088,0.00603361543903,,candidate_totals_all_ballot_lines
+2004,president,MS,458094,684981,9070,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1152145,0.400755855915,0.599244144085,-19.848828817,0.00787227302119,,candidate_totals_all_ballot_lines
+2004,president,MT,173710,266063,10672,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,450445,0.394999238243,0.605000761757,-21.0001523513,0.0236921266747,,candidate_totals_all_ballot_lines
+2004,president,NC,1525849,1961166,13992,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,3501007,0.437580279982,0.562419720018,-12.4839440037,0.00399656441704,,candidate_totals_all_ballot_lines
+2004,president,ND,111052,196651,5130,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,312833,0.360906458501,0.639093541499,-27.8187082999,0.016398525731,,candidate_totals_all_ballot_lines
+2004,president,NE,254328,512814,11044,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,778186,0.331526627404,0.668473372596,-33.6946745192,0.0141919798095,,candidate_totals_all_ballot_lines
+2004,president,NH,340511,331237,5990,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,677738,0.506902886201,0.493097113799,1.38057724027,0.00883822362034,,candidate_totals_all_ballot_lines
+2004,president,NJ,1911430,1670003,30258,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,3611691,0.533705363188,0.466294636812,6.74107263768,0.00837779311685,,candidate_totals_all_ballot_lines
+2004,president,NM,370942,376930,8432,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,756304,0.495996641136,0.504003358864,-0.80067177271,0.0111489559754,,candidate_totals_all_ballot_lines
+2004,president,NV,397190,418690,13707,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,829587,0.486824042751,0.513175957249,-2.63519144972,0.0165226793573,,candidate_totals_all_ballot_lines
+2004,president,NY,4314280,2962567,114189,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,7391036,0.59287765704,0.40712234296,18.575531408,0.0154496609136,,candidate_totals_all_ballot_lines
+2004,president,OH,2741167,2859768,26973,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,5627908,0.489412392752,0.510587607248,-2.11752144954,0.00479272226909,,candidate_totals_all_ballot_lines
+2004,president,OK,503966,959792,0,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1463758,0.344295983352,0.655704016648,-31.1408033295,0,,candidate_totals_all_ballot_lines
+2004,president,OR,943163,866831,26788,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1836782,0.521086257745,0.478913742255,4.2172515489,0.0145842021535,,candidate_totals_all_ballot_lines
+2004,president,PA,2938095,2793847,37648,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,5769590,0.512582820971,0.487417179029,2.51656419412,0.00652524702795,,candidate_totals_all_ballot_lines
+2004,president,RI,259765,169046,8323,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,437134,0.60577970248,0.39422029752,21.1559404959,0.01903992826,,candidate_totals_all_ballot_lines
+2004,president,SC,661699,937974,18057,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,1617730,0.413646413986,0.586353586014,-17.2707172028,0.011161936788,,candidate_totals_all_ballot_lines
+2004,president,SD,149244,232584,6387,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,388215,0.390867091989,0.609132908011,-21.8265816022,0.016452223639,,candidate_totals_all_ballot_lines
+2004,president,TN,1036477,1384375,16467,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2437319,0.428145545453,0.571854454547,-14.3708909095,0.00675619399841,,candidate_totals_all_ballot_lines
+2004,president,TX,2832704,4526917,51144,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,7410765,0.384898081029,0.615101918971,-23.0203837942,0.00690131180789,,candidate_totals_all_ballot_lines
+2004,president,UT,241199,663742,22903,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,927844,0.266535608399,0.733464391601,-46.6928783202,0.02468410638,,candidate_totals_all_ballot_lines
+2004,president,VA,1454742,1716959,26666,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,3198367,0.458663032865,0.541336967135,-8.26739342706,0.00833737966906,,candidate_totals_all_ballot_lines
+2004,president,VT,184067,121180,7062,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,312309,0.603010021393,0.396989978607,20.6020042785,0.0226122205892,,candidate_totals_all_ballot_lines
+2004,president,WA,1510201,1304894,43989,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2859084,0.536465376835,0.463534623165,7.29307536691,0.0153856969575,,candidate_totals_all_ballot_lines
+2004,president,WI,1489504,1478120,29383,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,2997007,0.501918032743,0.498081967257,0.383606548538,0.00980411457164,,candidate_totals_all_ballot_lines
+2004,president,WV,326541,423778,5568,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,755887,0.435202893703,0.564797106297,-12.9594212595,0.00736618039469,,candidate_totals_all_ballot_lines
+2004,president,WY,70776,167629,5023,False,2004tables.xls,Table 2. Pres Elec & Pop Vote,243428,0.296872968268,0.703127031732,-40.6254063463,0.020634438109,,candidate_totals_all_ballot_lines
+2008,president,AK,123594,193841,8762,False,tables2008.xls,Table 2. Electoral &  Pop Vote,326197,0.389352150834,0.610647849166,-22.1295698332,0.026861068618,,candidate_totals_all_ballot_lines
+2008,president,AL,813479,1266546,19794,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2099819,0.391090972464,0.608909027536,-21.7818055071,0.00942652676254,,candidate_totals_all_ballot_lines
+2008,president,AR,422310,638017,26290,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1086617,0.398282793893,0.601717206107,-20.3434412214,0.0241943573495,,candidate_totals_all_ballot_lines
+2008,president,AZ,1034707,1230111,28657,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2293475,0.456860992804,0.543139007196,-8.62780143923,0.0124950130261,,candidate_totals_all_ballot_lines
+2008,president,CA,8274473,5011781,275646,False,tables2008.xls,Table 2. Electoral &  Pop Vote,13561900,0.622784495916,0.377215504084,24.5568991832,0.020325028204,,candidate_totals_all_ballot_lines
+2008,president,CO,1288633,1073629,39200,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2401462,0.545508076581,0.454491923419,9.10161531617,0.0163233896685,,candidate_totals_all_ballot_lines
+2008,president,CT,997772,629428,19597,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1646797,0.613183382498,0.386816617502,22.6366764995,0.0119000702576,,candidate_totals_all_ballot_lines
+2008,president,DC,245800,17367,2686,False,tables2008.xls,Table 2. Electoral &  Pop Vote,265853,0.934007683334,0.0659923166658,86.8015366668,0.0101033277789,,candidate_totals_all_ballot_lines
+2008,president,DE,255459,152374,4579,False,tables2008.xls,Table 2. Electoral &  Pop Vote,412412,0.626381386499,0.373618613501,25.2762772998,0.0111029746952,,candidate_totals_all_ballot_lines
+2008,president,FL,4282074,4045624,63046,False,tables2008.xls,Table 2. Electoral &  Pop Vote,8390744,0.514196600309,0.485803399691,2.8393200618,0.00751375563359,,candidate_totals_all_ballot_lines
+2008,president,GA,1844123,2048759,31604,False,tables2008.xls,Table 2. Electoral &  Pop Vote,3924486,0.473716644892,0.526283355108,-5.25667102162,0.00805302911005,,candidate_totals_all_ballot_lines
+2008,president,HI,325871,120566,7131,False,tables2008.xls,Table 2. Electoral &  Pop Vote,453568,0.729937258785,0.270062741215,45.9874517569,0.0157220086073,,candidate_totals_all_ballot_lines
+2008,president,IA,828940,682379,25804,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1537123,0.548487777895,0.451512222105,9.69755557893,0.0167872057083,,candidate_totals_all_ballot_lines
+2008,president,ID,236440,403012,15670,False,tables2008.xls,Table 2. Electoral &  Pop Vote,655122,0.36975410195,0.63024589805,-26.04917961,0.0239192089412,,candidate_totals_all_ballot_lines
+2008,president,IL,3419348,2031179,71844,False,tables2008.xls,Table 2. Electoral &  Pop Vote,5522371,0.627342640446,0.372657359554,25.4685280891,0.0130096293784,,candidate_totals_all_ballot_lines
+2008,president,IN,1374039,1345648,31367,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2751054,0.505219534454,0.494780465546,1.04390689076,0.0114018118147,,candidate_totals_all_ballot_lines
+2008,president,KS,514765,699655,21452,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1235872,0.423877241811,0.576122758189,-15.2245516378,0.0173577846249,,candidate_totals_all_ballot_lines
+2008,president,KY,751985,1048462,26173,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1826620,0.417665724123,0.582334275877,-16.4668551754,0.014328650732,,candidate_totals_all_ballot_lines
+2008,president,LA,782989,1148275,29497,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1960761,0.405428258384,0.594571741616,-18.9143483232,0.015043648869,,candidate_totals_all_ballot_lines
+2008,president,MA,1904097,1108854,68034,False,tables2008.xls,Table 2. Electoral &  Pop Vote,3080985,0.631970782134,0.368029217866,26.3941564267,0.0220818991329,,candidate_totals_all_ballot_lines
+2008,president,MD,1629467,959862,42267,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2631596,0.629300872929,0.370699127071,25.8601745858,0.0160613559224,,candidate_totals_all_ballot_lines
+2008,president,ME,421923,295273,13967,False,tables2008.xls,Table 2. Electoral &  Pop Vote,731163,0.588295249834,0.411704750166,17.6590499668,0.0191024436412,,candidate_totals_all_ballot_lines
+2008,president,MI,2872579,2048639,80548,False,tables2008.xls,Table 2. Electoral &  Pop Vote,5001766,0.583713015762,0.416286984238,16.7426031523,0.0161039120982,,candidate_totals_all_ballot_lines
+2008,president,MN,1573354,1275409,61606,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2910369,0.552293749954,0.447706250046,10.4587499908,0.0211677625758,,candidate_totals_all_ballot_lines
+2008,president,MO,1441911,1445814,37480,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2925205,0.499324208503,0.500675791497,-0.135158299353,0.0128127772242,,candidate_totals_all_ballot_lines
+2008,president,MS,554662,724597,10606,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1289865,0.433580690071,0.566419309929,-13.2838619857,0.00822256592744,,candidate_totals_all_ballot_lines
+2008,president,MT,231667,242763,15872,False,tables2008.xls,Table 2. Electoral &  Pop Vote,490302,0.488305967161,0.511694032839,-2.33880656788,0.0323718850831,,candidate_totals_all_ballot_lines
+2008,president,NC,2142651,2128474,39664,False,tables2008.xls,Table 2. Electoral &  Pop Vote,4310789,0.501659633001,0.498340366999,0.331926600135,0.00920109984506,,candidate_totals_all_ballot_lines
+2008,president,ND,141278,168601,6742,False,tables2008.xls,Table 2. Electoral &  Pop Vote,316621,0.45591343718,0.54408656282,-8.81731256394,0.0212935970766,,candidate_totals_all_ballot_lines
+2008,president,NE,333319,452979,14983,False,tables2008.xls,Table 2. Electoral &  Pop Vote,801281,0.423909255778,0.576090744222,-15.2181488443,0.0186988085328,,candidate_totals_all_ballot_lines
+2008,president,NH,384826,316534,9610,False,tables2008.xls,Table 2. Electoral &  Pop Vote,710970,0.548685411201,0.451314588799,9.73708224022,0.013516744729,,candidate_totals_all_ballot_lines
+2008,president,NJ,2215422,1613207,39608,False,tables2008.xls,Table 2. Electoral &  Pop Vote,3868237,0.578646298714,0.421353701286,15.7292597428,0.0102392898884,,candidate_totals_all_ballot_lines
+2008,president,NM,472422,346832,10904,False,tables2008.xls,Table 2. Electoral &  Pop Vote,830158,0.576649000188,0.423350999812,15.3298000376,0.0131348490287,,candidate_totals_all_ballot_lines
+2008,president,NV,533736,412827,21285,False,tables2008.xls,Table 2. Electoral &  Pop Vote,967848,0.563867381252,0.436132618748,12.7734762504,0.021992089667,,candidate_totals_all_ballot_lines
+2008,president,NY,4804945,2752771,83215,False,tables2008.xls,Table 2. Electoral &  Pop Vote,7640931,0.635766811031,0.364233188969,27.1533622063,0.0108906885823,,candidate_totals_all_ballot_lines
+2008,president,OH,2940044,2677820,90486,False,tables2008.xls,Table 2. Electoral &  Pop Vote,5708350,0.523338407623,0.476661592377,4.66768152451,0.015851515762,,candidate_totals_all_ballot_lines
+2008,president,OK,502496,960165,0,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1462661,0.343549188773,0.656450811227,-31.2901622454,0,,candidate_totals_all_ballot_lines
+2008,president,OR,1037291,738475,52098,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1827864,0.584137211772,0.415862788228,16.8274423545,0.0285021205079,,candidate_totals_all_ballot_lines
+2008,president,PA,3276363,2655885,81024,False,tables2008.xls,Table 2. Electoral &  Pop Vote,6013272,0.552297038155,0.447702961845,10.459407631,0.0134741950805,,candidate_totals_all_ballot_lines
+2008,president,RI,296571,165391,9804,False,tables2008.xls,Table 2. Electoral &  Pop Vote,471766,0.641981375091,0.358018624909,28.3962750183,0.0207814891281,,candidate_totals_all_ballot_lines
+2008,president,SC,862449,1034896,23624,False,tables2008.xls,Table 2. Electoral &  Pop Vote,1920969,0.454555708108,0.545444291892,-9.08885837842,0.01229796004,,candidate_totals_all_ballot_lines
+2008,president,SD,170924,203054,7997,False,tables2008.xls,Table 2. Electoral &  Pop Vote,381975,0.457042927659,0.542957072341,-8.59141446823,0.020935925126,,candidate_totals_all_ballot_lines
+2008,president,TN,1087437,1479178,33134,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2599749,0.423685281976,0.576314718024,-15.2629436047,0.0127450765439,,candidate_totals_all_ballot_lines
+2008,president,TX,3528633,4479328,69834,False,tables2008.xls,Table 2. Electoral &  Pop Vote,8077795,0.440640632491,0.559359367509,-11.8718735019,0.00864518101784,,candidate_totals_all_ballot_lines
+2008,president,UT,327670,596030,28670,False,tables2008.xls,Table 2. Electoral &  Pop Vote,952370,0.354736386273,0.645263613727,-29.0527227455,0.0301038461942,,candidate_totals_all_ballot_lines
+2008,president,VA,1959532,1725005,38723,False,tables2008.xls,Table 2. Electoral &  Pop Vote,3723260,0.531825844061,0.468174155939,6.36516881226,0.0104002943657,,candidate_totals_all_ballot_lines
+2008,president,VT,219262,98974,6810,False,tables2008.xls,Table 2. Electoral &  Pop Vote,325046,0.688991817393,0.311008182607,37.7983634787,0.0209508807984,,candidate_totals_all_ballot_lines
+2008,president,WA,1750848,1229216,56814,False,tables2008.xls,Table 2. Electoral &  Pop Vote,3036878,0.587520268021,0.412479731979,17.5040536042,0.0187080284424,,candidate_totals_all_ballot_lines
+2008,president,WI,1677211,1262393,43813,False,tables2008.xls,Table 2. Electoral &  Pop Vote,2983417,0.570556782478,0.429443217522,14.1113564956,0.0146855099371,,candidate_totals_all_ballot_lines
+2008,president,WV,303857,397466,12128,False,tables2008.xls,Table 2. Electoral &  Pop Vote,713451,0.433262562329,0.566737437671,-13.3474875343,0.0169990651075,,candidate_totals_all_ballot_lines
+2008,president,WY,82868,164958,6832,False,tables2008.xls,Table 2. Electoral &  Pop Vote,254658,0.334379766449,0.665620233551,-33.1240467102,0.0268281381304,,candidate_totals_all_ballot_lines
+2012,president,AK,122640,164676,13179,False,tables2012.xls,Table 2. Electoral &  Pop Vote,300495,0.426847095184,0.573152904816,-14.6305809631,0.0438576349024,,candidate_totals_all_ballot_lines
+2012,president,AL,795696,1255925,22717,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2074338,0.387837714666,0.612162285334,-22.4324570669,0.0109514457142,,candidate_totals_all_ballot_lines
+2012,president,AR,394409,647744,27315,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1069468,0.378455946488,0.621544053512,-24.3088107025,0.0255407361417,,candidate_totals_all_ballot_lines
+2012,president,AZ,1025232,1233654,40368,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2299254,0.453866197763,0.546133802237,-9.22676044741,0.0175569989223,,candidate_totals_all_ballot_lines
+2012,president,CA,7854285,4839958,344304,False,tables2012.xls,Table 2. Electoral &  Pop Vote,13038547,0.618728111633,0.381271888367,23.7456223266,0.0264066233761,,candidate_totals_all_ballot_lines
+2012,president,CO,1323102,1185243,61177,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2569522,0.527480071521,0.472519928479,5.49601430425,0.0238087083901,,candidate_totals_all_ballot_lines
+2012,president,CT,905083,634892,18985,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1558960,0.587725774769,0.412274225231,17.5451549538,0.0121779904552,,candidate_totals_all_ballot_lines
+2012,president,DC,267070,21381,5313,False,tables2012.xls,Table 2. Electoral &  Pop Vote,293764,0.925876492021,0.0741235079788,85.1752984042,0.0180859465421,,candidate_totals_all_ballot_lines
+2012,president,DE,242584,165484,5853,False,tables2012.xls,Table 2. Electoral &  Pop Vote,413921,0.594469549193,0.405530450807,18.8939098386,0.0141403794444,,candidate_totals_all_ballot_lines
+2012,president,FL,4237756,4163447,72976,False,tables2012.xls,Table 2. Electoral &  Pop Vote,8474179,0.504422521394,0.495577478606,0.884504278732,0.00861157169326,,candidate_totals_all_ballot_lines
+2012,president,GA,1773827,2078688,47535,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3900050,0.460433509019,0.539566490981,-7.91329819611,0.0121883052781,,candidate_totals_all_ballot_lines
+2012,president,HI,306658,121015,7024,False,tables2012.xls,Table 2. Electoral &  Pop Vote,434697,0.717038485011,0.282961514989,43.4076970021,0.0161583815853,,candidate_totals_all_ballot_lines
+2012,president,IA,822544,730617,29019,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1582180,0.529593519281,0.470406480719,5.9187038562,0.0183411495531,,candidate_totals_all_ballot_lines
+2012,president,ID,212787,420911,18576,False,tables2012.xls,Table 2. Electoral &  Pop Vote,652274,0.335786131564,0.664213868436,-32.8427736872,0.028478829449,,candidate_totals_all_ballot_lines
+2012,president,IL,3019512,2135216,87286,False,tables2012.xls,Table 2. Electoral &  Pop Vote,5242014,0.585775233921,0.414224766079,17.1550467842,0.0166512336671,,candidate_totals_all_ballot_lines
+2012,president,IN,1152887,1420543,51104,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2624534,0.447996254027,0.552003745973,-10.4007491947,0.0194716471572,,candidate_totals_all_ballot_lines
+2012,president,KS,440726,692634,26611,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1159971,0.388866732547,0.611133267453,-22.2266534905,0.0229410907686,,candidate_totals_all_ballot_lines
+2012,president,KY,679370,1087190,30652,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1797212,0.384572276062,0.615427723938,-23.0855447876,0.0170553056623,,candidate_totals_all_ballot_lines
+2012,president,LA,809141,1152262,32662,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1994065,0.412531743859,0.587468256141,-17.4936512282,0.0163796064822,,candidate_totals_all_ballot_lines
+2012,president,MA,1921290,1188314,58163,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3167767,0.617856807491,0.382143192509,23.5713614981,0.0183608832342,,candidate_totals_all_ballot_lines
+2012,president,MD,1677844,971869,57614,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2707327,0.633217257869,0.366782742131,26.6434515738,0.0212807688174,,candidate_totals_all_ballot_lines
+2012,president,ME,401306,292276,19598,False,tables2012.xls,Table 2. Electoral &  Pop Vote,713180,0.578599213936,0.421400786064,15.7198427872,0.0274797386354,,candidate_totals_all_ballot_lines
+2012,president,MI,2564569,2115256,51136,False,tables2012.xls,Table 2. Electoral &  Pop Vote,4730961,0.548005320712,0.451994679288,9.60106414236,0.0108087976206,,candidate_totals_all_ballot_lines
+2012,president,MN,1546167,1320225,70169,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2936561,0.539412264617,0.460587735383,7.8824529234,0.0238949574009,,candidate_totals_all_ballot_lines
+2012,president,MO,1223796,1482440,51087,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2757323,0.452213332466,0.547786667534,-9.55733350676,0.0185277531867,,candidate_totals_all_ballot_lines
+2012,president,MS,562949,710746,11889,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1285584,0.441981008012,0.558018991988,-11.6037983976,0.0092479371243,,candidate_totals_all_ballot_lines
+2012,president,MT,201839,267928,14281,False,tables2012.xls,Table 2. Electoral &  Pop Vote,484048,0.429657681361,0.570342318639,-14.0684637278,0.0295032724027,,candidate_totals_all_ballot_lines
+2012,president,NC,2178391,2270395,56586,False,tables2012.xls,Table 2. Electoral &  Pop Vote,4505372,0.48965965097,0.51034034903,-2.06806980601,0.0125596732079,,candidate_totals_all_ballot_lines
+2012,president,ND,124827,188163,9637,False,tables2012.xls,Table 2. Electoral &  Pop Vote,322627,0.398821048596,0.601178951404,-20.2357902808,0.0298704076224,,candidate_totals_all_ballot_lines
+2012,president,NE,302081,475064,17234,False,tables2012.xls,Table 2. Electoral &  Pop Vote,794379,0.388706097318,0.611293902682,-22.2587805365,0.0216949340302,,candidate_totals_all_ballot_lines
+2012,president,NH,369561,329918,11493,False,tables2012.xls,Table 2. Electoral &  Pop Vote,710972,0.528337519783,0.471662480217,5.66750395652,0.016165193566,,candidate_totals_all_ballot_lines
+2012,president,NJ,2125101,1477568,37623,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3640292,0.589868511373,0.410131488627,17.9737022746,0.0103351599267,,candidate_totals_all_ballot_lines
+2012,president,NM,415335,335788,32635,False,tables2012.xls,Table 2. Electoral &  Pop Vote,783758,0.552952046469,0.447047953531,10.5904092938,0.0416391284044,,candidate_totals_all_ballot_lines
+2012,president,NV,531373,463567,19978,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1014918,0.534075421633,0.465924578367,6.81508432669,0.0196843488834,,candidate_totals_all_ballot_lines
+2012,president,NY,4485741,2490431,104987,False,tables2012.xls,Table 2. Electoral &  Pop Vote,7081159,0.643008945307,0.356991054693,28.6017890614,0.0148262452517,,candidate_totals_all_ballot_lines
+2012,president,OH,2827709,2661437,91701,False,tables2012.xls,Table 2. Electoral &  Pop Vote,5580847,0.51514552537,0.48485447463,3.0291050739,0.0164313768143,,candidate_totals_all_ballot_lines
+2012,president,OK,443547,891325,0,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1334872,0.33227680257,0.66772319743,-33.544639486,0,,candidate_totals_all_ballot_lines
+2012,president,OR,970488,754175,64607,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1789270,0.562711671787,0.437288328213,12.5423343575,0.0361080217072,,candidate_totals_all_ballot_lines
+2012,president,PA,2990274,2680434,82962,False,tables2012.xls,Table 2. Electoral &  Pop Vote,5753670,0.527319340019,0.472680659981,5.46386800378,0.0144189708482,,candidate_totals_all_ballot_lines
+2012,president,RI,279677,157204,9168,False,tables2012.xls,Table 2. Electoral &  Pop Vote,446049,0.640167459789,0.359832540211,28.0334919578,0.0205537956592,,candidate_totals_all_ballot_lines
+2012,president,SC,865941,1071645,26532,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1964118,0.446917452954,0.553082547046,-10.6165094091,0.0135083533678,,candidate_totals_all_ballot_lines
+2012,president,SD,145039,210610,8166,False,tables2012.xls,Table 2. Electoral &  Pop Vote,363815,0.407815008618,0.592184991382,-18.4369982764,0.0224454736611,,candidate_totals_all_ballot_lines
+2012,president,TN,960709,1462330,35538,False,tables2012.xls,Table 2. Electoral &  Pop Vote,2458577,0.396489284737,0.603510715263,-20.7021430526,0.0144547028627,,candidate_totals_all_ballot_lines
+2012,president,TX,3308124,4569843,115884,False,tables2012.xls,Table 2. Electoral &  Pop Vote,7993851,0.419921027849,0.580078972151,-16.0157944302,0.0144966424818,,candidate_totals_all_ballot_lines
+2012,president,UT,251813,740600,25027,False,tables2012.xls,Table 2. Electoral &  Pop Vote,1017440,0.253738111049,0.746261888951,-49.2523777903,0.0245980106935,,candidate_totals_all_ballot_lines
+2012,president,VA,1971820,1822522,60147,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3854489,0.519673766888,0.480326233112,3.93475337753,0.0156044030739,,candidate_totals_all_ballot_lines
+2012,president,VT,199239,92698,7353,False,tables2012.xls,Table 2. Electoral &  Pop Vote,299290,0.682472588264,0.317527411736,36.4945176528,0.0245681446089,,candidate_totals_all_ballot_lines
+2012,president,WA,1755396,1290670,79450,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3125516,0.576282982706,0.423717017294,15.2565965412,0.0254198026822,,candidate_totals_all_ballot_lines
+2012,president,WI,1620985,1407966,39483,False,tables2012.xls,Table 2. Electoral &  Pop Vote,3068434,0.535163824043,0.464836175957,7.03276480867,0.0128674757221,,candidate_totals_all_ballot_lines
+2012,president,WV,238269,417655,14514,False,tables2012.xls,Table 2. Electoral &  Pop Vote,670438,0.36325702368,0.63674297632,-27.3485952641,0.0216485342418,,candidate_totals_all_ballot_lines
+2012,president,WY,69286,170962,8813,False,tables2012.xls,Table 2. Electoral &  Pop Vote,249061,0.288393659885,0.711606340115,-42.321268023,0.0353849057058,,candidate_totals_all_ballot_lines
+2016,president,AK,116454,163387,38767,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,318608,0.416143452889,0.583856547111,-16.7713094221,0.121676166324,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,AL,729547,1318255,75570,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2123372,0.35625856406,0.64374143594,-28.7482871879,0.0355896187762,,candidate_totals_all_ballot_lines
+2016,president,AR,380494,684872,65310,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1130676,0.357148623102,0.642851376898,-28.5702753795,0.0577619052673,,candidate_totals_all_ballot_lines
+2016,president,AZ,1161167,1252401,159597,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2573165,0.48109976599,0.51890023401,-3.78004680208,0.0620236168299,,candidate_totals_all_ballot_lines
+2016,president,CA,8753792,4483814,943998,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,14181604,0.661282107958,0.338717892042,32.2564215916,0.0665649668401,,candidate_totals_all_ballot_lines
+2016,president,CO,1338870,1202484,238893,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2780247,0.526833333727,0.473166666273,5.36666674536,0.0859250994606,,candidate_totals_all_ballot_lines
+2016,president,CT,897572,673215,74133,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1644920,0.571415475173,0.428584524827,14.2830950345,0.0450678452448,,candidate_totals_all_ballot_lines
+2016,president,DC,282830,12723,15715,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,311268,0.956951883419,0.0430481165815,91.3903766837,0.0504870401069,,candidate_totals_all_ballot_lines
+2016,president,DE,235603,185127,23084,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,443814,0.559986214437,0.440013785563,11.9972428874,0.0520127801286,,candidate_totals_all_ballot_lines
+2016,president,FL,4504975,4617886,297178,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,9420039,0.493811645272,0.506188354728,-1.23767094555,0.031547427776,,candidate_totals_all_ballot_lines
+2016,president,GA,1877963,2089104,147665,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,4114732,0.473388274007,0.526611725993,-5.32234519861,0.0358869058787,,candidate_totals_all_ballot_lines
+2016,president,HI,266891,128847,33199,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,428937,0.674413374505,0.325586625495,34.8826749011,0.0773983125727,,candidate_totals_all_ballot_lines
+2016,president,IA,653669,800983,111379,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1566031,0.449364521549,0.550635478451,-10.1270956902,0.0711218360301,,candidate_totals_all_ballot_lines
+2016,president,ID,189765,409055,91435,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,690255,0.316898233192,0.683101766808,-36.6203533616,0.132465538098,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,IL,3090729,2146015,299680,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,5536424,0.590200513907,0.409799486093,18.0401027814,0.0541288022738,,candidate_totals_all_ballot_lines
+2016,president,IN,1033126,1557286,144546,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2734958,0.398826904755,0.601173095245,-20.234619049,0.0528512686484,,candidate_totals_all_ballot_lines
+2016,president,KS,427005,671018,86379,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1184402,0.388885296574,0.611114703426,-22.2229406852,0.0729304746193,,candidate_totals_all_ballot_lines
+2016,president,KY,628854,1202971,92324,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1924149,0.343293709825,0.656706290175,-31.341258035,0.0479817311445,,candidate_totals_all_ballot_lines
+2016,president,LA,780154,1178638,70240,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2029032,0.398283227622,0.601716772378,-20.3433544756,0.0346174924792,,candidate_totals_all_ballot_lines
+2016,president,MA,1995196,1090893,238957,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,3325046,0.646512786896,0.353487213104,29.3025573793,0.071865772684,,candidate_totals_all_ballot_lines
+2016,president,MD,1677928,943169,160349,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2781446,0.640162496848,0.359837503152,28.0324993695,0.0576495103626,,candidate_totals_all_ballot_lines
+2016,president,ME,357735,335593,54599,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,747927,0.515967911292,0.484032088708,3.19358225833,0.0730004398825,,candidate_totals_all_ballot_lines
+2016,president,MI,2268839,2279543,250902,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,4799284,0.49882331783,0.50117668217,-0.235336433923,0.0522790482914,,candidate_totals_all_ballot_lines
+2016,president,MN,1367716,1322951,254146,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2944813,0.508318569336,0.491681430664,1.66371386723,0.0863029333272,,candidate_totals_all_ballot_lines
+2016,president,MO,1071068,1594511,143026,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2808605,0.401814390044,0.598185609956,-19.6371219911,0.050924213266,,candidate_totals_all_ballot_lines
+2016,president,MS,485131,700714,23512,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1209357,0.409101526759,0.590898473241,-18.1796946481,0.0194417363938,,candidate_totals_all_ballot_lines
+2016,president,MT,177709,279240,40198,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,497147,0.38890335683,0.61109664317,-22.219328634,0.0808573721656,,candidate_totals_all_ballot_lines
+2016,president,NC,2189316,2362631,189617,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,4741564,0.480962541963,0.519037458037,-3.80749160744,0.0399903913561,,candidate_totals_all_ballot_lines
+2016,president,ND,93758,216794,33808,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,344360,0.301907571035,0.698092428965,-39.618485793,0.0981763270995,,candidate_totals_all_ballot_lines
+2016,president,NE,284494,495961,63772,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,844227,0.364523258868,0.635476741132,-27.0953482264,0.0755389249574,,candidate_totals_all_ballot_lines
+2016,president,NH,348526,345790,49980,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,744296,0.501970284424,0.498029715576,0.394056884761,0.0671507034836,,candidate_totals_all_ballot_lines
+2016,president,NJ,2148278,1601933,123835,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,3874046,0.572841901429,0.427158098571,14.5683802858,0.0319652890028,,candidate_totals_all_ballot_lines
+2016,president,NM,385234,319667,93418,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,798319,0.546507949343,0.453492050657,9.30158986865,0.117018384881,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,NV,539260,512058,74067,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1125385,0.5129370942,0.4870629058,2.58741883997,0.0658148100428,,candidate_totals_all_ballot_lines
+2016,president,NY,4556118,2819533,345791,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,7721442,0.617724184618,0.382275815382,23.5448369235,0.0447832153631,,candidate_totals_all_ballot_lines
+2016,president,OH,2394164,2841005,261318,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,5496487,0.457323154229,0.542676845771,-8.53536915427,0.0475427304749,,candidate_totals_all_ballot_lines
+2016,president,OK,420375,949136,83481,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1452992,0.306952627617,0.693047372383,-38.6094744767,0.0574545489583,,candidate_totals_all_ballot_lines
+2016,president,OR,1002106,782403,216827,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2001336,0.561558389451,0.438441610549,12.3116778901,0.108341128126,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,PA,2926441,2970733,268304,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,6165478,0.496244641925,0.503755358075,-0.75107161498,0.0435171449805,,candidate_totals_all_ballot_lines
+2016,president,RI,252525,180543,31076,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,464144,0.583107040927,0.416892959073,16.6214081853,0.0669533593023,,candidate_totals_all_ballot_lines
+2016,president,SC,855373,1155389,92265,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2103027,0.425397436395,0.574602563605,-14.920512721,0.0438724752464,,candidate_totals_all_ballot_lines
+2016,president,SD,117458,227721,24914,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,370093,0.340281419206,0.659718580794,-31.9437161589,0.0673182146109,,candidate_totals_all_ballot_lines
+2016,president,TN,870695,1522925,114407,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2508027,0.363756569547,0.636243430453,-27.2486860905,0.0456163350714,,candidate_totals_all_ballot_lines
+2016,president,TX,3877868,4685047,406311,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,8969226,0.45286774422,0.54713225578,-9.42645115594,0.0453005643965,,candidate_totals_all_ballot_lines
+2016,president,UT,310676,515231,305523,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,1131430,0.376163417915,0.623836582085,-24.767316417,0.270032613595,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,VA,1981473,1769443,233715,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,3984631,0.528263762772,0.471736237228,5.65275255431,0.0586541137686,,candidate_totals_all_ballot_lines
+2016,president,VT,178573,95369,41125,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,315067,0.651864263238,0.348135736762,30.3728526476,0.130527792501,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,WA,1742718,1221747,352554,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,3317019,0.587869312001,0.412130687999,17.5738624001,0.106286397515,other_share_above_10pct,candidate_totals_all_ballot_lines
+2016,president,WI,1382536,1405284,188330,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,2976150,0.49592010962,0.50407989038,-0.815978076059,0.0632797406045,,candidate_totals_all_ballot_lines
+2016,president,WV,188794,489371,36258,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,714423,0.278389477487,0.721610522513,-44.3221045026,0.0507514455722,,candidate_totals_all_ballot_lines
+2016,president,WY,55973,174419,25457,False,federalelections2016.xlsx,Table 2. Electoral &  Pop Vote,255849,0.242946803708,0.757053196292,-51.4106392583,0.0995000957596,,candidate_totals_all_ballot_lines
+2020,president,AK,153778,189951,15801,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,359530,0.447381512762,0.552618487238,-10.5236974477,0.043949044586,,candidate_totals_all_ballot_lines
+2020,president,AL,849624,1441170,32488,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,2323282,0.370886251666,0.629113748334,-25.8227496667,0.0139836662101,,candidate_totals_all_ballot_lines
+2020,president,AR,423932,760647,34490,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1219069,0.35787566722,0.64212433278,-28.424866556,0.0282920819084,,candidate_totals_all_ballot_lines
+2020,president,AZ,1672143,1661686,53497,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3387326,0.501568316791,0.498431683209,0.313663358259,0.0157932835517,,candidate_totals_all_ballot_lines
+2020,president,CA,11110639,6006518,384223,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,17501380,0.649093713401,0.350906286599,29.8187426802,0.0219538687806,,candidate_totals_all_ballot_lines
+2020,president,CO,1804352,1364607,88021,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3256980,0.569383194923,0.430616805077,13.8766389846,0.0270253424952,,candidate_totals_all_ballot_lines
+2020,president,CT,1080831,714717,28309,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1823857,0.601950490881,0.398049509119,20.3900981762,0.0155215019599,,candidate_totals_all_ballot_lines
+2020,president,DC,317323,18586,8447,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,344356,0.944669538476,0.0553304615238,88.9339076952,0.0245298470188,,candidate_totals_all_ballot_lines
+2020,president,DE,296268,200603,7475,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,504346,0.59626744165,0.40373255835,19.25348833,0.0148211743525,,candidate_totals_all_ballot_lines
+2020,president,FL,5297045,5668731,101680,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,11067456,0.483052453379,0.516947546621,-3.38950932428,0.00918729652054,,candidate_totals_all_ballot_lines
+2020,president,GA,2473633,2461854,64473,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,4999960,0.501193296629,0.498806703371,0.238659325817,0.0128947031576,,candidate_totals_all_ballot_lines
+2020,president,HI,366130,196864,11475,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,574469,0.650326646465,0.349673353535,30.065329293,0.019974968188,,candidate_totals_all_ballot_lines
+2020,president,IA,759061,897672,34138,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1690871,0.458167369154,0.541832630846,-8.36652616927,0.0201895945936,,candidate_totals_all_ballot_lines
+2020,president,ID,287021,554119,26794,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,867934,0.341228570749,0.658771429251,-31.7542858502,0.0308710109294,,candidate_totals_all_ballot_lines
+2020,president,IL,3471915,2446891,114938,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,6033744,0.586590437328,0.413409562672,17.3180874656,0.019049200629,,candidate_totals_all_ballot_lines
+2020,president,IN,1242498,1729857,60855,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3033210,0.418018036204,0.581981963796,-16.3963927593,0.0200629036565,,candidate_totals_all_ballot_lines
+2020,president,KS,570323,771406,32257,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1373986,0.425065717444,0.574934282556,-14.9868565113,0.0234769495468,,candidate_totals_all_ballot_lines
+2020,president,KY,772474,1326646,37648,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,2136768,0.367998970997,0.632001029003,-26.4002058005,0.0176191331956,,candidate_totals_all_ballot_lines
+2020,president,LA,856034,1255776,36252,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,2148062,0.405355595437,0.594644404563,-18.9288809126,0.0168766078447,,candidate_totals_all_ballot_lines
+2020,president,MA,2382202,1167202,81998,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3631402,0.671155495401,0.328844504599,34.2310990803,0.0225802596353,,candidate_totals_all_ballot_lines
+2020,president,MD,1985023,976414,75593,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3037030,0.670290470471,0.329709529529,34.0580940942,0.0248904357217,,candidate_totals_all_ballot_lines
+2020,president,ME,435072,360737,23652,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,819461,0.54670404582,0.45329595418,9.34080916401,0.0288628744992,,candidate_totals_all_ballot_lines
+2020,president,MI,2804040,2649852,85410,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,5539302,0.514135593444,0.485864406556,2.82711868882,0.0154189101804,,candidate_totals_all_ballot_lines
+2020,president,MN,1717077,1484065,76029,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3277171,0.536395136486,0.463604863514,7.27902729713,0.0231995828109,,candidate_totals_all_ballot_lines
+2020,president,MO,1253014,1718736,54212,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3025962,0.421641793556,0.578358206444,-15.6716412888,0.0179156248492,,candidate_totals_all_ballot_lines
+2020,president,MS,539398,756764,17597,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1313759,0.416150141726,0.583849858274,-16.7699716548,0.0133943896864,,candidate_totals_all_ballot_lines
+2020,president,MT,244786,343602,15286,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,603674,0.41602819908,0.58397180092,-16.7943601841,0.0253216139837,,candidate_totals_all_ballot_lines
+2020,president,NC,2684292,2758775,81737,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,5524804,0.493157993462,0.506842006538,-1.36840130757,0.0147945519877,,candidate_totals_all_ballot_lines
+2020,president,ND,115042,235751,11231,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,362024,0.327948391216,0.672051608784,-34.4103217567,0.0310228051179,,candidate_totals_all_ballot_lines
+2020,president,NE,374583,556846,24954,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,956383,0.402159477534,0.597840522466,-19.5681044932,0.0260920572616,,candidate_totals_all_ballot_lines
+2020,president,NH,424937,365660,15608,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,806205,0.537488758495,0.462511241505,7.49775169903,0.0193598402391,,candidate_totals_all_ballot_lines
+2020,president,NJ,2608400,1883313,57744,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,4549457,0.580713861282,0.419286138718,16.1427722564,0.0126925037428,,candidate_totals_all_ballot_lines
+2020,president,NM,501614,401894,20457,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,923965,0.555184901517,0.444815098483,11.0369803034,0.022140449043,,candidate_totals_all_ballot_lines
+2020,president,NV,703486,669890,32000,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1405376,0.5122311734,0.4877688266,2.44623468009,0.0227697071816,,candidate_totals_all_ballot_lines
+2020,president,NY,5244886,3251997,119978,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,8616861,0.617271768953,0.382728231047,23.4543537907,0.0139236318191,,candidate_totals_all_ballot_lines
+2020,president,OH,2679165,3154834,88203,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,5922202,0.459233023523,0.540766976477,-8.15339529541,0.0148936155842,,candidate_totals_all_ballot_lines
+2020,president,OK,503890,1020280,36529,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1560699,0.330599605031,0.669400394969,-33.8800789938,0.0234055381595,,candidate_totals_all_ballot_lines
+2020,president,OR,1340383,958448,75490,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,2374321,0.583071569854,0.416928430146,16.6143139709,0.0317943529961,,candidate_totals_all_ballot_lines
+2020,president,PA,3458229,3377674,101073,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,6936976,0.505892052593,0.494107947407,1.1784105187,0.0145701815892,,candidate_totals_all_ballot_lines
+2020,president,RI,307486,199922,10349,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,517757,0.60599359884,0.39400640116,21.1987197679,0.019988141155,,candidate_totals_all_ballot_lines
+2020,president,SC,1091541,1385103,36685,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,2513329,0.440733912504,0.559266087496,-11.8532174992,0.014596179012,,candidate_totals_all_ballot_lines
+2020,president,SD,150471,261043,11095,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,422609,0.365652201383,0.634347798617,-26.8695597234,0.0262535819161,,candidate_totals_all_ballot_lines
+2020,president,TN,1143711,1852475,57665,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3053851,0.381722296279,0.618277703721,-23.6555407441,0.0188827156269,,candidate_totals_all_ballot_lines
+2020,president,TX,5259126,5890347,165583,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,11315056,0.471692787632,0.528307212368,-5.66144247356,0.0146338648258,,candidate_totals_all_ballot_lines
+2020,president,UT,560282,865140,62867,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,1488289,0.393063948781,0.606936051219,-21.3872102437,0.0422411238677,,candidate_totals_all_ballot_lines
+2020,president,VA,2413568,1962430,84526,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,4460524,0.551546869994,0.448453130006,10.3093739988,0.0189497915492,,candidate_totals_all_ballot_lines
+2020,president,VT,242820,112704,11904,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,367428,0.682991865528,0.317008134472,36.5983731056,0.032398184134,,candidate_totals_all_ballot_lines
+2020,president,WA,2369612,1584651,133368,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,4087631,0.599255031848,0.400744968152,19.8510063696,0.0326272112135,,candidate_totals_all_ballot_lines
+2020,president,WI,1630866,1610184,56991,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,3298041,0.503190632665,0.496809367335,0.638126533068,0.0172802581896,,candidate_totals_all_ballot_lines
+2020,president,WV,235984,545382,13365,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,794731,0.302014676861,0.697985323139,-39.5970646278,0.016817011039,,candidate_totals_all_ballot_lines
+2020,president,WY,73491,193559,9715,False,federalelections2020.xlsx,3. Table 2 Electoral & Pop Vote,276765,0.275195656244,0.724804343756,-44.9608687512,0.0351019818257,,candidate_totals_all_ballot_lines
+2024,president,AK,140026,184458,13693,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,338177,0.431534374576,0.568465625424,-13.6931250847,0.0404906306461,,candidate_totals_all_ballot_lines
+2024,president,AL,772412,1462616,30062,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2265090,0.345593880703,0.654406119297,-30.8812238594,0.0132718788216,,candidate_totals_all_ballot_lines
+2024,president,AR,396905,759241,26530,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1182676,0.343300067639,0.656699932361,-31.3399864723,0.0224321792274,,candidate_totals_all_ballot_lines
+2024,president,AZ,1582860,1770242,37059,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3390161,0.472058410391,0.527941589609,-5.58831792173,0.0109313392491,,candidate_totals_all_ballot_lines
+2024,president,CA,9276179,6081697,507599,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,15865475,0.604001425718,0.395998574282,20.8002851436,0.0319939365194,,candidate_totals_all_ballot_lines
+2024,president,CO,1728159,1377441,87145,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3192745,0.556465417311,0.443534582689,11.2930834621,0.0272946946906,,candidate_totals_all_ballot_lines
+2024,president,CT,992053,736918,30039,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1759010,0.573782324863,0.426217675137,14.7564649725,0.0170772195724,,candidate_totals_all_ballot_lines
+2024,president,DC,294185,21076,10608,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,325869,0.9331474556,0.0668525443997,86.6294911201,0.0325529583974,,candidate_totals_all_ballot_lines
+2024,president,DE,289758,214351,8803,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,512912,0.574792356415,0.425207643585,14.958471283,0.0171627881586,,candidate_totals_all_ballot_lines
+2024,president,FL,4683038,6110125,100589,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,10893752,0.433889305665,0.566110694335,-13.222138867,0.00923364144879,,candidate_totals_all_ballot_lines
+2024,president,GA,2548017,2663117,39771,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,5250905,0.488956338486,0.511043661514,-2.2087323028,0.0075741229369,,candidate_totals_all_ballot_lines
+2024,president,HI,313044,193661,9996,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,516701,0.617803258306,0.382196741694,23.5606516612,0.0193458112138,,candidate_totals_all_ballot_lines
+2024,president,IA,707278,927019,29209,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1663506,0.432772011452,0.567227988548,-13.4455977096,0.0175586983155,,candidate_totals_all_ballot_lines
+2024,president,ID,274972,605246,24839,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,905057,0.312390794099,0.687609205901,-37.5218411803,0.0274446802798,,candidate_totals_all_ballot_lines
+2024,president,IL,3062863,2449079,121368,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,5633310,0.555677654083,0.444322345917,11.1355308165,0.021544704623,,candidate_totals_all_ballot_lines
+2024,president,IN,1163603,1720347,52727,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2936677,0.403475441669,0.596524558331,-19.3049116663,0.0179546473787,,candidate_totals_all_ballot_lines
+2024,president,KS,544853,758802,23936,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1327591,0.417942630527,0.582057369473,-16.4114738946,0.0180296491917,,candidate_totals_all_ballot_lines
+2024,president,KY,704043,1337494,32993,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2074530,0.344859289839,0.655140710161,-31.0281420322,0.0159038432802,,candidate_totals_all_ballot_lines
+2024,president,LA,766870,1208505,31600,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2006975,0.388214895906,0.611785104094,-22.3570208188,0.0157450890021,,candidate_totals_all_ballot_lines
+2024,president,MA,2126518,1251303,95847,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3473668,0.629553194204,0.370446805796,25.9106388408,0.0275924469466,,candidate_totals_all_ballot_lines
+2024,president,MD,1902577,1035550,100207,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3038334,0.647547570272,0.352452429728,29.5095140544,0.0329809033503,,candidate_totals_all_ballot_lines
+2024,president,ME,435652,377977,17746,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,831375,0.5354430582,0.4645569418,7.08861163995,0.0213453615998,,candidate_totals_all_ballot_lines
+2024,president,MI,2736533,2816636,111017,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,5664186,0.492787631711,0.507212368289,-1.44247365783,0.0195998154015,,candidate_totals_all_ballot_lines
+2024,president,MN,1656979,1519032,77909,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3253920,0.521717021761,0.478282978239,4.34340435219,0.0239431209126,,candidate_totals_all_ballot_lines
+2024,president,MO,1200599,1751986,42742,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2995327,0.406626396869,0.593373603131,-18.6747206262,0.0142695605522,,candidate_totals_all_ballot_lines
+2024,president,MS,466668,747744,13596,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1228008,0.384274858944,0.615725141056,-23.1450282112,0.0110715891102,,candidate_totals_all_ballot_lines
+2024,president,MT,231906,352079,19005,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,602990,0.397109514799,0.602890485201,-20.5780970402,0.0315179356208,,candidate_totals_all_ballot_lines
+2024,president,NC,2715375,2898423,85343,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,5699141,0.483696598987,0.516303401013,-3.2606802026,0.0149747128558,,candidate_totals_all_ballot_lines
+2024,president,ND,112327,246505,9323,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,368155,0.313035069336,0.686964930664,-37.3929861328,0.0253235729516,,candidate_totals_all_ballot_lines
+2024,president,NE,369995,564816,17371,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,952182,0.395796583481,0.604203416519,-20.8406833039,0.0182433610381,,candidate_totals_all_ballot_lines
+2024,president,NH,418488,395523,12178,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,826189,0.514106074734,0.485893925266,2.82121494673,0.0147399686997,,candidate_totals_all_ballot_lines
+2024,president,NJ,2220713,1968215,83797,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,4272725,0.530138737166,0.469861262834,6.02774743323,0.0196120742617,,candidate_totals_all_ballot_lines
+2024,president,NM,478802,423391,21210,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,923403,0.530709061143,0.469290938857,6.14181222865,0.0229693860644,,candidate_totals_all_ballot_lines
+2024,president,NV,705197,751205,28438,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1484840,0.484204910457,0.515795089543,-3.15901790852,0.0191522318903,,candidate_totals_all_ballot_lines
+2024,president,NY,4619195,3578899,64401,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,8262495,0.563447430586,0.436552569414,12.6894861171,0.00779437688011,,candidate_totals_all_ballot_lines
+2024,president,OH,2533699,3180116,53973,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,5767788,0.443433852864,0.556566147136,-11.3132294273,0.00935766016365,,candidate_totals_all_ballot_lines
+2024,president,OK,499599,1036213,30361,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1566173,0.325299580938,0.674700419062,-34.9400838123,0.0193854701875,,candidate_totals_all_ballot_lines
+2024,president,OR,1240600,919480,84413,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2244493,0.574330580349,0.425669419651,14.8661160698,0.0376089388561,,candidate_totals_all_ballot_lines
+2024,president,PA,3423042,3543308,92382,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,7058732,0.491368076539,0.508631923461,-1.72638469213,0.0130876197028,,candidate_totals_all_ballot_lines
+2024,president,RI,285156,214406,13824,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,513386,0.570812031339,0.429187968661,14.1624062679,0.0269271074786,,candidate_totals_all_ballot_lines
+2024,president,SC,1028452,1483747,35941,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,2548140,0.409383173865,0.590616826135,-18.123365227,0.0141047980095,,candidate_totals_all_ballot_lines
+2024,president,SD,146859,272081,9982,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,428922,0.350549004631,0.649450995369,-29.8901990739,0.0232722965947,,candidate_totals_all_ballot_lines
+2024,president,TN,1056265,1966865,40812,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3063942,0.349394501725,0.650605498275,-30.121099655,0.0133200954848,,candidate_totals_all_ballot_lines
+2024,president,TX,4835250,6393597,159827,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,11388674,0.430609660992,0.569390339008,-13.8780678016,0.0140338550388,,candidate_totals_all_ballot_lines
+2024,president,UT,562566,883818,42110,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,1488494,0.388946503833,0.611053496167,-22.2106992334,0.0282903390944,,candidate_totals_all_ballot_lines
+2024,president,VA,2333778,2074097,95413,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,4503288,0.529456484134,0.470543515866,5.8912968267,0.0211874079561,,candidate_totals_all_ballot_lines
+2024,president,VT,235791,119395,14236,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,369422,0.663852178858,0.336147821142,32.7704357717,0.0385358749614,,candidate_totals_all_ballot_lines
+2024,president,WA,2245849,1530923,147471,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3924243,0.594647757397,0.405352242603,18.9295514794,0.0375794771119,,candidate_totals_all_ballot_lines
+2024,president,WI,1668229,1697626,57063,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,3422918,0.495633056088,0.504366943912,-0.873388782345,0.0166708638653,,candidate_totals_all_ballot_lines
+2024,president,WV,214309,533556,14717,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,762582,0.2865610772,0.7134389228,-42.68778456,0.019298908183,,candidate_totals_all_ballot_lines
+2024,president,WY,69527,192633,6888,False,2024presgeresults.xlsx,OFFICIAL 2024 PRES GE RESULTS,269048,0.265208269759,0.734791730241,-46.9583460482,0.0256013796795,,candidate_totals_all_ballot_lines

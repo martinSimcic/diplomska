@@ -1,0 +1,436 @@
+year,state,district,dem_votes,rep_votes,other_votes,total_votes,source_status,unopposed_no_vote_count,source,source_url,source_read_utc
+2026,AK,AK-AL,22127,134456,125038,281621,counting,False,civicAPI,https://civicapi.org/race/86915,2026-11-17T04:30:53Z
+2026,AL,AL-01,94925,137016,190,232131,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-02,124422,107049,338,231809,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-03,79926,141800,306,222032,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-04,53633,160008,271,213912,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-05,124763,142080,293,267136,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-06,110957,149921,257,261135,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AL,AL-07,174823,77085,173,252081,called,False,Alabama Secretary of State,https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305,2026-11-17T04:30:56Z
+2026,AR,AR-01,60338,127253,6955,194546,called,False,Arkansas Secretary of State,https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Federal,2026-11-16T22:53:33Z
+2026,AR,AR-02,123567,127649,0,251216,called,False,Arkansas Secretary of State,https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Federal,2026-11-16T22:53:33Z
+2026,AR,AR-03,96591,127497,8427,232515,called,False,Arkansas Secretary of State,https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Federal,2026-11-16T22:53:33Z
+2026,AR,AR-04,69372,131510,0,200882,called,False,Arkansas Secretary of State,https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Federal,2026-11-16T22:53:33Z
+2026,AZ,AZ-01,185813,161118,7972,354903,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-02,160084,163530,6243,329857,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-03,130716,2020,18136,150872,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-04,159251,89811,6549,255611,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-05,157036,167969,569,325574,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-06,190058,160972,8194,359224,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-07,148177,57712,374,206263,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-08,140203,147023,601,287827,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,AZ,AZ-09,123129,166469,389,289987,called,False,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,2026-11-16T06:29:54Z
+2026,CA,CA-01,167791,118015,0,285806,called,False,civicAPI,https://civicapi.org/race/86968,2026-11-17T04:35:56Z
+2026,CA,CA-02,209979,106076,0,316055,called,False,civicAPI,https://civicapi.org/race/86979,2026-11-17T04:35:56Z
+2026,CA,CA-03,175868,123329,0,299197,called,False,civicAPI,https://civicapi.org/race/86990,2026-11-17T04:35:56Z
+2026,CA,CA-04,253540,0,0,253540,called,False,civicAPI,https://civicapi.org/race/87001,2026-11-17T04:35:56Z
+2026,CA,CA-05,130738,164036,0,294774,called,False,civicAPI,https://civicapi.org/race/87005,2026-11-17T04:35:56Z
+2026,CA,CA-06,158804,0,110899,269703,called,False,civicAPI,https://civicapi.org/race/87006,2026-11-17T04:35:56Z
+2026,CA,CA-07,252202,0,0,252202,called,False,civicAPI,https://civicapi.org/race/87007,2026-11-17T04:35:56Z
+2026,CA,CA-08,189090,68459,0,257549,called,False,civicAPI,https://civicapi.org/race/87008,2026-11-17T04:35:56Z
+2026,CA,CA-09,142387,69842,0,212229,called,False,civicAPI,https://civicapi.org/race/87009,2026-11-17T04:35:56Z
+2026,CA,CA-10,213252,92690,0,305942,called,False,civicAPI,https://civicapi.org/race/86958,2026-11-17T04:35:56Z
+2026,CA,CA-11,300795,0,0,300795,called,False,civicAPI,https://civicapi.org/race/86959,2026-11-17T04:35:56Z
+2026,CA,CA-12,257312,0,0,257312,called,False,civicAPI,https://civicapi.org/race/86960,2026-11-17T04:35:56Z
+2026,CA,CA-13,107532,64606,0,172138,called,False,civicAPI,https://civicapi.org/race/86961,2026-11-17T04:35:56Z
+2026,CA,CA-14,212224,0,0,212224,called,False,civicAPI,https://civicapi.org/race/86962,2026-11-17T04:35:56Z
+2026,CA,CA-15,196826,49362,0,246188,called,False,civicAPI,https://civicapi.org/race/86963,2026-11-17T04:35:56Z
+2026,CA,CA-16,219560,61974,0,281534,called,False,civicAPI,https://civicapi.org/race/86964,2026-11-17T04:35:56Z
+2026,CA,CA-17,154421,57801,0,212222,called,False,civicAPI,https://civicapi.org/race/86965,2026-11-17T04:35:56Z
+2026,CA,CA-18,145416,53598,0,199014,called,False,civicAPI,https://civicapi.org/race/86966,2026-11-17T04:35:56Z
+2026,CA,CA-19,222818,86914,0,309732,called,False,civicAPI,https://civicapi.org/race/86967,2026-11-17T04:35:56Z
+2026,CA,CA-20,96965,153336,0,250301,called,False,civicAPI,https://civicapi.org/race/86969,2026-11-17T04:35:56Z
+2026,CA,CA-21,106887,58297,0,165184,called,False,civicAPI,https://civicapi.org/race/86970,2026-11-17T04:35:56Z
+2026,CA,CA-22,100772,47862,0,148634,called,False,civicAPI,https://civicapi.org/race/86971,2026-11-17T04:35:56Z
+2026,CA,CA-23,105580,109107,0,214687,counting,False,civicAPI,https://civicapi.org/race/86972,2026-11-17T04:35:56Z
+2026,CA,CA-24,193556,98812,0,292368,called,False,civicAPI,https://civicapi.org/race/86973,2026-11-17T04:35:56Z
+2026,CA,CA-25,141559,73277,0,214836,called,False,civicAPI,https://civicapi.org/race/86974,2026-11-17T04:35:56Z
+2026,CA,CA-26,178048,102533,0,280581,called,False,civicAPI,https://civicapi.org/race/86975,2026-11-17T04:35:56Z
+2026,CA,CA-27,148956,83037,0,231993,called,False,civicAPI,https://civicapi.org/race/86976,2026-11-17T04:35:56Z
+2026,CA,CA-28,181333,79194,0,260527,called,False,civicAPI,https://civicapi.org/race/86977,2026-11-17T04:35:56Z
+2026,CA,CA-29,174725,0,0,174725,called,False,civicAPI,https://civicapi.org/race/86978,2026-11-17T04:35:56Z
+2026,CA,CA-30,201469,58073,0,259542,called,False,civicAPI,https://civicapi.org/race/86980,2026-11-17T04:35:56Z
+2026,CA,CA-31,158126,80047,0,238173,called,False,civicAPI,https://civicapi.org/race/86981,2026-11-17T04:35:56Z
+2026,CA,CA-32,185032,90651,0,275683,called,False,civicAPI,https://civicapi.org/race/86982,2026-11-17T04:35:56Z
+2026,CA,CA-33,139737,62951,0,202688,called,False,civicAPI,https://civicapi.org/race/86983,2026-11-17T04:35:56Z
+2026,CA,CA-34,174431,0,0,174431,called,False,civicAPI,https://civicapi.org/race/86984,2026-11-17T04:35:56Z
+2026,CA,CA-35,139506,69216,0,208722,called,False,civicAPI,https://civicapi.org/race/86985,2026-11-17T04:35:56Z
+2026,CA,CA-36,223690,82671,0,306361,called,False,civicAPI,https://civicapi.org/race/86986,2026-11-17T04:35:56Z
+2026,CA,CA-37,183206,0,0,183206,called,False,civicAPI,https://civicapi.org/race/86987,2026-11-17T04:35:56Z
+2026,CA,CA-38,145268,70121,0,215389,called,False,civicAPI,https://civicapi.org/race/86988,2026-11-17T04:35:56Z
+2026,CA,CA-39,130633,58703,0,189336,called,False,civicAPI,https://civicapi.org/race/86989,2026-11-17T04:35:56Z
+2026,CA,CA-40,0,246314,0,246314,called,False,civicAPI,https://civicapi.org/race/86991,2026-11-17T04:35:56Z
+2026,CA,CA-41,171012,82014,0,253026,called,False,civicAPI,https://civicapi.org/race/86992,2026-11-17T04:35:56Z
+2026,CA,CA-42,175071,107553,0,282624,called,False,civicAPI,https://civicapi.org/race/86993,2026-11-17T04:35:56Z
+2026,CA,CA-43,155911,32027,0,187938,called,False,civicAPI,https://civicapi.org/race/86994,2026-11-17T04:35:56Z
+2026,CA,CA-44,148691,33158,0,181849,called,False,civicAPI,https://civicapi.org/race/86995,2026-11-17T04:35:56Z
+2026,CA,CA-45,151602,96862,0,248464,called,False,civicAPI,https://civicapi.org/race/86996,2026-11-17T04:35:56Z
+2026,CA,CA-46,139513,55473,0,194986,called,False,civicAPI,https://civicapi.org/race/86997,2026-11-17T04:35:56Z
+2026,CA,CA-47,166822,117976,0,284798,called,False,civicAPI,https://civicapi.org/race/86998,2026-11-17T04:35:56Z
+2026,CA,CA-48,164746,111159,0,275905,called,False,civicAPI,https://civicapi.org/race/86999,2026-11-17T04:35:56Z
+2026,CA,CA-49,192148,130737,0,322885,called,False,civicAPI,https://civicapi.org/race/87000,2026-11-17T04:35:56Z
+2026,CA,CA-50,197145,112315,0,309460,called,False,civicAPI,https://civicapi.org/race/87002,2026-11-17T04:35:56Z
+2026,CA,CA-51,191997,98103,0,290100,called,False,civicAPI,https://civicapi.org/race/87003,2026-11-17T04:35:56Z
+2026,CA,CA-52,158278,62184,0,220462,called,False,civicAPI,https://civicapi.org/race/87004,2026-11-17T04:35:56Z
+2026,CO,CO-01,239082,43070,22958,305110,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-02,278499,87354,7075,372928,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-03,159512,165497,11045,336054,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-04,187745,184220,12742,384707,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-05,157799,141984,11485,311268,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-06,195047,92314,9364,296725,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-07,230008,136948,11880,378836,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CO,CO-08,160954,117709,11268,289931,called,False,Colorado Secretary of State,https://results.enr.clarityelections.com/CO/127407/387054/reports/detailxml.zip,2026-11-15T19:27:00Z
+2026,CT,CT-01,170480,78461,4452,253393,called,False,Connecticut Secretary of the State,https://ctemspublic.tgstg.net/ng-app/data/election/108/54991/townVotes_Electiondata.json,2026-11-17T04:36:03Z
+2026,CT,CT-02,182181,109653,30,291864,called,False,Connecticut Secretary of the State,https://ctemspublic.tgstg.net/ng-app/data/election/108/54991/townVotes_Electiondata.json,2026-11-17T04:36:03Z
+2026,CT,CT-03,151261,87885,7985,247131,called,False,Connecticut Secretary of the State,https://ctemspublic.tgstg.net/ng-app/data/election/108/54991/townVotes_Electiondata.json,2026-11-17T04:36:03Z
+2026,CT,CT-04,157485,78059,4594,240138,called,False,Connecticut Secretary of the State,https://ctemspublic.tgstg.net/ng-app/data/election/108/54991/townVotes_Electiondata.json,2026-11-17T04:36:03Z
+2026,CT,CT-05,146353,106667,46,253066,called,False,Connecticut Secretary of the State,https://ctemspublic.tgstg.net/ng-app/data/election/108/54991/townVotes_Electiondata.json,2026-11-17T04:36:03Z
+2026,DE,DE-AL,243687,135016,0,378703,called,False,Delaware Department of Elections,https://elections.delaware.gov/results/enr/GE2026.html,2026-11-16T06:30:18Z
+2026,FL,FL-01,103752,181952,5337,291041,called,False,civicAPI,https://civicapi.org/race/87040,2026-11-17T04:36:24Z
+2026,FL,FL-02,148319,161188,0,309507,called,False,civicAPI,https://civicapi.org/race/87041,2026-11-17T04:36:24Z
+2026,FL,FL-03,129176,165664,5621,300461,called,False,civicAPI,https://civicapi.org/race/87042,2026-11-17T04:36:24Z
+2026,FL,FL-04,144926,151217,5030,301173,called,False,civicAPI,https://civicapi.org/race/87043,2026-11-17T04:36:24Z
+2026,FL,FL-05,145345,188076,697,334118,called,False,civicAPI,https://civicapi.org/race/87044,2026-11-17T04:36:24Z
+2026,FL,FL-06,132374,195388,4057,331819,called,False,civicAPI,https://civicapi.org/race/87045,2026-11-17T04:36:24Z
+2026,FL,FL-07,159682,161302,3485,324469,called,False,civicAPI,https://civicapi.org/race/87046,2026-11-17T04:36:24Z
+2026,FL,FL-08,149667,169928,0,319595,called,False,civicAPI,https://civicapi.org/race/87047,2026-11-17T04:36:24Z
+2026,FL,FL-09,143329,141810,0,285139,called,False,civicAPI,https://civicapi.org/race/87048,2026-11-17T04:36:24Z
+2026,FL,FL-10,,,,,called,True,civicAPI,https://civicapi.org/race/87049,2026-11-17T04:36:24Z
+2026,FL,FL-11,168226,193591,3961,365778,called,False,civicAPI,https://civicapi.org/race/87050,2026-11-17T04:36:24Z
+2026,FL,FL-12,131468,150879,3790,286137,called,False,civicAPI,https://civicapi.org/race/87051,2026-11-17T04:36:24Z
+2026,FL,FL-13,152699,155189,5782,313670,called,False,civicAPI,https://civicapi.org/race/87052,2026-11-17T04:36:24Z
+2026,FL,FL-14,153841,137716,9060,300617,called,False,civicAPI,https://civicapi.org/race/87053,2026-11-17T04:36:24Z
+2026,FL,FL-15,137564,163377,450,301391,called,False,civicAPI,https://civicapi.org/race/87054,2026-11-17T04:36:24Z
+2026,FL,FL-16,161138,175653,6283,343074,called,False,civicAPI,https://civicapi.org/race/87055,2026-11-17T04:36:24Z
+2026,FL,FL-17,143712,209188,5014,357914,called,False,civicAPI,https://civicapi.org/race/87056,2026-11-17T04:36:24Z
+2026,FL,FL-18,127771,137715,8132,273618,called,False,civicAPI,https://civicapi.org/race/87057,2026-11-17T04:36:24Z
+2026,FL,FL-19,122441,198766,4050,325257,called,False,civicAPI,https://civicapi.org/race/87058,2026-11-17T04:36:24Z
+2026,FL,FL-20,182712,53396,9598,245706,called,False,civicAPI,https://civicapi.org/race/87059,2026-11-17T04:36:24Z
+2026,FL,FL-21,153268,184334,4615,342217,called,False,civicAPI,https://civicapi.org/race/87060,2026-11-17T04:36:24Z
+2026,FL,FL-22,153183,141943,0,295126,called,False,civicAPI,https://civicapi.org/race/87061,2026-11-17T04:36:24Z
+2026,FL,FL-23,170028,88939,0,258967,called,False,civicAPI,https://civicapi.org/race/87062,2026-11-17T04:36:24Z
+2026,FL,FL-24,164895,39547,420,204862,called,False,civicAPI,https://civicapi.org/race/87063,2026-11-17T04:36:24Z
+2026,FL,FL-25,143930,130881,6096,280907,called,False,civicAPI,https://civicapi.org/race/87064,2026-11-17T04:36:24Z
+2026,FL,FL-26,112899,114581,2352,229832,called,False,civicAPI,https://civicapi.org/race/87065,2026-11-17T04:36:24Z
+2026,FL,FL-27,123438,124528,0,247966,called,False,civicAPI,https://civicapi.org/race/87066,2026-11-17T04:36:24Z
+2026,FL,FL-28,107907,125034,3445,236386,called,False,civicAPI,https://civicapi.org/race/87067,2026-11-17T04:36:24Z
+2026,GA,GA-01,132609,140266,0,272875,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-02,148422,95638,0,244060,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-03,133240,188624,0,321864,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-04,217340,45644,0,262984,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-05,274922,29862,0,304784,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-06,264024,62379,0,326403,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-07,149457,191624,0,341081,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-08,105005,160171,0,265176,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-09,125653,182986,0,308639,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-10,151125,174843,0,325968,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-11,146967,182230,0,329197,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-12,129621,140896,0,270517,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-13,248094,62680,0,310774,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,GA,GA-14,118446,168830,0,287276,called,False,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,2026-11-16T06:30:29Z
+2026,HI,HI-01,126337,40308,9359,176004,called,False,Hawaii Office of Elections,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-16T06:30:35Z
+2026,HI,HI-02,129931,65441,0,195372,called,False,Hawaii Office of Elections,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,2026-11-16T06:30:35Z
+2026,IA,IA-01,184006,150719,12663,347388,called,False,Iowa Secretary of State,https://results.enr.clarityelections.com/IA/127077/387026/reports/detailtxt.zip,2026-11-15T19:27:37Z
+2026,IA,IA-02,171577,157775,17208,346560,called,False,Iowa Secretary of State,https://results.enr.clarityelections.com/IA/127077/387026/reports/detailtxt.zip,2026-11-15T19:27:37Z
+2026,IA,IA-03,189435,163687,869,353991,called,False,Iowa Secretary of State,https://results.enr.clarityelections.com/IA/127077/387026/reports/detailtxt.zip,2026-11-15T19:27:37Z
+2026,IA,IA-04,124128,178959,402,303489,called,False,Iowa Secretary of State,https://results.enr.clarityelections.com/IA/127077/387026/reports/detailtxt.zip,2026-11-15T19:27:37Z
+2026,ID,ID-01,110112,244717,26527,381356,called,False,Idaho Secretary of State,https://results.voteidaho.gov/cdn/results/id/export-nov2026.json,2026-11-16T22:57:46Z
+2026,ID,ID-02,133156,170868,26643,330667,called,False,Idaho Secretary of State,https://results.voteidaho.gov/cdn/results/id/export-nov2026.json,2026-11-16T22:57:46Z
+2026,IL,IL-01,175411,66236,0,241647,called,False,civicAPI,https://civicapi.org/race/87112,2026-11-17T04:36:53Z
+2026,IL,IL-02,159884,57319,0,217203,called,False,civicAPI,https://civicapi.org/race/87113,2026-11-17T04:36:53Z
+2026,IL,IL-03,158782,45937,0,204719,called,False,civicAPI,https://civicapi.org/race/87114,2026-11-17T04:36:53Z
+2026,IL,IL-04,116445,25856,20912,163213,called,False,civicAPI,https://civicapi.org/race/87115,2026-11-17T04:36:53Z
+2026,IL,IL-05,216306,63526,0,279832,called,False,civicAPI,https://civicapi.org/race/87116,2026-11-17T04:36:53Z
+2026,IL,IL-06,168810,99328,0,268138,called,False,civicAPI,https://civicapi.org/race/87117,2026-11-17T04:36:53Z
+2026,IL,IL-07,187300,22326,0,209626,called,False,civicAPI,https://civicapi.org/race/87118,2026-11-17T04:36:53Z
+2026,IL,IL-08,139524,77227,0,216751,called,False,civicAPI,https://civicapi.org/race/87119,2026-11-17T04:36:53Z
+2026,IL,IL-09,202802,60800,0,263602,called,False,civicAPI,https://civicapi.org/race/87120,2026-11-17T04:36:53Z
+2026,IL,IL-10,168886,71236,0,240122,called,False,civicAPI,https://civicapi.org/race/87121,2026-11-17T04:36:53Z
+2026,IL,IL-11,172370,95442,0,267812,called,False,civicAPI,https://civicapi.org/race/87122,2026-11-17T04:36:53Z
+2026,IL,IL-12,85843,195813,0,281656,called,False,civicAPI,https://civicapi.org/race/87123,2026-11-17T04:36:53Z
+2026,IL,IL-13,158019,94026,0,252045,called,False,civicAPI,https://civicapi.org/race/87124,2026-11-17T04:36:53Z
+2026,IL,IL-14,153619,91808,0,245427,called,False,civicAPI,https://civicapi.org/race/87125,2026-11-17T04:36:53Z
+2026,IL,IL-15,95354,192713,0,288067,called,False,civicAPI,https://civicapi.org/race/87126,2026-11-17T04:36:53Z
+2026,IL,IL-16,121569,173330,0,294899,called,False,civicAPI,https://civicapi.org/race/87127,2026-11-17T04:36:53Z
+2026,IL,IL-17,142041,94042,0,236083,called,False,civicAPI,https://civicapi.org/race/87128,2026-11-17T04:36:53Z
+2026,IN,IN-01,140391,82825,50,223266,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-02,89179,98843,5217,193239,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-03,90253,109737,46,200036,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-04,97223,115173,137,212533,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-05,134497,125872,0,260369,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-06,90672,111179,0,201851,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-07,159348,42252,5453,207053,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-08,95373,117716,0,213089,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,IN,IN-09,98233,122201,5573,226007,called,False,Indiana Election Division,https://enr.indianavoters.in.gov/site/data/OffCatC_1005_A.json,2026-11-16T06:30:51Z
+2026,KS,KS-01,95911,150544,6863,253318,called,False,civicAPI,https://civicapi.org/race/87158,2026-11-17T04:39:12Z
+2026,KS,KS-02,110677,125843,9201,245721,called,False,civicAPI,https://civicapi.org/race/87159,2026-11-17T04:39:12Z
+2026,KS,KS-03,201050,129537,6922,337509,called,False,civicAPI,https://civicapi.org/race/87160,2026-11-17T04:39:12Z
+2026,KS,KS-04,114568,139155,6187,259910,called,False,civicAPI,https://civicapi.org/race/87161,2026-11-17T04:39:12Z
+2026,KY,KY-01,73910,153992,0,227902,called,False,civicAPI,https://civicapi.org/race/87168,2026-11-17T04:39:19Z
+2026,KY,KY-02,81111,145139,4807,231057,called,False,civicAPI,https://civicapi.org/race/87169,2026-11-17T04:39:19Z
+2026,KY,KY-03,174775,73717,0,248492,called,False,civicAPI,https://civicapi.org/race/87170,2026-11-17T04:39:19Z
+2026,KY,KY-04,103713,137623,12484,253820,called,False,civicAPI,https://civicapi.org/race/87171,2026-11-17T04:39:19Z
+2026,KY,KY-05,49805,139808,6893,196506,called,False,civicAPI,https://civicapi.org/race/87172,2026-11-17T04:39:19Z
+2026,KY,KY-06,138777,114030,10546,263353,called,False,civicAPI,https://civicapi.org/race/87173,2026-11-17T04:39:19Z
+2026,LA,LA-01,89440,169672,4279,263391,called,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70195.csv,2026-11-17T04:40:32Z
+2026,LA,LA-02,192286,36369,11961,240616,called,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70196.csv,2026-11-17T04:40:32Z
+2026,LA,LA-03,85923,144864,4208,234995,called,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70197.csv,2026-11-17T04:40:32Z
+2026,LA,LA-04,85767,144592,0,230359,called,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70198.csv,2026-11-17T04:40:32Z
+2026,LA,LA-05,84210,143713,0,227923,counting,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70199.csv,2026-11-17T04:40:32Z
+2026,LA,LA-06,108505,150729,3478,262712,counting,False,Louisiana Secretary of State,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_70200.csv,2026-11-17T04:40:32Z
+2026,MA,MA-01,177556,0,93791,271347,called,False,civicAPI,https://civicapi.org/race/87266,2026-11-17T04:40:43Z
+2026,MA,MA-02,198782,0,0,198782,called,False,civicAPI,https://civicapi.org/race/87267,2026-11-17T04:40:43Z
+2026,MA,MA-03,174853,78849,6488,260190,called,False,civicAPI,https://civicapi.org/race/87268,2026-11-17T04:40:43Z
+2026,MA,MA-04,192770,97619,0,290389,called,False,civicAPI,https://civicapi.org/race/87269,2026-11-17T04:40:43Z
+2026,MA,MA-05,206925,0,0,206925,called,False,civicAPI,https://civicapi.org/race/87270,2026-11-17T04:40:43Z
+2026,MA,MA-06,206663,119293,0,325956,called,False,civicAPI,https://civicapi.org/race/87271,2026-11-17T04:40:43Z
+2026,MA,MA-07,158384,0,0,158384,called,False,civicAPI,https://civicapi.org/race/87272,2026-11-17T04:40:43Z
+2026,MA,MA-08,195606,75619,10579,281804,called,False,civicAPI,https://civicapi.org/race/87273,2026-11-17T04:40:43Z
+2026,MA,MA-09,213587,137282,0,350869,called,False,civicAPI,https://civicapi.org/race/87274,2026-11-17T04:40:43Z
+2026,MD,MD-01,151285,165256,542,317083,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_1.html,2026-11-17T04:43:50Z
+2026,MD,MD-02,189851,101464,601,291916,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_2.html,2026-11-17T04:43:50Z
+2026,MD,MD-03,212087,100088,892,313067,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_3.html,2026-11-17T04:43:50Z
+2026,MD,MD-04,177897,11915,9514,199326,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_4.html,2026-11-17T04:43:50Z
+2026,MD,MD-05,227223,92480,2312,322015,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_5.html,2026-11-17T04:43:50Z
+2026,MD,MD-06,162523,104226,8341,275090,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_6.html,2026-11-17T04:43:50Z
+2026,MD,MD-07,186917,31816,862,219595,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_7.html,2026-11-17T04:43:50Z
+2026,MD,MD-08,235491,41426,5322,282239,called,False,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_8.html,2026-11-17T04:43:50Z
+2026,ME,ME-01,247947,127098,0,375045,called,False,civicAPI,https://civicapi.org/race/87186,2026-11-17T04:43:57Z
+2026,ME,ME-02,164855,170360,0,335215,called,False,civicAPI,https://civicapi.org/race/87187,2026-11-17T04:43:57Z
+2026,MI,MI-01,179076,217728,8146,404950,called,False,civicAPI,https://civicapi.org/race/87201,2026-11-17T04:44:12Z
+2026,MI,MI-02,132543,220406,5793,358742,called,False,civicAPI,https://civicapi.org/race/87202,2026-11-17T04:44:12Z
+2026,MI,MI-03,212868,153724,5836,372428,called,False,civicAPI,https://civicapi.org/race/87203,2026-11-17T04:44:12Z
+2026,MI,MI-04,186238,179505,6011,371754,called,False,civicAPI,https://civicapi.org/race/87204,2026-11-17T04:44:12Z
+2026,MI,MI-05,130093,199526,7976,337595,called,False,civicAPI,https://civicapi.org/race/87205,2026-11-17T04:44:12Z
+2026,MI,MI-06,262933,118422,8863,390218,called,False,civicAPI,https://civicapi.org/race/87206,2026-11-17T04:44:12Z
+2026,MI,MI-07,202672,189485,5237,397394,called,False,civicAPI,https://civicapi.org/race/87207,2026-11-17T04:44:12Z
+2026,MI,MI-08,195877,147857,9190,352924,called,False,civicAPI,https://civicapi.org/race/87208,2026-11-17T04:44:12Z
+2026,MI,MI-09,137276,247817,10703,395796,called,False,civicAPI,https://civicapi.org/race/87209,2026-11-17T04:44:12Z
+2026,MI,MI-10,188078,162347,8742,359167,called,False,civicAPI,https://civicapi.org/race/87210,2026-11-17T04:44:12Z
+2026,MI,MI-11,238750,144529,9022,392301,called,False,civicAPI,https://civicapi.org/race/87211,2026-11-17T04:44:12Z
+2026,MI,MI-12,247185,68960,9782,325927,called,False,civicAPI,https://civicapi.org/race/87212,2026-11-17T04:44:12Z
+2026,MI,MI-13,209882,54484,10826,275192,called,False,civicAPI,https://civicapi.org/race/87213,2026-11-17T04:44:12Z
+2026,MN,MN-01,163055,162733,391,326179,counting,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-02,214282,160645,314,375241,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-03,242079,135504,413,377996,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-04,245699,90067,477,336243,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-05,263496,55851,25170,344517,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-06,162212,204702,427,367341,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-07,115859,214677,322,330858,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MN,MN-08,168427,190667,359,359453,called,False,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,2026-11-16T06:37:11Z
+2026,MO,MO-01,189175,32362,10613,232150,called,False,civicAPI,https://civicapi.org/race/87234,2026-11-16T06:37:17Z
+2026,MO,MO-02,169477,153132,8782,331391,called,False,civicAPI,https://civicapi.org/race/87235,2026-11-16T06:37:17Z
+2026,MO,MO-03,125284,149268,7702,282254,called,False,civicAPI,https://civicapi.org/race/87236,2026-11-16T06:37:17Z
+2026,MO,MO-04,89196,154256,7290,250742,called,False,civicAPI,https://civicapi.org/race/87237,2026-11-16T06:37:17Z
+2026,MO,MO-05,179256,72572,6128,257956,called,False,civicAPI,https://civicapi.org/race/87238,2026-11-16T06:37:17Z
+2026,MO,MO-06,100460,151374,6031,257865,called,False,civicAPI,https://civicapi.org/race/87239,2026-11-16T06:37:17Z
+2026,MO,MO-07,90186,158413,6141,254740,called,False,civicAPI,https://civicapi.org/race/87240,2026-11-16T06:37:17Z
+2026,MO,MO-08,65754,152685,6997,225436,called,False,civicAPI,https://civicapi.org/race/87241,2026-11-16T06:37:17Z
+2026,MS,MS-01,99147,141401,3390,243938,called,False,civicAPI,https://civicapi.org/race/81000,2026-11-17T04:44:38Z
+2026,MS,MS-02,169048,73941,6004,248993,called,False,civicAPI,https://civicapi.org/race/81001,2026-11-17T04:44:38Z
+2026,MS,MS-03,106650,147295,3225,257170,called,False,civicAPI,https://civicapi.org/race/81002,2026-11-17T04:44:38Z
+2026,MS,MS-04,79367,133614,6726,219707,called,False,civicAPI,https://civicapi.org/race/81003,2026-11-17T04:44:38Z
+2026,MT,MT-01,135133,124833,7720,267686,called,False,Montana Secretary of State,https://electionresults.mt.gov/ResultsExport.aspx,2026-11-17T04:44:42Z
+2026,MT,MT-02,71179,128176,21245,220600,called,False,Montana Secretary of State,https://electionresults.mt.gov/ResultsExport.aspx,2026-11-17T04:44:42Z
+2026,NC,NC-01,157490,146696,9944,314130,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-02,246446,76976,4834,328256,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-03,118434,118176,3004,239614,counting,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-04,284548,68019,7004,359571,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-05,139770,139439,7579,286788,counting,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-06,140707,134103,0,274810,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-07,158391,160702,3173,322266,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-08,142659,147683,2909,293251,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-09,139456,133196,0,272652,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-10,144081,146590,4710,295381,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-11,196251,141885,5369,343505,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-12,220770,51022,0,271792,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-13,160860,152864,4511,318235,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,NC,NC-14,147920,141353,0,289273,called,False,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,2026-11-16T06:37:28Z
+2026,ND,ND-AL,85892,134477,14226,234595,called,False,North Dakota Secretary of State,https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW,2026-11-16T06:37:37Z
+2026,NE,NE-01,121340,128772,9248,259360,called,False,Nebraska Secretary of State,https://neresultswebservice.azurewebsites.us/ResultsAjax.svc/GetMapData,2026-11-16T06:39:13Z
+2026,NE,NE-02,145503,104611,6686,256800,called,False,Nebraska Secretary of State,https://neresultswebservice.azurewebsites.us/ResultsAjax.svc/GetMapData,2026-11-16T06:39:13Z
+2026,NE,NE-03,49066,174289,22125,245480,called,False,Nebraska Secretary of State,https://neresultswebservice.azurewebsites.us/ResultsAjax.svc/GetMapData,2026-11-16T06:39:13Z
+2026,NH,NH-01,180763,136115,536,317414,called,False,New Hampshire Secretary of State,https://www.sos.nh.gov/2026-general-election-results,2026-11-16T06:40:12Z
+2026,NH,NH-02,185900,122645,7712,316257,called,False,New Hampshire Secretary of State,https://www.sos.nh.gov/2026-general-election-results,2026-11-16T06:40:12Z
+2026,NJ,NJ-01,181836,76463,292,258591,called,False,civicAPI,https://civicapi.org/race/87290,2026-11-16T23:08:51Z
+2026,NJ,NJ-02,137722,130305,2950,270977,called,False,civicAPI,https://civicapi.org/race/87291,2026-11-16T23:08:51Z
+2026,NJ,NJ-03,173675,97630,5692,276997,called,False,civicAPI,https://civicapi.org/race/87292,2026-11-16T23:08:51Z
+2026,NJ,NJ-04,109668,157739,327,267734,called,False,civicAPI,https://civicapi.org/race/87293,2026-11-16T23:08:51Z
+2026,NJ,NJ-05,170168,94149,8143,272460,called,False,civicAPI,https://civicapi.org/race/87294,2026-11-16T23:08:51Z
+2026,NJ,NJ-06,148155,65247,898,214300,called,False,civicAPI,https://civicapi.org/race/87295,2026-11-16T23:08:51Z
+2026,NJ,NJ-07,192270,137128,5393,334791,called,False,civicAPI,https://civicapi.org/race/87296,2026-11-16T23:08:51Z
+2026,NJ,NJ-08,112079,0,15297,127376,called,False,civicAPI,https://civicapi.org/race/87297,2026-11-16T23:08:51Z
+2026,NJ,NJ-09,123779,58909,2963,185651,called,False,civicAPI,https://civicapi.org/race/87298,2026-11-16T23:08:51Z
+2026,NJ,NJ-10,154299,28007,92,182398,called,False,civicAPI,https://civicapi.org/race/87299,2026-11-16T23:08:51Z
+2026,NJ,NJ-11,170498,107369,2882,280749,called,False,civicAPI,https://civicapi.org/race/87300,2026-11-16T23:08:51Z
+2026,NJ,NJ-12,168166,66417,4239,238822,called,False,civicAPI,https://civicapi.org/race/87301,2026-11-16T23:08:51Z
+2026,NM,NM-01,179858,102778,0,282636,called,False,civicAPI,https://civicapi.org/race/87285,2026-11-14T12:06:30Z
+2026,NM,NM-02,123753,86875,0,210628,called,False,civicAPI,https://civicapi.org/race/87286,2026-11-14T12:06:30Z
+2026,NM,NM-03,141444,87964,0,229408,called,False,civicAPI,https://civicapi.org/race/87287,2026-11-14T12:06:30Z
+2026,NV,NV-01,140944,89724,7377,238045,called,False,civicAPI,https://civicapi.org/race/87256,2026-11-17T04:49:15Z
+2026,NV,NV-02,161624,142761,17636,322021,called,False,civicAPI,https://civicapi.org/race/87257,2026-11-17T04:49:15Z
+2026,NV,NV-03,161418,103197,6345,270960,called,False,civicAPI,https://civicapi.org/race/87258,2026-11-17T04:49:15Z
+2026,NV,NV-04,152281,95097,4824,252202,called,False,civicAPI,https://civicapi.org/race/87259,2026-11-17T04:49:15Z
+2026,NY,NY-01,145869,152546,170,298585,called,False,civicAPI,https://civicapi.org/race/87303,2026-11-17T04:49:23Z
+2026,NY,NY-02,118680,124271,201,243152,called,False,civicAPI,https://civicapi.org/race/87304,2026-11-17T04:49:23Z
+2026,NY,NY-03,141870,115330,696,257896,called,False,civicAPI,https://civicapi.org/race/87305,2026-11-17T04:49:23Z
+2026,NY,NY-04,146755,111878,871,259504,called,False,civicAPI,https://civicapi.org/race/87306,2026-11-17T04:49:23Z
+2026,NY,NY-05,129931,31082,405,161418,called,False,civicAPI,https://civicapi.org/race/87307,2026-11-17T04:49:23Z
+2026,NY,NY-06,92474,41225,1050,134749,called,False,civicAPI,https://civicapi.org/race/87308,2026-11-17T04:49:23Z
+2026,NY,NY-07,135179,24370,2669,162218,called,False,civicAPI,https://civicapi.org/race/87309,2026-11-17T04:49:23Z
+2026,NY,NY-08,128197,31969,2238,162404,called,False,civicAPI,https://civicapi.org/race/87310,2026-11-17T04:49:23Z
+2026,NY,NY-09,146503,30378,1584,178465,called,False,civicAPI,https://civicapi.org/race/87311,2026-11-17T04:49:23Z
+2026,NY,NY-10,167343,31912,1865,201120,called,False,civicAPI,https://civicapi.org/race/87312,2026-11-17T04:49:23Z
+2026,NY,NY-11,79370,101719,227,181316,called,False,civicAPI,https://civicapi.org/race/87313,2026-11-17T04:49:23Z
+2026,NY,NY-12,193614,50212,6955,250781,called,False,civicAPI,https://civicapi.org/race/87314,2026-11-17T04:49:23Z
+2026,NY,NY-13,141014,18308,1795,161117,called,False,civicAPI,https://civicapi.org/race/87315,2026-11-17T04:49:23Z
+2026,NY,NY-14,107129,29505,322,136956,called,False,civicAPI,https://civicapi.org/race/87316,2026-11-17T04:49:23Z
+2026,NY,NY-15,93812,13004,15353,122169,called,False,civicAPI,https://civicapi.org/race/87317,2026-11-17T04:49:23Z
+2026,NY,NY-16,173981,54938,727,229646,called,False,civicAPI,https://civicapi.org/race/87318,2026-11-17T04:49:23Z
+2026,NY,NY-17,167198,148207,341,315746,called,False,civicAPI,https://civicapi.org/race/87319,2026-11-17T04:49:23Z
+2026,NY,NY-18,169001,99621,194,268816,called,False,civicAPI,https://civicapi.org/race/87320,2026-11-17T04:49:23Z
+2026,NY,NY-19,167555,124621,306,292482,called,False,civicAPI,https://civicapi.org/race/87321,2026-11-17T04:49:23Z
+2026,NY,NY-20,183640,104538,252,288430,called,False,civicAPI,https://civicapi.org/race/87322,2026-11-17T04:49:23Z
+2026,NY,NY-21,136508,141179,651,278338,called,False,civicAPI,https://civicapi.org/race/87323,2026-11-17T04:49:23Z
+2026,NY,NY-22,161630,114681,221,276532,called,False,civicAPI,https://civicapi.org/race/87324,2026-11-17T04:49:23Z
+2026,NY,NY-23,120735,182475,152,303362,called,False,civicAPI,https://civicapi.org/race/87325,2026-11-17T04:49:23Z
+2026,NY,NY-24,112697,171722,142,284561,called,False,civicAPI,https://civicapi.org/race/87326,2026-11-17T04:49:23Z
+2026,NY,NY-25,176500,103471,775,280746,called,False,civicAPI,https://civicapi.org/race/87327,2026-11-17T04:49:23Z
+2026,NY,NY-26,165084,84908,371,250363,called,False,civicAPI,https://civicapi.org/race/87328,2026-11-17T04:49:23Z
+2026,OH,OH-01,176453,139343,8675,324471,called,False,civicAPI,https://civicapi.org/race/87350,2026-11-17T04:49:28Z
+2026,OH,OH-02,97638,175411,0,273049,called,False,civicAPI,https://civicapi.org/race/87351,2026-11-17T04:49:28Z
+2026,OH,OH-03,231925,68407,0,300332,called,False,civicAPI,https://civicapi.org/race/87352,2026-11-17T04:49:28Z
+2026,OH,OH-04,95497,197084,13005,305586,called,False,civicAPI,https://civicapi.org/race/87353,2026-11-17T04:49:28Z
+2026,OH,OH-05,128142,163382,9577,301101,called,False,civicAPI,https://civicapi.org/race/87354,2026-11-17T04:49:28Z
+2026,OH,OH-06,107310,163675,0,270985,called,False,civicAPI,https://civicapi.org/race/87355,2026-11-17T04:49:28Z
+2026,OH,OH-07,180614,148177,242,329033,called,False,civicAPI,https://civicapi.org/race/87356,2026-11-17T04:49:28Z
+2026,OH,OH-08,154828,168689,0,323517,called,False,civicAPI,https://civicapi.org/race/87357,2026-11-17T04:49:28Z
+2026,OH,OH-09,159306,142830,175,302311,called,False,civicAPI,https://civicapi.org/race/87358,2026-11-17T04:49:28Z
+2026,OH,OH-10,149024,144086,8906,302016,called,False,civicAPI,https://civicapi.org/race/87359,2026-11-17T04:49:28Z
+2026,OH,OH-11,219971,43373,0,263344,called,False,civicAPI,https://civicapi.org/race/87360,2026-11-17T04:49:28Z
+2026,OH,OH-12,131211,191926,0,323137,called,False,civicAPI,https://civicapi.org/race/87361,2026-11-17T04:49:28Z
+2026,OH,OH-13,190593,122078,5104,317775,called,False,civicAPI,https://civicapi.org/race/87362,2026-11-17T04:49:28Z
+2026,OH,OH-14,146651,179467,0,326118,called,False,civicAPI,https://civicapi.org/race/87363,2026-11-17T04:49:28Z
+2026,OH,OH-15,149287,130225,8244,287756,called,False,civicAPI,https://civicapi.org/race/87364,2026-11-17T04:49:28Z
+2026,OK,OK-01,110707,121397,0,232104,called,False,civicAPI,https://civicapi.org/race/87509,2026-11-17T04:49:33Z
+2026,OK,OK-02,61409,144054,6520,211983,called,False,civicAPI,https://civicapi.org/race/87510,2026-11-17T04:49:33Z
+2026,OK,OK-03,68832,122181,0,191013,called,False,civicAPI,https://civicapi.org/race/87511,2026-11-17T04:49:33Z
+2026,OK,OK-04,86108,125631,6389,218128,called,False,civicAPI,https://civicapi.org/race/87512,2026-11-17T04:49:33Z
+2026,OK,OK-05,127687,131023,6074,264784,called,False,civicAPI,https://civicapi.org/race/87513,2026-11-17T04:49:33Z
+2026,OR,OR-01,230771,92675,535,323981,called,False,Oregon Secretary of State,https://results.oregonvotes.gov/ResultsExport.aspx,2026-11-17T04:49:42Z
+2026,OR,OR-02,118585,189687,401,308673,called,False,Oregon Secretary of State,https://results.oregonvotes.gov/ResultsExport.aspx,2026-11-17T04:49:42Z
+2026,OR,OR-03,236480,68521,679,305680,called,False,Oregon Secretary of State,https://results.oregonvotes.gov/ResultsExport.aspx,2026-11-17T04:49:42Z
+2026,OR,OR-04,183102,145997,12324,341423,called,False,civicAPI,https://civicapi.org/race/87371,2026-11-17T04:49:46Z
+2026,OR,OR-05,195112,159016,8334,362462,called,False,Oregon Secretary of State,https://results.oregonvotes.gov/ResultsExport.aspx,2026-11-17T04:49:42Z
+2026,OR,OR-06,177575,126293,354,304222,called,False,Oregon Secretary of State,https://results.oregonvotes.gov/ResultsExport.aspx,2026-11-17T04:49:42Z
+2026,PA,PA-01,189926,169255,0,359181,called,False,civicAPI,https://civicapi.org/race/87376,2026-11-17T04:50:08Z
+2026,PA,PA-02,150758,35663,0,186421,called,False,civicAPI,https://civicapi.org/race/87377,2026-11-17T04:50:08Z
+2026,PA,PA-03,258397,0,17628,276025,called,False,civicAPI,https://civicapi.org/race/87378,2026-11-17T04:50:08Z
+2026,PA,PA-04,234101,113993,0,348094,called,False,civicAPI,https://civicapi.org/race/87379,2026-11-17T04:50:08Z
+2026,PA,PA-05,215983,83076,0,299059,called,False,civicAPI,https://civicapi.org/race/87380,2026-11-17T04:50:08Z
+2026,PA,PA-06,201238,110836,0,312074,called,False,civicAPI,https://civicapi.org/race/87381,2026-11-17T04:50:08Z
+2026,PA,PA-07,165509,129072,0,294581,called,False,civicAPI,https://civicapi.org/race/87382,2026-11-17T04:50:08Z
+2026,PA,PA-08,154060,128739,0,282799,called,False,civicAPI,https://civicapi.org/race/87383,2026-11-17T04:50:08Z
+2026,PA,PA-09,104028,165751,0,269779,called,False,civicAPI,https://civicapi.org/race/87384,2026-11-17T04:50:08Z
+2026,PA,PA-10,175175,142253,0,317428,called,False,civicAPI,https://civicapi.org/race/87385,2026-11-17T04:50:08Z
+2026,PA,PA-11,135225,167894,0,303119,called,False,civicAPI,https://civicapi.org/race/87386,2026-11-17T04:50:08Z
+2026,PA,PA-12,196970,102950,0,299920,called,False,civicAPI,https://civicapi.org/race/87387,2026-11-17T04:50:08Z
+2026,PA,PA-13,91726,189919,0,281645,called,False,civicAPI,https://civicapi.org/race/87388,2026-11-17T04:50:08Z
+2026,PA,PA-14,117716,159235,0,276951,called,False,civicAPI,https://civicapi.org/race/87389,2026-11-17T04:50:08Z
+2026,PA,PA-15,97262,171287,0,268549,called,False,civicAPI,https://civicapi.org/race/87390,2026-11-17T04:50:08Z
+2026,PA,PA-16,132690,154693,0,287383,called,False,civicAPI,https://civicapi.org/race/87391,2026-11-17T04:50:08Z
+2026,PA,PA-17,209716,123407,0,333123,called,False,civicAPI,https://civicapi.org/race/87392,2026-11-17T04:50:08Z
+2026,RI,RI-01,112107,44901,6440,163448,called,False,Rhode Island Board of Elections,https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-f559-08df1e27a28f,2026-11-16T06:42:03Z
+2026,RI,RI-02,121020,73905,511,195436,called,False,Rhode Island Board of Elections,https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-5006-08df1e27a757,2026-11-16T06:42:03Z
+2026,SC,SC-01,162103,158751,5569,326423,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-02,144865,147791,4008,296664,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-03,93955,173960,5253,273168,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-04,129742,146944,7507,284193,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-05,135203,151497,158,286858,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-06,181118,79898,318,261334,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SC,SC-07,131445,172439,204,304088,called,False,South Carolina Election Commission,https://results.enr.clarityelections.com/SC/127300/386661/reports/detailxml.zip,2026-11-15T19:40:05Z
+2026,SD,SD-AL,109997,195588,0,305585,called,False,South Dakota Secretary of State,https://electionresults.sd.gov/ResultsExport.aspx,2026-11-17T04:50:35Z
+2026,TN,TN-01,69207,133592,6556,209355,called,False,civicAPI,https://civicapi.org/race/87448,2026-11-17T04:50:46Z
+2026,TN,TN-02,103311,144892,2777,250980,called,False,civicAPI,https://civicapi.org/race/87449,2026-11-17T04:50:46Z
+2026,TN,TN-03,95051,136110,5197,236358,called,False,civicAPI,https://civicapi.org/race/87450,2026-11-17T04:50:46Z
+2026,TN,TN-04,95588,95314,4686,195588,counting,False,civicAPI,https://civicapi.org/race/87451,2026-11-17T04:50:46Z
+2026,TN,TN-05,99841,110408,3456,213705,called,False,civicAPI,https://civicapi.org/race/87452,2026-11-17T04:50:46Z
+2026,TN,TN-06,113177,120950,4097,238224,called,False,civicAPI,https://civicapi.org/race/87453,2026-11-17T04:50:46Z
+2026,TN,TN-07,115867,121100,3919,240886,called,False,civicAPI,https://civicapi.org/race/87454,2026-11-17T04:50:46Z
+2026,TN,TN-08,102406,114045,4455,220906,called,False,civicAPI,https://civicapi.org/race/87455,2026-11-17T04:50:46Z
+2026,TN,TN-09,109429,111968,4217,225614,called,False,civicAPI,https://civicapi.org/race/87456,2026-11-17T04:50:46Z
+2026,TX,TX-01,81598,181987,0,263585,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-02,139384,144881,0,284265,called,False,civicAPI,https://civicapi.org/race/87412,2026-11-17T04:50:52Z
+2026,TX,TX-03,151689,169276,0,320965,called,False,civicAPI,https://civicapi.org/race/87413,2026-11-17T04:50:52Z
+2026,TX,TX-04,134720,171745,0,306465,called,False,civicAPI,https://civicapi.org/race/56004,2026-11-17T04:50:52Z
+2026,TX,TX-05,122969,130327,0,253296,called,False,civicAPI,https://civicapi.org/race/87414,2026-11-17T04:50:52Z
+2026,TX,TX-06,128566,140111,0,268677,called,False,civicAPI,https://civicapi.org/race/87415,2026-11-17T04:50:52Z
+2026,TX,TX-07,161126,62600,3662,227388,called,False,civicAPI,https://civicapi.org/race/87416,2026-11-17T04:50:52Z
+2026,TX,TX-08,124840,141874,0,266714,called,False,civicAPI,https://civicapi.org/race/56005,2026-11-17T04:50:52Z
+2026,TX,TX-09,98269,72445,0,170714,called,False,civicAPI,https://civicapi.org/race/87417,2026-11-17T04:50:52Z
+2026,TX,TX-10,138832,161425,0,300257,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-11,94353,138627,0,232980,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-12,127828,144714,0,272542,called,False,civicAPI,https://civicapi.org/race/87419,2026-11-17T04:50:52Z
+2026,TX,TX-13,84385,158206,0,242591,called,False,civicAPI,https://civicapi.org/race/87420,2026-11-17T04:50:52Z
+2026,TX,TX-14,129931,152618,0,282549,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-15,126395,76375,0,202770,called,False,civicAPI,https://civicapi.org/race/87422,2026-11-17T04:50:52Z
+2026,TX,TX-16,139555,57562,0,197117,called,False,civicAPI,https://civicapi.org/race/87423,2026-11-17T04:50:52Z
+2026,TX,TX-17,124469,143558,0,268027,called,False,civicAPI,https://civicapi.org/race/87424,2026-11-17T04:50:52Z
+2026,TX,TX-18,193768,31438,0,225206,called,False,civicAPI,https://civicapi.org/race/87425,2026-11-17T04:50:52Z
+2026,TX,TX-19,67674,154079,0,221753,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-20,151058,43562,0,194620,called,False,civicAPI,https://civicapi.org/race/87427,2026-11-17T04:50:52Z
+2026,TX,TX-21,163021,194898,0,357919,called,False,civicAPI,https://civicapi.org/race/56007,2026-11-17T04:50:52Z
+2026,TX,TX-22,140115,150520,0,290635,called,False,civicAPI,https://civicapi.org/race/56008,2026-11-17T04:50:52Z
+2026,TX,TX-23,143130,120566,10658,274354,called,False,civicAPI,https://civicapi.org/race/87428,2026-11-17T04:50:52Z
+2026,TX,TX-24,150125,172011,0,322136,called,False,civicAPI,https://civicapi.org/race/87429,2026-11-17T04:50:52Z
+2026,TX,TX-25,123079,142827,0,265906,called,False,civicAPI,https://civicapi.org/race/87430,2026-11-17T04:50:52Z
+2026,TX,TX-26,148596,183221,4317,336134,called,False,civicAPI,https://civicapi.org/race/56009,2026-11-17T04:50:52Z
+2026,TX,TX-27,138072,144627,111,282810,called,False,civicAPI,https://civicapi.org/race/56010,2026-11-17T04:50:52Z
+2026,TX,TX-28,113433,51126,7939,172498,called,False,civicAPI,https://civicapi.org/race/56011,2026-11-17T04:50:52Z
+2026,TX,TX-29,134277,33698,0,167975,called,False,civicAPI,https://civicapi.org/race/87431,2026-11-17T04:50:52Z
+2026,TX,TX-30,187119,39306,0,226425,called,False,civicAPI,https://civicapi.org/race/87432,2026-11-17T04:50:52Z
+2026,TX,TX-31,136961,164167,4232,305360,called,False,civicAPI,https://civicapi.org/race/56012,2026-11-17T04:50:52Z
+2026,TX,TX-32,134945,142977,0,277922,called,False,civicAPI,https://civicapi.org/race/87433,2026-11-17T04:50:52Z
+2026,TX,TX-33,151093,41198,400,192691,called,False,civicAPI,https://civicapi.org/race/87434,2026-11-17T04:50:52Z
+2026,TX,TX-34,112667,80572,9406,202645,called,False,civicAPI,https://civicapi.org/race/56013,2026-11-17T04:50:52Z
+2026,TX,TX-35,140973,113112,0,254085,called,False,civicAPI,https://civicapi.org/race/87435,2026-11-17T04:50:52Z
+2026,TX,TX-36,119848,138121,0,257969,called,False,civicAPI,https://civicapi.org/race/56014,2026-11-17T04:50:52Z
+2026,TX,TX-37,254957,49469,0,304426,called,False,Texas Secretary of State,https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815,2026-11-17T04:50:50Z
+2026,TX,TX-38,144833,157590,3455,305878,called,False,civicAPI,https://civicapi.org/race/87437,2026-11-17T04:50:52Z
+2026,UT,UT-01,174492,65190,9376,249058,called,False,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,2026-11-16T06:42:35Z
+2026,UT,UT-02,109504,128006,19749,257259,called,False,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,2026-11-16T06:42:35Z
+2026,UT,UT-03,91988,145942,19910,257840,called,False,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,2026-11-16T06:42:35Z
+2026,UT,UT-04,104009,142819,20206,267034,called,False,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,2026-11-16T06:42:35Z
+2026,VA,VA-01,212154,200049,1021,413224,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-abd6-08df1fee5328,2026-11-17T04:51:39Z
+2026,VA,VA-02,182932,152130,8465,343527,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-fd71-08df1fee52e7,2026-11-17T04:51:39Z
+2026,VA,VA-03,186251,60387,8818,255456,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-a8a1-08df1fee5325,2026-11-17T04:51:39Z
+2026,VA,VA-04,230609,81794,5051,317454,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-0c7d-08df1fee52ee,2026-11-17T04:51:39Z
+2026,VA,VA-05,178403,184142,6741,369286,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-608c-08df1fee52fa,2026-11-17T04:51:39Z
+2026,VA,VA-06,144195,177180,625,322000,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-fb41-08df1fee5319,2026-11-17T04:51:39Z
+2026,VA,VA-07,196075,122195,8528,326798,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-3092-08df1fee52f4,2026-11-17T04:51:39Z
+2026,VA,VA-08,259261,57992,8920,326173,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-317a-08df1fee52e5,2026-11-17T04:51:39Z
+2026,VA,VA-09,103087,195307,610,299004,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-e187-08df1fee5306,2026-11-17T04:51:39Z
+2026,VA,VA-10,207223,122089,6802,336114,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-7d2f-08df1fee5314,2026-11-17T04:51:39Z
+2026,VA,VA-11,256593,83080,5472,345145,called,False,Virginia Department of Elections,https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-c993-08df1fee52e3,2026-11-17T04:51:39Z
+2026,VT,VT-AL,198759,94079,11837,304675,called,False,Vermont Secretary of State,https://electionresults.vermont.gov/,2026-11-17T04:51:54Z
+2026,WA,WA-01,198290,94796,913,293999,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-02,230569,114641,1341,346551,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-03,189802,160595,3291,353688,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-04,111621,130634,559,242814,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-05,154092,168345,1173,323610,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-06,223381,133747,792,357920,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-07,323922,44603,1340,369865,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-08,193720,144977,924,339621,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-09,189965,59320,1809,251094,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WA,WA-10,174446,97054,1775,273275,called,False,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,2026-11-16T06:43:25Z
+2026,WI,WI-01,158839,146885,0,305724,called,False,civicAPI,https://civicapi.org/race/87483,2026-11-17T04:52:06Z
+2026,WI,WI-02,317125,0,0,317125,called,False,civicAPI,https://civicapi.org/race/87484,2026-11-17T04:52:06Z
+2026,WI,WI-03,172757,150873,5834,329464,called,False,civicAPI,https://civicapi.org/race/87485,2026-11-17T04:52:06Z
+2026,WI,WI-04,211898,46301,6733,264932,called,False,civicAPI,https://civicapi.org/race/87486,2026-11-17T04:52:06Z
+2026,WI,WI-05,153277,220992,0,374269,called,False,civicAPI,https://civicapi.org/race/87487,2026-11-17T04:52:06Z
+2026,WI,WI-06,141346,172138,12675,326159,called,False,civicAPI,https://civicapi.org/race/87488,2026-11-17T04:52:06Z
+2026,WI,WI-07,146869,193911,24,340804,called,False,civicAPI,https://civicapi.org/race/87489,2026-11-17T04:52:06Z
+2026,WI,WI-08,151471,177258,0,328729,called,False,civicAPI,https://civicapi.org/race/87490,2026-11-17T04:52:06Z
+2026,WV,WV-01,82705,119087,6921,208713,called,False,West Virginia Secretary of State,https://results.enr.clarityelections.com/WV/127496/386563/reports/detailxml.zip,2026-11-15T19:41:51Z
+2026,WV,WV-02,98615,144109,0,242724,called,False,West Virginia Secretary of State,https://results.enr.clarityelections.com/WV/127496/386563/reports/detailxml.zip,2026-11-15T19:41:51Z
+2026,WY,WY-AL,61689,99906,22659,184254,final,False,"Wyoming Secretary of State, Statewide Candidates Official Summary",https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf,2026-11-16T06:43:36Z

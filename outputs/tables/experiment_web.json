@@ -1,0 +1,657 @@
+{
+  "history": {
+    "metrics": [
+      {
+        "model": "M0",
+        "state_mae": 21.75932774288422,
+        "state_rmse": 26.809345507044515,
+        "electoral_mae": 104.5,
+        "winners_correct": 4
+      },
+      {
+        "model": "M1",
+        "state_mae": 4.37587583612194,
+        "state_rmse": 5.83955357785257,
+        "electoral_mae": 32.07142857142857,
+        "winners_correct": 6
+      },
+      {
+        "model": "M2",
+        "state_mae": 10.88611442977871,
+        "state_rmse": 16.278463622172357,
+        "electoral_mae": 34.07142857142857,
+        "winners_correct": 6
+      },
+      {
+        "model": "M3 (zmagovalci)",
+        "state_mae": 10.067299781402944,
+        "state_rmse": 15.240248384877376,
+        "electoral_mae": 33.5,
+        "winners_correct": 7
+      },
+      {
+        "model": "M3 (napaka)",
+        "state_mae": 4.070555880151707,
+        "state_rmse": 5.670569443238931,
+        "electoral_mae": 25.214285714285715,
+        "winners_correct": 6
+      }
+    ],
+    "cycle_mae": [
+      {
+        "year": 2000,
+        "M0": 20.558650448638982,
+        "M1": 5.485829060689468,
+        "M2": 16.322764199466146,
+        "M3 (zmagovalci)": 15.550072017347208,
+        "M3 (napaka)": 5.291951573681977
+      },
+      {
+        "year": 2004,
+        "M0": 14.33358472459365,
+        "M1": 3.866224954358527,
+        "M2": 15.225347879824822,
+        "M3 (zmagovalci)": 14.518568721298447,
+        "M3 (napaka)": 3.9766003996274657
+      },
+      {
+        "year": 2008,
+        "M0": 36.75118966322469,
+        "M1": 5.477452957699296,
+        "M2": 13.865457213945813,
+        "M3 (zmagovalci)": 13.42961986409478,
+        "M3 (napaka)": 5.532662819300401
+      },
+      {
+        "year": 2012,
+        "M0": 17.710705354730564,
+        "M1": 3.8978581699145214,
+        "M2": 7.536698931633635,
+        "M3 (zmagovalci)": 7.2228878249345545,
+        "M3 (napaka)": 3.5710174687647203
+      },
+      {
+        "year": 2016,
+        "M0": 18.69754162461805,
+        "M1": 6.591128141310068,
+        "M2": 11.377120261618446,
+        "M3 (zmagovalci)": 10.038701625966459,
+        "M3 (napaka)": 5.954623026473678
+      },
+      {
+        "year": 2020,
+        "M0": 26.657354188401733,
+        "M1": 3.3363524268277645,
+        "M2": 6.42518137588361,
+        "M3 (zmagovalci)": 4.72735726343175,
+        "M3 (napaka)": 2.2005534865712892
+      },
+      {
+        "year": 2024,
+        "M0": 17.606268195981887,
+        "M1": 1.9762851420539354,
+        "M2": 5.450231146078505,
+        "M3 (zmagovalci)": 4.983891152747411,
+        "M3 (napaka)": 1.9664823866424117
+      }
+    ],
+    "actual_winners": {
+      "2000": "Republikanski kandidat",
+      "2004": "Republikanski kandidat",
+      "2008": "Demokratski kandidat",
+      "2012": "Demokratski kandidat",
+      "2016": "Republikanski kandidat",
+      "2020": "Demokratski kandidat",
+      "2024": "Republikanski kandidat"
+    },
+    "winners": {
+      "M0": {
+        "2000": "Demokratski kandidat",
+        "2004": "Republikanski kandidat",
+        "2008": "Demokratski kandidat",
+        "2012": "Republikanski kandidat",
+        "2016": "Demokratski kandidat",
+        "2020": "Demokratski kandidat",
+        "2024": "Republikanski kandidat"
+      },
+      "M1": {
+        "2000": "Republikanski kandidat",
+        "2004": "Republikanski kandidat",
+        "2008": "Demokratski kandidat",
+        "2012": "Demokratski kandidat",
+        "2016": "Demokratski kandidat",
+        "2020": "Demokratski kandidat",
+        "2024": "Republikanski kandidat"
+      },
+      "M2": {
+        "2000": "Republikanski kandidat",
+        "2004": "Republikanski kandidat",
+        "2008": "Demokratski kandidat",
+        "2012": "Demokratski kandidat",
+        "2016": "Demokratski kandidat",
+        "2020": "Demokratski kandidat",
+        "2024": "Republikanski kandidat"
+      },
+      "M3 (zmagovalci)": {
+        "2000": "Republikanski kandidat",
+        "2004": "Republikanski kandidat",
+        "2008": "Demokratski kandidat",
+        "2012": "Demokratski kandidat",
+        "2016": "Republikanski kandidat",
+        "2020": "Demokratski kandidat",
+        "2024": "Republikanski kandidat"
+      },
+      "M3 (napaka)": {
+        "2000": "Republikanski kandidat",
+        "2004": "Republikanski kandidat",
+        "2008": "Demokratski kandidat",
+        "2012": "Demokratski kandidat",
+        "2016": "Demokratski kandidat",
+        "2020": "Demokratski kandidat",
+        "2024": "Republikanski kandidat"
+      }
+    },
+    "grid_size": 672,
+    "perfect_count": 10
+  },
+  "forecast": {
+    "cutoff": "2026-12-15",
+    "election_day": "2028-11-07",
+    "prior_date": "2026-09-01",
+    "incumbent_party": "R",
+    "incumbent_running": false,
+    "simulation_count": 100000,
+    "observation_columns": [
+      "signal",
+      "observation_id",
+      "observed_on",
+      "released_on",
+      "value",
+      "sd",
+      "source"
+    ],
+    "observations": [
+      [
+        "poll_margin",
+        "yougov-2026-11-11",
+        "2026-11-11",
+        "2026-11-13",
+        8.235294117647058,
+        6.0,
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_9PIqjA0.pdf#page=13"
+      ],
+      [
+        "poll_margin",
+        "emerson-2026-12-07",
+        "2026-12-07",
+        "2026-12-10",
+        13.953488372093023,
+        6.0,
+        "https://emersoncollegepolling.com/december-2026-national-poll/"
+      ],
+      [
+        "approval",
+        "emerson-2026-12-07",
+        "2026-12-07",
+        "2026-12-10",
+        35.0,
+        4.0,
+        "https://emersoncollegepolling.com/december-2026-national-poll/"
+      ],
+      [
+        "approval",
+        "ipsos-2026-12-08",
+        "2026-12-08",
+        "2026-12-11",
+        33.0,
+        4.0,
+        "https://www.washingtonpost.com/politics/2026/12/11/americans-want-compromise-2027-especially-trump-poll-finds/"
+      ],
+      [
+        "gdp",
+        "2026-Q3",
+        "2026-09-30",
+        "2026-11-25",
+        2.2901993889926198,
+        0.6,
+        "https://fred.stlouisfed.org/series/GDPC1"
+      ],
+      [
+        "inflation",
+        "2026-11",
+        "2026-11-30",
+        "2026-12-10",
+        3.7325072370586687,
+        0.45,
+        "https://fred.stlouisfed.org/data/CPIAUCSL"
+      ],
+      [
+        "unemployment",
+        "2026-11",
+        "2026-11-30",
+        "2026-12-04",
+        4.0,
+        0.35,
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      ]
+    ],
+    "priors": [
+      {
+        "signal": "poll_margin",
+        "prior_mean": 0.0,
+        "prior_sd": 12.0,
+        "annual_change_sd": 8.0
+      },
+      {
+        "signal": "approval",
+        "prior_mean": 50.0,
+        "prior_sd": 15.0,
+        "annual_change_sd": 10.0
+      },
+      {
+        "signal": "gdp",
+        "prior_mean": 2.0,
+        "prior_sd": 2.0,
+        "annual_change_sd": 1.8
+      },
+      {
+        "signal": "inflation",
+        "prior_mean": 2.0,
+        "prior_sd": 2.0,
+        "annual_change_sd": 1.5
+      },
+      {
+        "signal": "unemployment",
+        "prior_mean": 4.0,
+        "prior_sd": 1.5,
+        "annual_change_sd": 1.2
+      }
+    ],
+    "models": [
+      {
+        "name": "M3 (zmagovalci)",
+        "weights": [
+          95,
+          30,
+          1,
+          1,
+          1
+        ],
+        "common_sd": 2.2433094901555752,
+        "local_sd": 15.160852623386784
+      },
+      {
+        "name": "M3 (napaka)",
+        "weights": [
+          5,
+          65,
+          2,
+          1,
+          2
+        ],
+        "common_sd": 1.3546279363611438,
+        "local_sd": 5.579250487368126
+      }
+    ],
+    "states": [
+      {
+        "code": "AK",
+        "presidential_lean": -12.010234953263943,
+        "midterm_lean": -85.93132192637366,
+        "electors": 3
+      },
+      {
+        "code": "AL",
+        "presidential_lean": -29.198333727901893,
+        "midterm_lean": -23.22065579866896,
+        "electors": 9
+      },
+      {
+        "code": "AR",
+        "presidential_lean": -29.657096340810753,
+        "midterm_lean": -33.18477775165798,
+        "electors": 6
+      },
+      {
+        "code": "AZ",
+        "presidential_lean": -3.905427790247371,
+        "midterm_lean": -3.1290163916046065,
+        "electors": 11
+      },
+      {
+        "code": "CA",
+        "presidential_lean": 22.483175275082676,
+        "midterm_lean": 25.86288570220384,
+        "electors": 54
+      },
+      {
+        "code": "CO",
+        "presidential_lean": 12.975973593618917,
+        "midterm_lean": 10.61682440823637,
+        "electors": 10
+      },
+      {
+        "code": "CT",
+        "presidential_lean": 16.43935510400433,
+        "midterm_lean": 13.164577291467891,
+        "electors": 7
+      },
+      {
+        "code": "DC",
+        "presidential_lean": 88.31238125154208,
+        "midterm_lean": 88.31238125154208,
+        "electors": 3
+      },
+      {
+        "code": "DE",
+        "presidential_lean": 16.641361414482333,
+        "midterm_lean": 14.501924849873054,
+        "electors": 3
+      },
+      {
+        "code": "FL",
+        "presidential_lean": -11.539248735498592,
+        "midterm_lean": -16.394706417227088,
+        "electors": 30
+      },
+      {
+        "code": "GA",
+        "presidential_lean": -0.525842171310285,
+        "midterm_lean": -1.7703045313188515,
+        "electors": 16
+      },
+      {
+        "code": "HI",
+        "presidential_lean": 25.243541792708996,
+        "midterm_lean": 27.384232447315817,
+        "electors": 4
+      },
+      {
+        "code": "IA",
+        "presidential_lean": -11.762707578110238,
+        "midterm_lean": -12.829853834288999,
+        "electors": 6
+      },
+      {
+        "code": "ID",
+        "presidential_lean": -35.83895104876708,
+        "midterm_lean": -40.3477382544982,
+        "electors": 4
+      },
+      {
+        "code": "IL",
+        "presidential_lean": 12.818420948029424,
+        "midterm_lean": 12.21643477114146,
+        "electors": 19
+      },
+      {
+        "code": "IN",
+        "presidential_lean": -17.622021534805025,
+        "midterm_lean": -10.582395130798002,
+        "electors": 11
+      },
+      {
+        "code": "KS",
+        "presidential_lean": -14.728583763064325,
+        "midterm_lean": -16.336750675267297,
+        "electors": 6
+      },
+      {
+        "code": "KY",
+        "presidential_lean": -29.34525190071817,
+        "midterm_lean": -24.451727731002343,
+        "electors": 8
+      },
+      {
+        "code": "LA",
+        "presidential_lean": -20.67413068734587,
+        "midterm_lean": -24.207645786574695,
+        "electors": 8
+      },
+      {
+        "code": "MA",
+        "presidential_lean": 27.593528972324513,
+        "midterm_lean": 40.26380149744487,
+        "electors": 11
+      },
+      {
+        "code": "MD",
+        "presidential_lean": 31.192404185847842,
+        "midterm_lean": 26.6195554565124,
+        "electors": 10
+      },
+      {
+        "code": "ME",
+        "presidential_lean": 8.771501771434917,
+        "midterm_lean": 2.0460376208565645,
+        "electors": 2
+      },
+      {
+        "code": "MI",
+        "presidential_lean": 0.24041647365206442,
+        "midterm_lean": -5.147465385312117,
+        "electors": 15
+      },
+      {
+        "code": "MN",
+        "presidential_lean": 6.0262944836749535,
+        "midterm_lean": -1.2807886526779306,
+        "electors": 10
+      },
+      {
+        "code": "MO",
+        "presidential_lean": -16.991830494677178,
+        "midterm_lean": -14.945008183953846,
+        "electors": 10
+      },
+      {
+        "code": "MS",
+        "presidential_lean": -21.462138079697688,
+        "midterm_lean": -18.61665151747978,
+        "electors": 6
+      },
+      {
+        "code": "MT",
+        "presidential_lean": -18.895206908677704,
+        "midterm_lean": -24.360177673495233,
+        "electors": 4
+      },
+      {
+        "code": "NC",
+        "presidential_lean": -1.5777900711148094,
+        "midterm_lean": 1.1818108396927887,
+        "electors": 16
+      },
+      {
+        "code": "ND",
+        "presidential_lean": -35.71009600130038,
+        "midterm_lean": -36.24076114397557,
+        "electors": 3
+      },
+      {
+        "code": "NE",
+        "presidential_lean": -19.157793172411797,
+        "midterm_lean": -26.875436089571046,
+        "electors": 2
+      },
+      {
+        "code": "NH",
+        "presidential_lean": 4.504105078212761,
+        "midterm_lean": 3.0591540483524913,
+        "electors": 4
+      },
+      {
+        "code": "NJ",
+        "presidential_lean": 7.710637564719511,
+        "midterm_lean": 14.564023691361013,
+        "electors": 14
+      },
+      {
+        "code": "NM",
+        "presidential_lean": 7.824702360133304,
+        "midterm_lean": 8.975644699177936,
+        "electors": 5
+      },
+      {
+        "code": "NV",
+        "presidential_lean": -1.47612777703102,
+        "midterm_lean": 3.5217137764783804,
+        "electors": 6
+      },
+      {
+        "code": "NY",
+        "presidential_lean": 14.372376248624931,
+        "midterm_lean": 10.454758858363432,
+        "electors": 28
+      },
+      {
+        "code": "OH",
+        "presidential_lean": -9.630339295788076,
+        "midterm_lean": -11.07358283979215,
+        "electors": 17
+      },
+      {
+        "code": "OK",
+        "presidential_lean": -33.257193680855615,
+        "midterm_lean": -31.440054945213866,
+        "electors": 7
+      },
+      {
+        "code": "OR",
+        "presidential_lean": 16.54900620126119,
+        "midterm_lean": 4.4898617295378624,
+        "electors": 8
+      },
+      {
+        "code": "PA",
+        "presidential_lean": -0.04349456064115742,
+        "midterm_lean": -0.4855727502504017,
+        "electors": 19
+      },
+      {
+        "code": "RI",
+        "presidential_lean": 15.845296399376668,
+        "midterm_lean": 18.290090548374323,
+        "electors": 4
+      },
+      {
+        "code": "SC",
+        "presidential_lean": -16.44047509555215,
+        "midterm_lean": -16.823330835455273,
+        "electors": 9
+      },
+      {
+        "code": "SD",
+        "presidential_lean": -28.20730894236706,
+        "midterm_lean": -42.20255021482512,
+        "electors": 3
+      },
+      {
+        "code": "TN",
+        "presidential_lean": -28.438209523507336,
+        "midterm_lean": -23.45460768541723,
+        "electors": 11
+      },
+      {
+        "code": "TX",
+        "presidential_lean": -12.195177670132459,
+        "midterm_lean": -8.440953163354417,
+        "electors": 40
+      },
+      {
+        "code": "UT",
+        "presidential_lean": -20.527809101912602,
+        "midterm_lean": -14.397817870204648,
+        "electors": 6
+      },
+      {
+        "code": "VA",
+        "presidential_lean": 7.574186958188206,
+        "midterm_lean": 5.856791475821636,
+        "electors": 13
+      },
+      {
+        "code": "VT",
+        "presidential_lean": 34.45332590316619,
+        "midterm_lean": 21.553077604846862,
+        "electors": 3
+      },
+      {
+        "code": "WA",
+        "presidential_lean": 20.612441610897516,
+        "midterm_lean": 12.605478997160345,
+        "electors": 12
+      },
+      {
+        "code": "WI",
+        "presidential_lean": 0.8095013491409463,
+        "midterm_lean": -0.7185483542730804,
+        "electors": 10
+      },
+      {
+        "code": "WV",
+        "presidential_lean": -41.004894428561606,
+        "midterm_lean": -32.61278377371461,
+        "electors": 4
+      },
+      {
+        "code": "WY",
+        "presidential_lean": -45.27545591672883,
+        "midterm_lean": -37.84351465862359,
+        "electors": 3
+      }
+    ],
+    "districts": [
+      {
+        "state": "ME",
+        "unit": "ME-01",
+        "electors": 1,
+        "offset": 14.994406302547372
+      },
+      {
+        "state": "ME",
+        "unit": "ME-02",
+        "electors": 1,
+        "offset": -16.32332228191713
+      },
+      {
+        "state": "NE",
+        "unit": "NE-01",
+        "electors": 1,
+        "offset": 7.612357421781033
+      },
+      {
+        "state": "NE",
+        "unit": "NE-02",
+        "electors": 1,
+        "offset": 25.525012756027124
+      },
+      {
+        "state": "NE",
+        "unit": "NE-03",
+        "electors": 1,
+        "offset": -33.59009849200946
+      }
+    ],
+    "verified_forecast": {
+      "M3 (zmagovalci)": {
+        "Napovedani zmagovalec": "Demokrat",
+        "Verjetnost zmage D": 0.70918,
+        "Verjetnost zmage R": 0.28452,
+        "Verjetnost izenačenja": 0.0063,
+        "Mediana D": 299,
+        "Mediana R": 239,
+        "80 % interval elektorjev D": "231–366"
+      },
+      "M3 (napaka)": {
+        "Napovedani zmagovalec": "Demokrat",
+        "Verjetnost zmage D": 0.83171,
+        "Verjetnost zmage R": 0.16515,
+        "Verjetnost izenačenja": 0.00314,
+        "Mediana D": 342,
+        "Mediana R": 196,
+        "80 % interval elektorjev D": "246–449"
+      }
+    }
+  }
+}

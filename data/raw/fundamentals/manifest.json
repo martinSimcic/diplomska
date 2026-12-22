@@ -1,0 +1,69 @@
+[
+  {
+    "file": "routputMvQd.xlsx",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routputMvQd.xlsx",
+    "sha256": "ae854a7518bf3a0504e4c477344bd7ed98c4321326ed2b1952b69ffaa1a7adce",
+    "retrieved_at_utc": "2026-11-18T01:00:15.542604+00:00"
+  },
+  {
+    "file": "rucQvMd.xlsx",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/rucQvMd.xlsx",
+    "sha256": "d971e59d3ed5f1322a46631743508fb1ad5eee39bfbe12425a641a277fdd9b9a",
+    "retrieved_at_utc": "2026-11-18T01:00:15.556087+00:00"
+  },
+  {
+    "file": "pcpiMvMd.xlsx",
+    "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/pcpiMvMd.xlsx",
+    "sha256": "2edd776f458f0c6d563e038ba364f0702d86b0b1da7e37fa3b097a0419076ece",
+    "retrieved_at_utc": "2026-11-18T01:00:15.533311+00:00"
+  },
+  {
+    "file": "census_1999_extract.csv",
+    "urls": [
+      "https://www2.census.gov/programs-surveys/popest/tables/1990-2000/state/asrh/srh99.txt",
+      "https://www2.census.gov/programs-surveys/popest/tables/1990-2000/state/asrh/st-99-21.txt"
+    ],
+    "kind": "transcribed_table",
+    "recorded_at_utc": "2026-11-18T01:04:32.239867+00:00",
+    "sha256": "2e9f8de8eb244aa6db1f0f6d6295d3b923e2dde114dc5accf34a2109dbb3f744"
+  },
+  {
+    "file": "approval_ucsb_extract.csv",
+    "urls": [
+      "https://www.presidency.ucsb.edu/statistics/data/william-j-clinton-public-approval",
+      "https://www.presidency.ucsb.edu/statistics/data/barack-obama-public-approval",
+      "https://www.presidency.ucsb.edu/statistics/data/donald-j-trump-public-approval",
+      "https://www.presidency.ucsb.edu/statistics/data/joseph-r-biden-public-approval",
+      "https://www.presidency.ucsb.edu/statistics/data/donald-j-trump-2nd-term-public-approval",
+      "https://www.presidency.ucsb.edu/statistics/data/george-w-bush-public-approval"
+    ],
+    "kind": "transcribed_table",
+    "recorded_at_utc": "2026-12-10T23:04:17.551994+00:00",
+    "sha256": "3db8b69ffe7b9dc79d4f50cf65226a49005042ee3223b6ce63da20f9347897d4"
+  },
+  {
+    "file": "acs_2024.json",
+    "urls": [
+      "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B01002,B03002&geo_ids=040%7C01000US"
+    ],
+    "kind": "original_response",
+    "recorded_at_utc": "2026-11-18T01:02:27.149731+00:00",
+    "sha256": "6354f9bae071e036572488106ea142f3751706d6e8f0698a77b4a6ad5cdf3b0f"
+  },
+  {
+    "file": "census_2010_extract.csv",
+    "urls": [
+      "https://www.govinfo.gov/content/pkg/GOVPUB-C3-PURL-gpo189416/pdf/GOVPUB-C3-PURL-gpo189416.pdf",
+      "https://www.govinfo.gov/content/pkg/GOVPUB-C3-PURL-gpo52500/pdf/GOVPUB-C3-PURL-gpo52500.pdf",
+      "https://www.govinfo.gov/content/pkg/GOVPUB-C3-PURL-gpo189367/pdf/GOVPUB-C3-PURL-gpo189367.pdf"
+    ],
+    "kind": "transcribed_table",
+    "tables": [
+      "Race: 11",
+      "Age: 3",
+      "Hispanic population: 2"
+    ],
+    "recorded_at_utc": "2026-12-10T23:04:17.551994+00:00",
+    "sha256": "32306474b40e13da38c0ff7c9534b9c149f76a9d70368b93c9c55b45cf49379c"
+  }
+]

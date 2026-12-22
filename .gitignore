@@ -1,9 +1,44 @@
+# Python in lokalna okolja
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-data/raw/*
-!data/raw/.gitkeep
-outputs/
-data/processed/candidates.csv
-data/processed/returns.csv
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Spletna aplikacija
+node_modules/
+dist/
+build/
+
+# Lokalne nastavitve in skrivnosti
+.env
+.env.*
+!.env.example
+
+# Začasne datoteke LaTeX (PDF ostane dovoljen)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Operacijski sistem
+.DS_Store
+Thumbs.db
+
+# Lokalni predpomnilnik in delovne datoteke
+.cache/
+tmp/
