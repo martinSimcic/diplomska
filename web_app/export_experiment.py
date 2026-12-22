@@ -8,7 +8,7 @@ from nbclient import NotebookClient
 
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "notebooks/raziskovalni_eksperiment.ipynb"
+NOTEBOOK = ROOT / "JupyterNotebook/raziskovalni_eksperiment.ipynb"
 OUTPUT = ROOT / "outputs/tables/experiment_web.json"
 
 EXPORT_CELL = """

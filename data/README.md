@@ -42,7 +42,7 @@ V ponovljenem preizkusu za leto 2012 je iz obdelane tabele izločena anketa CNN/
 
 ## Obdelane tabele
 
-Tabele ponovno ustvari poglavje 1 v `notebooks/01_model.ipynb`:
+Tabele ponovno ustvari poglavje 1 v [raziskovalnem notebooku](../JupyterNotebook/raziskovalni_eksperiment.ipynb):
 
 - `election_state_results.csv`: štirinajst zgodovinskih volilnih let s 50 državami in D.C. ter začasni podatki leta 2026 za 50 držav.
 - `midterm_state_results.csv`: kongresni del zbirke.
